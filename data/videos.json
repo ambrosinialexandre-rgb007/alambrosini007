@@ -1,21 +1,723 @@
 {
- "generatedAt": "2026-12-13T07:35:09.943335+00:00",
+ "generatedAt": "2026-12-14T00:54:14.039482+00:00",
  "topics": {
-  "fr-national": [],
-  "fr-international": [],
+  "fr-national": [
+   {
+    "title": "Meeting de David Lisnard : \"Un mélange de Bernard Tapie et d'Emmanuel Macron\" (Yaël Goosz)",
+    "url": "https://www.youtube.com/watch?v=vlLHIijccsg",
+    "channel": "franceinfo",
+    "published": "2026-12-13T22:11:04+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Rouler en Belgique va devenir payant",
+    "url": "https://www.youtube.com/watch?v=yzTq6c8ARk0",
+    "channel": "franceinfo",
+    "published": "2026-12-13T22:01:11+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Présidentielle 2027 : LFI est-elle en avance dans la campagne ?",
+    "url": "https://www.youtube.com/watch?v=aZfGKW5d8tY",
+    "channel": "franceinfo",
+    "published": "2026-12-13T21:15:35+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Explosion d'une usine en Serbie : le jour d'après",
+    "url": "https://www.youtube.com/watch?v=1g-bOjM7tIE",
+    "channel": "franceinfo",
+    "published": "2026-12-13T20:59:57+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "David Lisnard : Le modèle suisse peut-il vraiment remplacer le Code du travail français ?",
+    "url": "https://www.youtube.com/watch?v=nmO8B-8S8-8",
+    "channel": "franceinfo",
+    "published": "2026-12-13T20:45:04+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Accusé de vi0lences s*xuelles, Juan Branco obtient un non-lieu",
+    "url": "https://www.youtube.com/watch?v=5MB2iJi0Z94",
+    "channel": "franceinfo",
+    "published": "2026-12-13T20:01:10+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Meeting de David Lisnard : \"Le charisme n’est pas forcément là\" (Rokhaya Diallo)",
+    "url": "https://www.youtube.com/watch?v=RNWsJ3E_PA4",
+    "channel": "franceinfo",
+    "published": "2026-12-13T19:57:24+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Présidentielle 2027 : Que vont devenir les fonctionnaires après l'élection ?",
+    "url": "https://www.youtube.com/watch?v=jM66H2pMb-A",
+    "channel": "franceinfo",
+    "published": "2026-12-13T19:38:36+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Serbie : au lendemain de l’explosion dans une usine, la population locale se mobilise",
+    "url": "https://www.youtube.com/watch?v=N9dvEL8anqM",
+    "channel": "Le Monde",
+    "published": "2026-12-13T16:23:39+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "C’est officiel : acheter est désormais mission impossible pour beaucoup",
+    "url": "https://www.youtube.com/watch?v=rjYxKNIypd4",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-13T13:20:21+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Israël : Des milliers de personnes ont manifesté en réaction au nouveau gouvernement",
+    "url": "https://www.youtube.com/watch?v=BE0iqz8I7is",
+    "channel": "Le Monde",
+    "published": "2026-12-13T13:07:04+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Marine Tondelier annonce le retrait de sa candidature à l’élection présidentielle",
+    "url": "https://www.youtube.com/watch?v=2bPAGKfButY",
+    "channel": "Le Monde",
+    "published": "2026-12-13T11:14:22+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Le grand pillage des mers en Afrique",
+    "url": "https://www.youtube.com/watch?v=nkORCNGDUEs",
+    "channel": "Le Monde",
+    "published": "2026-12-13T11:00:15+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Serbie : des déflagrations dans une usine d’explosifs font au moins 11 morts et 1 600 blessés",
+    "url": "https://www.youtube.com/watch?v=gwMTJ-F0nhk",
+    "channel": "Le Monde",
+    "published": "2026-12-12T15:57:02+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "De violentes explosions se sont produites dans une usine d’explosifs en Serbie, le bilan est lourd",
+    "url": "https://www.youtube.com/watch?v=aZ2tOqU3JL0",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-12T15:30:22+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Une maison inspirée du film « Là-Haut » s’est envolée en Californie, portée par des ballons d’hélium",
+    "url": "https://www.youtube.com/watch?v=36IVd5uE44A",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-12T14:42:09+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Narendra Modi est au Canada pour sceller le rapprochement des deux pays",
+    "url": "https://www.youtube.com/watch?v=nSj_itENjRI",
+    "channel": "Le Monde",
+    "published": "2026-12-12T11:39:51+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "« À Mayotte, on ne vit plus, on survit », le point sur la situation ➡️",
+    "url": "https://www.youtube.com/watch?v=7B4sWx8_OzM",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-11T19:24:31+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Netanyahou vient de partir, les conséquences sont importantes",
+    "url": "https://www.youtube.com/watch?v=6WJHGqm-Cn0",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-11T19:00:47+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Ces décoration de Noël ont été réalisées à partir de dessins d’enfants",
+    "url": "https://www.youtube.com/watch?v=jpnC1Bs3Zkg",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-11T19:00:24+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "L’interprète de Lucia dans GTA VI remporte le prix de la performance dans un jeu vidéo",
+    "url": "https://www.youtube.com/watch?v=_zKbqvXKWrQ",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-11T18:20:28+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Cet homme a réussi à prendre + de 245 fois l’avion sans payer pendant 4 ans",
+    "url": "https://www.youtube.com/watch?v=dLO-GVOwGSY",
+    "channel": "HugoDécrypte – Actus du jour",
+    "published": "2026-12-11T18:06:37+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
+    "url": "https://www.youtube.com/watch?v=a7U7qSbh1z0",
+    "channel": "Le Monde",
+    "published": "2026-12-11T17:00:16+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Faut-il passer le droit de vote à 16 ans ?",
+    "url": "https://www.youtube.com/watch?v=qcy7PQhDBzc",
+    "channel": "Le Monde",
+    "published": "2026-12-11T14:37:04+00:00",
+    "topic": "fr-national"
+   }
+  ],
+  "fr-international": [
+   {
+    "title": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\" • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=LSen3opaYe8",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T23:21:59+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=vJ3iSpAjYLk",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T23:19:05+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "70ème sommet de la CEDEAO • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=byhmUzaTzek",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T23:08:10+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Bruno Braquehais, le photographe de la Commune • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=tKzj9CWC5EU",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T23:08:01+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=rvX1JDa5id0",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T21:21:48+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Israël : le nouveau chef de la diplomatie veut redorer l'image du pays à l'étranger • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=YsKrOTAmPP0",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T21:20:41+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "David Teboul : \"Ginette Kolinka n'arrivait plus à pleurer\" • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=_Q-jWcNbFUg",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T20:40:22+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+    "url": "https://www.youtube.com/watch?v=o1sT4_JubKg",
+    "channel": "FRANCE 24",
+    "published": "2026-12-13T18:27:53+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Guerre des puces : au-delà de la rivalité États-Unis - Chine ? | Une leçon de géopolitique | ARTE",
+    "url": "https://www.youtube.com/watch?v=dkUICXZTg5s",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-11T17:00:31+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Syrie : difficile transition | L'Essentiel du Dessous des cartes | ARTE",
+    "url": "https://www.youtube.com/watch?v=_0wIcWLMNrI",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-10T16:43:27+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "AfD, RN, Vox...une ou des extrêmes droites ?",
+    "url": "https://www.youtube.com/watch?v=WWACDiOvXjY",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-09T17:56:29+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "AfD, RN, Vox...une ou des extrêmes droites ? | L'Essentiel du Dessous des cartes | ARTE",
+    "url": "https://www.youtube.com/watch?v=G8xluWvufLk",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-09T17:38:10+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Gadi Eisenkot : politique et géopolitique d'Israël | L'Essentiel du Dessous des cartes | ARTE",
+    "url": "https://www.youtube.com/watch?v=RPooOfONTpc",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-08T17:24:08+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "ONU : qui succédera à Antonio Guterres ? | L'Essentiel du Dessous des cartes | ARTE",
+    "url": "https://www.youtube.com/watch?v=vzzUw9olAz8",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-07T17:14:04+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "Retour sur la dernière rencontre de l'Académie ! ✨",
+    "url": "https://www.youtube.com/watch?v=G2PvBSRFqHQ",
+    "channel": "Le Dessous des Cartes – ARTE",
+    "published": "2026-12-07T11:17:03+00:00",
+    "topic": "fr-international"
+   }
+  ],
   "me-region": [
    {
-    "title": "Prva Iskra explosives factory plays strategic role in Serbia's defence industry • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=bNkKbmEgZq0",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-13T06:41:11+00:00",
+    "title": "Satellite images show devastation of Serbia blast | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=uBHa2rO6GTw",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-14T00:23:07+00:00",
     "topic": "me-region"
    },
    {
-    "title": "Serbia begins three days of national mourning after deadly explosives plant blast • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=1U6cz9hQ5A8",
+    "title": "\"لا أثق بالدولار\".. تكساس تتحصن بـ4 أطنان من الذهب!",
+    "url": "https://www.youtube.com/watch?v=vXGRnlaUoMg",
+    "channel": "Asharq News",
+    "published": "2026-12-14T00:10:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "إيران تحت ضغط الطاقة.. وإسرائيل تتعهد بتنفيذ خطة ترمب في غزة - مساء الشرق مع زينة صوفان 13-12-2026",
+    "url": "https://www.youtube.com/watch?v=E7Tbe0ec0pQ",
+    "channel": "Asharq News",
+    "published": "2026-12-14T00:00:27+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "مطار الجزائر بلغ أقصى طاقته.. ويستعد لتغييرات كبرى",
+    "url": "https://www.youtube.com/watch?v=2LBEoKqJj0g",
+    "channel": "Asharq News",
+    "published": "2026-12-13T23:50:26+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "7 year old boy recounts 73 days in ICE detention | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=CqtwygJ7-gM",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:47:51+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli forces kill 7-year-old girl as deadly attacks continue in Gaza",
+    "url": "https://www.youtube.com/watch?v=2MOC9LzTjYY",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:45:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "الرئيس الأرجنتيني يزيل لافتة أهداف البنك المركزي",
+    "url": "https://www.youtube.com/watch?v=5P6Qhg4I4sY",
+    "channel": "Asharq News",
+    "published": "2026-12-13T23:10:31+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israel’s Yair Lapid vows to curb settler violence but rules out Palestinian statehood",
+    "url": "https://www.youtube.com/watch?v=vPCj7OqbXak",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:07:03+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "تراجع صادرات النفط وغياب الدعم الصيني.. هل ينجح الحصار الأميركي في خنق خيارات إيران؟- مساء الشرق",
+    "url": "https://www.youtube.com/watch?v=hAy1YXnmOsI",
+    "channel": "Asharq News",
+    "published": "2026-12-13T23:00:18+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Serbia investigates possible sabotage and tightens security after massive munitions blast | BBC News",
+    "url": "https://www.youtube.com/watch?v=nNqHRxTPSOc",
+    "channel": "BBC News",
+    "published": "2026-12-13T22:54:40+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "الصين تهيمن على شوارع العالم في 2026",
+    "url": "https://www.youtube.com/watch?v=HGuf0O8H_CY",
+    "channel": "Asharq News",
+    "published": "2026-12-13T22:50:29+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US measles outbreak: Health workers battle to vaccinate Amish community",
+    "url": "https://www.youtube.com/watch?v=6qNX_IezKAg",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T22:30:23+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Russia's Lavrov Arrives in Miami for G20 Summit",
+    "url": "https://www.youtube.com/watch?v=bOUsNt66VBE",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T22:15:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Building the future of Israel's Golan Heights: Inside Katzrin",
+    "url": "https://www.youtube.com/watch?v=OGUpgXdXcgo",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T22:00:32+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "لماذا ترفض أوروبا مجاراة التصعيد الأميركي ضد إيران والحوثيين؟ - مساء الشرق",
+    "url": "https://www.youtube.com/watch?v=6ZbZE7fupTA",
+    "channel": "Asharq News",
+    "published": "2026-12-13T22:00:14+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Somalia relaunches its national airline after a 35-year hiatus",
+    "url": "https://www.youtube.com/watch?v=Wvv6Y6Gzybw",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T21:57:16+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Russian Drone Strike Hits Hospital in Ukraine, Injuring Six",
+    "url": "https://www.youtube.com/watch?v=-ufWo_fva3Y",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T21:53:56+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+    "url": "https://www.youtube.com/watch?v=oFUB56pvEJQ",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T21:53:15+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "سوريا.. شبان من يهود دمشق يوزعون الحلويات احتفالاً بعيد الأنوار",
+    "url": "https://www.youtube.com/watch?v=5HSXQ9G-E_s",
+    "channel": "Asharq News",
+    "published": "2026-12-13T21:50:36+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Right-wing protesters block highways, clash with police over new Liberal government",
+    "url": "https://www.youtube.com/watch?v=0CrCN8QrWGY",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T21:00:56+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Yair Lapid",
+    "url": "https://www.youtube.com/watch?v=nPkx81MicSc",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T20:47:16+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+    "url": "https://www.youtube.com/watch?v=bS4KwVqqYyA",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T20:21:53+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "🔴 i24NEWS LIVE BROADCAST",
+    "url": "https://www.youtube.com/watch?v=rdOsMZCIbFM",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T20:15:30+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US demands Saudi-Israel normalization before approving nuclear deal",
+    "url": "https://www.youtube.com/watch?v=Mep_AQZTfaM",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T20:00:29+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Xi Arrives in Miami Ahead of G20 Summit",
+    "url": "https://www.youtube.com/watch?v=7LV91aULyC4",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T19:34:50+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Silence after the disaster: Looking for clues • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=E0v5m2xMSSs",
     "channel": "FRANCE 24 English",
-    "published": "2026-12-13T06:36:22+00:00",
+    "published": "2026-12-13T19:16:33+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Diaz-Canel: Threats of US Aggression Against Cuba Are Growing",
+    "url": "https://www.youtube.com/watch?v=dXv5sJXCYrc",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T19:08:20+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli PM Eisenkot Holds Security Assessment Meeting",
+    "url": "https://www.youtube.com/watch?v=EwzTmVq4Udc",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T19:04:49+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Lapid: Israel to Reopen Embassy in Ireland",
+    "url": "https://www.youtube.com/watch?v=-9RP9neASw4",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T19:02:53+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Greek and Turkish Cypriot leaders agree to open two new crossing points",
+    "url": "https://www.youtube.com/watch?v=Sd6omSHtNlA",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T19:00:44+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Lapid: Ministers Who Incite Violence Will Be Dismissed",
+    "url": "https://www.youtube.com/watch?v=atifOT2DkSs",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T18:50:02+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Gaza resident calls on world leaders to end Palestinian suffering",
+    "url": "https://www.youtube.com/watch?v=8ZrPTfkXaPQ",
+    "channel": "Arab News",
+    "published": "2026-12-13T18:39:10+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Hezbollah supporters block roads into Beirut on day 12 of protests",
+    "url": "https://www.youtube.com/watch?v=bU7TRfsbcSc",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T18:28:53+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "A leg-acy: Digging up William the Conqueror • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=W4nFXYtzEr0",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T18:28:25+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Gas supply cut to Iran's largest shopping mall amid winter energy shortages",
+    "url": "https://www.youtube.com/watch?v=plSy5tiZVyI",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T18:14:58+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "13/12 6PM GMT - 5 Top Stories",
+    "url": "https://www.youtube.com/watch?v=mBPHLE75YbE",
+    "channel": "Arab News",
+    "published": "2026-12-13T18:11:24+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Should everyone pay for the BBC? | BBC Newscast",
+    "url": "https://www.youtube.com/watch?v=wvVbE36B9Wo",
+    "channel": "BBC News",
+    "published": "2026-12-13T18:00:35+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Libya Offers to Host Dialogue on Iran Conflict: Libyan FM",
+    "url": "https://www.youtube.com/watch?v=itU_fKKkGVU",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-13T17:47:47+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "New Israeli FM vows to repair foreign relations",
+    "url": "https://www.youtube.com/watch?v=D-wK5qRg4Qs",
+    "channel": "Arab News",
+    "published": "2026-12-13T17:35:52+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\" • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=lUldsOChT5s",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:08:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "David Lisnard slams political violence and calls for \"spirit of independence\" • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=f4OlmICsbDo",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:07:48+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "REPLAY: David Lisnard launches presidential campaign • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=RT0x38CpJGQ",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:06:32+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Despite a history of repressive rule and war, Angola may find a promising future in high tech",
+    "url": "https://www.youtube.com/watch?v=lCT9lTECAtI",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T17:01:03+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "What we know about the Serbia munitions factory blast | BBC News",
+    "url": "https://www.youtube.com/watch?v=psc4-3DstQE",
+    "channel": "BBC News",
+    "published": "2026-12-13T16:30:58+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "German Amb. Ron Prosor to replace Yechiel Leiter as Israeli Ambassador to US",
+    "url": "https://www.youtube.com/watch?v=WDIArsZUxHY",
+    "channel": "i24NEWS English",
+    "published": "2026-12-13T16:00:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "French right-wing mayor Lisnard launches presidential campaign • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=tI7mwZgHaw4",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T15:53:49+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "New Israeli Foreing Minister Lapid decries \"human tragedy\" in Gaza • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=SlmSHhgUPtA",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T15:52:35+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Displaced Sudanese families search for missing loved ones",
+    "url": "https://www.youtube.com/watch?v=UkeQsXKHJw0",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T14:31:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Inside Serbian town of Baric after deadly factory blast. #Serbia #Baric #BBCNews",
+    "url": "https://www.youtube.com/watch?v=rXjI7e31eLk",
+    "channel": "BBC News",
+    "published": "2026-12-13T14:20:37+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "55 killed in Saudi strikes on Yemen's Saada",
+    "url": "https://www.youtube.com/watch?v=h0Y_TGUrDXM",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T14:15:48+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israel to probe October 7 failures • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=FZilbugq9Es",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T13:46:14+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "BBC boss Brittin says council tax mechanism 'is not great'. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=1EdaGD0gDUs",
+    "channel": "BBC News",
+    "published": "2026-12-13T12:30:01+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli forces raid Palestinian school south of Nablus",
+    "url": "https://www.youtube.com/watch?v=HxlMWTo48Q4",
+    "channel": "Arab News",
+    "published": "2026-12-13T12:15:00+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli police use water cannons against protesters in Tel Aviv",
+    "url": "https://www.youtube.com/watch?v=gLmT7olq5fU",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T11:41:17+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "What do we know about cause of Serbia factory explosion? #Baric #Serbia #Belgrade #BBCNews",
+    "url": "https://www.youtube.com/watch?v=WWp4zifzuyw",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:30:49+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Can you die from a broken heart? | BBC News",
+    "url": "https://www.youtube.com/watch?v=ELsfrKaoscA",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:30:30+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Angela Rayner on 'blight of vape shops' on high street. #BBCNews | BBC News",
+    "url": "https://www.youtube.com/watch?v=EVDWzCEfkBw",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:02:06+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Vance tells US executives the 'era of globalism is over' ahead of G20 summit",
+    "url": "https://www.youtube.com/watch?v=Fwi05Qi2jeA",
+    "channel": "Arab News",
+    "published": "2026-12-13T10:41:50+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Ben gvir sprayed with water cannons during anti-government protests in Israel",
+    "url": "https://www.youtube.com/watch?v=zl05QqUTv5I",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T10:06:19+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Mosque attacker wrote manifesto saying \"this is for Europa\"",
+    "url": "https://www.youtube.com/watch?v=sIrWvYYeu-k",
+    "channel": "Middle East Eye",
+    "published": "2026-12-13T09:42:48+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Can Eisenkot survive the challenges that now await him?",
+    "url": "https://www.youtube.com/watch?v=a_P-DLJv8eI",
+    "channel": "Arab News",
+    "published": "2026-12-13T09:11:47+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Thousands join Tel Aviv rally against new government, block highway",
+    "url": "https://www.youtube.com/watch?v=HHAuS94bc6o",
+    "channel": "Arab News",
+    "published": "2026-12-13T08:13:10+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli police officer beaten during Tel Aviv riots",
+    "url": "https://www.youtube.com/watch?v=dxIexYgqzUw",
+    "channel": "Arab News",
+    "published": "2026-12-13T06:15:28+00:00",
     "topic": "me-region"
    },
    {
@@ -24,100 +726,121 @@
     "channel": "Middle East Eye",
     "published": "2026-12-12T19:59:19+00:00",
     "topic": "me-region"
-   },
-   {
-    "title": "Accident or Sabotage? Serbia’s factory disaster • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=ZHfxN3Hbwwk",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T19:24:20+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "The return of the Catalan separatist • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=gczOfbAUBYc",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T19:22:24+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "55 killed in Saudi strikes on Yemen's Saada",
-    "url": "https://www.youtube.com/watch?v=xVXnz24AFis",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T19:19:44+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Puigdemont returns to Catolonia after nine-year exile • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=keJRRVSSzuw",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T17:40:23+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Serbia: Massive blasts at explosives factory, hundreds wounded • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=jZYplwqc63g",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T17:39:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=0IP6goOWyyQ",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T17:37:59+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel demolishes homes in Nabatieh governorate in south Lebanon",
-    "url": "https://www.youtube.com/watch?v=XvtXvkNZ7cI",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T15:59:06+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Several killed in Serbia explosions • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=3YCjA_Sh5Oc",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-12T15:28:30+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel strikes disabled man in mobility scooter in Gaza",
-    "url": "https://www.youtube.com/watch?v=wLDVpntLLvI",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T15:05:38+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Fox News contributor tries to link Islamophobic Milwaukee mosque attack to Iran",
-    "url": "https://www.youtube.com/watch?v=FKXhmorHZeE",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T14:32:52+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Newborn Palestinian delivered in Gaza hospital after parents killed in Israeli strike",
-    "url": "https://www.youtube.com/watch?v=JsrNPlQSKuk",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T13:57:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "'You dog': Tibi confronts Ben Gvir in Knesset",
-    "url": "https://www.youtube.com/watch?v=yiiRVoHRKpU",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T13:00:33+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iran announces second shutdown to face gas shortages",
-    "url": "https://www.youtube.com/watch?v=qxNWMbXLvoI",
-    "channel": "Middle East Eye",
-    "published": "2026-12-12T04:00:38+00:00",
-    "topic": "me-region"
    }
   ],
   "golf": [
+   {
+    "title": "🚨 LEBRON JAMES ACE 🚨",
+    "url": "https://www.youtube.com/watch?v=j1UhJ1JTXUU",
+    "channel": "PGA TOUR",
+    "published": "2026-12-13T22:09:36+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Rico Hoey’s Incredible Journey Back to the PGA Tour | Golf Central Reacts",
+    "url": "https://www.youtube.com/watch?v=ySNR8HxjSRk",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T21:40:09+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "PGA Tour Highlights | Final Round | Grant Thornton | 2026",
+    "url": "https://www.youtube.com/watch?v=GxjCPLe9DpQ",
+    "channel": "PGA TOUR",
+    "published": "2026-12-13T21:24:35+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "PGA + LPGA Tour Highlights: 2026 Grant Thornton Invitational, Final Round | Golf Channel",
+    "url": "https://www.youtube.com/watch?v=9rK7Xf2UD7Q",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T20:55:58+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Thomas Ponder celebrates his PGA Tour card the Alabama way! 🥤",
+    "url": "https://www.youtube.com/watch?v=OWbLEGrjFyw",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T20:47:20+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Greyson Sigg delivers when it matters most 🥶 Secures his PGA Tour card!",
+    "url": "https://www.youtube.com/watch?v=GtJ2CZZgy-Q",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T20:19:36+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "2026 PGA Tour Q-School Final Stage, Final Round | Golf Channel",
+    "url": "https://www.youtube.com/watch?v=OEYAsx8AmRs",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T20:14:11+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "365-yard MISSILE for Jackson Koivun 🚀",
+    "url": "https://www.youtube.com/watch?v=8MwsAabkdd0",
+    "channel": "PGA TOUR",
+    "published": "2026-12-13T19:58:35+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Can Greyson Sigg earn his Tour card?! 👀",
+    "url": "https://www.youtube.com/watch?v=tglO2Duqz3s",
+    "channel": "PGA TOUR",
+    "published": "2026-12-13T18:00:49+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "What A Moment! Sigg Holes Out for EAGLE on the 10th!",
+    "url": "https://www.youtube.com/watch?v=laeFWEgGPQA",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T17:52:33+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "What an Approach! Pak Sets Up His First Birdie at Q-School",
+    "url": "https://www.youtube.com/watch?v=QqOMfIHdM6g",
+    "channel": "Golf Channel",
+    "published": "2026-12-13T17:26:35+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Round 4 Highlights | 2027 AfrAsia Bank Mauritius Open",
+    "url": "https://www.youtube.com/watch?v=p2FegdL0nlM",
+    "channel": "DP World Tour",
+    "published": "2026-12-13T14:39:26+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "RARE to see this on Tour 👀",
+    "url": "https://www.youtube.com/watch?v=iObYm2cxgWQ",
+    "channel": "DP World Tour",
+    "published": "2026-12-13T13:00:07+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Lexi Thompson 👏⛳️🍿",
+    "url": "https://www.youtube.com/watch?v=sevPRZtYCTY",
+    "channel": "Golf Channel",
+    "published": "2026-12-12T22:48:37+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "PGA Tour Highlights | Round 2 | Grant Thornton Invitational | 2026",
+    "url": "https://www.youtube.com/watch?v=gTqb9Ax4z-0",
+    "channel": "PGA TOUR",
+    "published": "2026-12-12T22:37:20+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "@Micahmorrisgolf was throwing darts... and then 😬",
+    "url": "https://www.youtube.com/watch?v=qAJz-5CZdLw",
+    "channel": "PGA TOUR",
+    "published": "2026-12-12T19:06:05+00:00",
+    "topic": "golf"
+   },
    {
     "title": "Round 3 Highlights | 2027 AfrAsia Bank Mauritius Open",
     "url": "https://www.youtube.com/watch?v=ln22-1ceLBY",
@@ -130,6 +853,20 @@
     "url": "https://www.youtube.com/watch?v=KS3k4tquW68",
     "channel": "DP World Tour",
     "published": "2026-12-12T13:00:34+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "@Thedodking not hitting driver???",
+    "url": "https://www.youtube.com/watch?v=waYFyMkn3Xc",
+    "channel": "PGA TOUR",
+    "published": "2026-12-11T22:50:18+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "PGA Tour Highlights | Round 1 | Grant Thornton Invitational | 2026",
+    "url": "https://www.youtube.com/watch?v=WkkT6xBM8v4",
+    "channel": "PGA TOUR",
+    "published": "2026-12-11T21:31:14+00:00",
     "topic": "golf"
    },
    {
@@ -159,78 +896,254 @@
     "channel": "DP World Tour",
     "published": "2026-12-10T19:00:15+00:00",
     "topic": "golf"
-   },
-   {
-    "title": "Round 1 Highlights | 2027 AfrAsia Bank Mauritius Open",
-    "url": "https://www.youtube.com/watch?v=06H3RQ5YbrQ",
-    "channel": "DP World Tour",
-    "published": "2026-12-10T15:50:30+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "RIDICULOUS chip-in! 😍",
-    "url": "https://www.youtube.com/watch?v=jyEUxS1JSC8",
-    "channel": "DP World Tour",
-    "published": "2026-12-10T13:01:00+00:00",
-    "topic": "golf"
    }
   ],
-  "rugby": [],
+  "rugby": [
+   {
+    "title": "Santiago Cordero lighting up the touch line ⚡️",
+    "url": "https://www.youtube.com/watch?v=nsyoS0tiwOQ",
+    "channel": "World Rugby",
+    "published": "2026-12-13T10:30:04+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Garry Ringrose finishes an absolute beauty 😍",
+    "url": "https://www.youtube.com/watch?v=sOVER_Z4iMQ",
+    "channel": "World Rugby",
+    "published": "2026-12-12T10:30:04+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Can Australia Crash the Home Party? 🎉 | South Africa v Australia | HSBC SVNS Cape Town 2026",
+    "url": "https://www.youtube.com/watch?v=F70cykyFekk",
+    "channel": "World Rugby",
+    "published": "2026-12-11T21:00:38+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "He’s a wizard 🪄 #HSBCSVNS #HSBCSVNSCPT",
+    "url": "https://www.youtube.com/watch?v=S89-CJ6hRMA",
+    "channel": "World Rugby",
+    "published": "2026-12-11T16:00:08+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Was his foot in touch?",
+    "url": "https://www.youtube.com/watch?v=hrIa9Zy9HIQ",
+    "channel": "RugbyPass",
+    "published": "2026-12-11T10:33:23+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Players in motion 😮‍💨",
+    "url": "https://www.youtube.com/watch?v=CvSrAtIun3w",
+    "channel": "World Rugby",
+    "published": "2026-12-11T07:30:21+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "DRAMA In The Final 🥵 | South Africa v Argentina | HSBC SVNS Cape Town 2026 | Men’s Match Replay",
+    "url": "https://www.youtube.com/watch?v=iaADoks7kxE",
+    "channel": "World Rugby",
+    "published": "2026-12-10T18:00:01+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Perfection 👌#HSBCSVNS #HSBCSVNSCPT",
+    "url": "https://www.youtube.com/watch?v=pqMbBx2tfik",
+    "channel": "World Rugby",
+    "published": "2026-12-10T16:00:32+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Not your average quick tap 😅",
+    "url": "https://www.youtube.com/watch?v=mHlo1T925N4",
+    "channel": "World Rugby",
+    "published": "2026-12-10T10:30:19+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "The Brick Wall",
+    "url": "https://www.youtube.com/watch?v=_DzpHFyqv-c",
+    "channel": "RugbyPass",
+    "published": "2026-12-09T17:38:45+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "Bailey Robert’s-Lintmeijer bringing the pace to rugby 💪",
+    "url": "https://www.youtube.com/watch?v=OBAlgqBvanc",
+    "channel": "RugbyPass",
+    "published": "2026-12-08T12:11:05+00:00",
+    "topic": "rugby"
+   },
+   {
+    "title": "The man was magic, the signature switch from Sexton 🤌",
+    "url": "https://www.youtube.com/watch?v=puifhxfTmt0",
+    "channel": "Six Nations Rugby",
+    "published": "2026-12-08T11:00:28+00:00",
+    "topic": "rugby"
+   }
+  ],
   "football": [
    {
-    "title": "Real Betis vs. Racing Santander | LALIGA Highlights | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=Ec8hLDgLHU0",
+    "title": "What’s next for Man United after losing to Crystal Palace? + Real Madrid's dominant win | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=oPlFCd_2dv0",
     "channel": "ESPN FC",
-    "published": "2026-12-12T22:08:29+00:00",
+    "published": "2026-12-13T23:47:11+00:00",
     "topic": "football"
    },
    {
-    "title": "Neymar calling Olise a crack 🔥 (via @fcbayern/TT)",
-    "url": "https://www.youtube.com/watch?v=Pxd7i6LkGeY",
+    "title": "Will the show still cover Manchester United if they get relegated? | ESPN FC Extra Time",
+    "url": "https://www.youtube.com/watch?v=SwVQJSseXNY",
     "channel": "ESPN FC",
-    "published": "2026-12-12T21:41:38+00:00",
+    "published": "2026-12-13T23:45:34+00:00",
     "topic": "football"
    },
    {
-    "title": "Biggest takeaways from Man City vs. Chelsea & Liverpool vs. Leeds + Barca’s 6-0 win | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=NqZ8C7eOeiQ",
-    "channel": "ESPN FC",
-    "published": "2026-12-12T21:35:48+00:00",
+    "title": "Vini Jr scores worldie as Real score FIVE! | Real Madrid 5-0 Osasuna | La Liga Highlights",
+    "url": "https://www.youtube.com/watch?v=SEALhbyP9Z4",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T23:27:33+00:00",
     "topic": "football"
    },
    {
-    "title": "FULL REACTION to Liverpool vs. Leeds 🗣️ 'Liverpool lacked activity!' - Ale Moreno | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=TWu1Xf4E32E",
+    "title": "Arsenal back on track? Frank Leboeuf still has concern for Arteta’s side | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=0AwinFDQWxk",
     "channel": "ESPN FC",
-    "published": "2026-12-12T21:30:42+00:00",
+    "published": "2026-12-13T22:46:18+00:00",
     "topic": "football"
    },
    {
-    "title": "Jan Age Fjortoft 'CAN'T SEE' Man United beating Crystal Palace at Selhurst Park 👀 | ESPN",
-    "url": "https://www.youtube.com/watch?v=yxSwgRUrjWs",
-    "channel": "ESPN FC",
-    "published": "2026-12-12T21:20:38+00:00",
+    "title": "Hlozek brace stuns Bayern! | Hoffenheim 3-1 Bayern Munich | Bundesliga Highlights",
+    "url": "https://www.youtube.com/watch?v=j3pDtUm3rLI",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T22:33:31+00:00",
     "topic": "football"
    },
    {
-    "title": "Is the Premier League not as great as it once was? 🤔 | ESPN FC Extra Time",
-    "url": "https://www.youtube.com/watch?v=p1glLol52DM",
+    "title": "‘UTTERLY USELESS’ 😳 Craig Burley SOUNDS OFF on Man United’s loss to Crystal Palace | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=27_WpjiGMvM",
     "channel": "ESPN FC",
-    "published": "2026-12-12T21:09:33+00:00",
+    "published": "2026-12-13T22:26:06+00:00",
     "topic": "football"
    },
    {
-    "title": "6-GOAL THRILLER 🤯 REACTION to Man City 3-3 draw vs. Chelsea | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=0Tb05-ADvZc",
+    "title": "Vini Jr. SHINES in Real Madrid’s 5-0 win vs. Osasuna 🔥 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=ahLbtyy3UPs",
     "channel": "ESPN FC",
-    "published": "2026-12-12T20:47:09+00:00",
+    "published": "2026-12-13T22:09:12+00:00",
     "topic": "football"
    },
    {
-    "title": "Reaction to Barcelona’s DOMINANT 6-0 win vs. Malaga 🔥 | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=JnRFy1jgSvU",
+    "title": "DOMINATION AT THE BERNABEU 🔥 Real Madrid vs. Osasuna | LALIGA Highlights | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=vkVEGFQZEmc",
     "channel": "ESPN FC",
-    "published": "2026-12-12T20:25:15+00:00",
+    "published": "2026-12-13T22:05:00+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "VINI JR. SCORES A WONDER GOAL TO PUT REAL MADRID UP 4-0 😱 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=ym2pTzw84NY",
+    "channel": "ESPN FC",
+    "published": "2026-12-13T21:44:47+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Bernardo Silva gets his goal 🙌",
+    "url": "https://www.youtube.com/watch?v=c1h9EL1qQ3c",
+    "channel": "ESPN FC",
+    "published": "2026-12-13T21:40:35+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Biathlon : Un podium EXCEPTIONNEL pour Émilien Claude, Uldal S'IMPOSE, Perrot 5e",
+    "url": "https://www.youtube.com/watch?v=oxXaLgqhZlc",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T20:08:44+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Hearts cruise to victory! | Hearts 3-0 Motherwell | Scottish Premiership Highlights",
+    "url": "https://www.youtube.com/watch?v=oa5eR2Hf86o",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T19:45:13+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Spurs loanee Mikey Moore with the Son celebration after scoring a brace for Köln against Leipzig 📸",
+    "url": "https://www.youtube.com/watch?v=PRWOO9kawmg",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T19:21:54+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Le Replay de la finale légendaire entre Félix Lebrun et Wen Ruibo WTT de Chongqing",
+    "url": "https://www.youtube.com/watch?v=MGdgaqFTefg",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T19:00:10+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Norwich & Lincoln unite in support for Philippe Clement ❤️",
+    "url": "https://www.youtube.com/watch?v=mufazioodXg",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T18:15:14+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Lautaro Martínez grabs dramatic 89th minute equaliser! | Inter 3-3 Torino | Serie A Highlights",
+    "url": "https://www.youtube.com/watch?v=um0r7IFzCsU",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T17:29:32+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Musaba keeps Canaries' unbeaten run going | Lincoln 2-2 Norwich | EFL Highlights",
+    "url": "https://www.youtube.com/watch?v=JI3wrQ7Vax8",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T16:36:58+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Badminton : Le replay de la finale du double mixte entre Feng/Huang et Gicquel/Delrue",
+    "url": "https://www.youtube.com/watch?v=7DLxKCaudrs",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T16:08:49+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Mattia Zaccagni's late penalty seals dramatic derby win! | Lazio 2-1 Roma | Serie A Highlights",
+    "url": "https://www.youtube.com/watch?v=WadvbSn7Z9o",
+    "channel": "Sky Sports Football",
+    "published": "2026-12-13T15:58:35+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Biathlon : SENSATIONNELLE ! Lou Jeanmonnot DOMINE la mass start après une COURSE PARFAITE !",
+    "url": "https://www.youtube.com/watch?v=O0LMrNg--h4",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T15:54:21+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Coupe du monde U17 : Le Sénégal BAT la FRANCE et PRIVE les Bleuets de la médaille de bronze",
+    "url": "https://www.youtube.com/watch?v=sTuJ7clcVXc",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T15:00:58+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Why do they sometimes aim for triple 19 in darts?",
+    "url": "https://www.youtube.com/watch?v=4aV4zpHKa-E",
+    "channel": "Tifo Sports (The Athletic)",
+    "published": "2026-12-13T15:00:20+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Biathlon : Dans l’intimité d’Océane Michelon, la nouvelle pépite française",
+    "url": "https://www.youtube.com/watch?v=28rle3CfHTg",
+    "channel": "L'Équipe",
+    "published": "2026-12-13T11:00:11+00:00",
     "topic": "football"
    },
    {
@@ -248,49 +1161,35 @@
     "topic": "football"
    },
    {
-    "title": "Biathlon : Éric Perrot, les coulisses d’une préparation hors norme",
-    "url": "https://www.youtube.com/watch?v=ky1U8TuMhx8",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T17:00:28+00:00",
+    "title": "Why do they kick the ball out so often in rugby?",
+    "url": "https://www.youtube.com/watch?v=F5Vm09KbW5I",
+    "channel": "Tifo Sports (The Athletic)",
+    "published": "2026-12-10T15:00:30+00:00",
     "topic": "football"
    },
    {
-    "title": "Badminton : Delphine Delrue et Thom Gicquel QUALIFIÉS pour la finale en mixte aux World Tour Finals",
-    "url": "https://www.youtube.com/watch?v=sovSNUdAhRk",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T16:24:52+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Biathlon : SANS-FAUTE et PODIUM pour Océane Michelon devant son public, Kirkkeide victorieuse",
-    "url": "https://www.youtube.com/watch?v=71qQ3zoRn4o",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T16:02:27+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Quel coéquipier serait le plus susceptible de piquer le dernier snack de Louis ? #lequipe #rugby",
-    "url": "https://www.youtube.com/watch?v=pqC2WGj60c4",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T15:00:15+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Biathlon : Samuelsson en PATRON devant Wright, Éric Perrot pénalisé par une faute",
-    "url": "https://www.youtube.com/watch?v=zPTzcdJB2aE",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T13:52:23+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Les crimes du surfeur mytho, un documentaire L’Équipe #lequipe #sports #zidane",
-    "url": "https://www.youtube.com/watch?v=2ToEq4JUHIE",
-    "channel": "L'Équipe",
-    "published": "2026-12-12T13:00:13+00:00",
+    "title": "Why some American sports teams lose on purpose",
+    "url": "https://www.youtube.com/watch?v=IoQpUhL4ZkY",
+    "channel": "Tifo Sports (The Athletic)",
+    "published": "2026-12-09T15:00:19+00:00",
     "topic": "football"
    }
   ],
   "f1": [
+   {
+    "title": "F1 2026 Season Montage",
+    "url": "https://www.youtube.com/watch?v=-IQaTiYfF54",
+    "channel": "FORMULA 1",
+    "published": "2026-12-13T17:00:24+00:00",
+    "topic": "f1"
+   },
+   {
+    "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
+    "url": "https://www.youtube.com/watch?v=vEg5tEG0kSw",
+    "channel": "FORMULA 1",
+    "published": "2026-12-13T15:00:34+00:00",
+    "topic": "f1"
+   },
    {
     "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
     "url": "https://www.youtube.com/watch?v=jVLBTdbMxzs",
@@ -327,6 +1226,13 @@
     "topic": "f1"
    },
    {
+    "title": "Why Honda’s 2027 F1 engine is already in trouble",
+    "url": "https://www.youtube.com/watch?v=yHucgy6MuHI",
+    "channel": "The Race",
+    "published": "2026-12-12T10:10:46+00:00",
+    "topic": "f1"
+   },
+   {
     "title": "Rafael Camara Wins Overtake Of The Month! 🤩",
     "url": "https://www.youtube.com/watch?v=pvYpJd-H7So",
     "channel": "FORMULA 1",
@@ -334,21 +1240,182 @@
     "topic": "f1"
    },
    {
-    "title": "The Story of the 2026 F1 Season",
-    "url": "https://www.youtube.com/watch?v=r8I-z77bQzA",
-    "channel": "FORMULA 1",
-    "published": "2026-12-11T18:30:28+00:00",
+    "title": "Why Perez already set F1 exit date 🚪",
+    "url": "https://www.youtube.com/watch?v=b0RtyubsC4M",
+    "channel": "The Race",
+    "published": "2026-12-11T10:32:12+00:00",
     "topic": "f1"
    },
    {
-    "title": "Kimi's Predictions Were Spot On! 👏",
-    "url": "https://www.youtube.com/watch?v=60u78SUSP1s",
-    "channel": "FORMULA 1",
-    "published": "2026-12-11T18:12:39+00:00",
+    "title": "Why Alonso felt \"borderline unsafe\" 🤔",
+    "url": "https://www.youtube.com/watch?v=ZrL7t4YAFbc",
+    "channel": "The Race",
+    "published": "2026-12-09T09:40:26+00:00",
+    "topic": "f1"
+   },
+   {
+    "title": "First clues on how F1 2027 is shaping up",
+    "url": "https://www.youtube.com/watch?v=bzVJVSvLb8w",
+    "channel": "The Race",
+    "published": "2026-12-08T16:56:24+00:00",
+    "topic": "f1"
+   },
+   {
+    "title": "The twisted irony behind Verstappen’s 2026 F1 criticism  👀",
+    "url": "https://www.youtube.com/watch?v=VkntyP4zboQ",
+    "channel": "The Race",
+    "published": "2026-12-07T12:24:54+00:00",
     "topic": "f1"
    }
   ],
   "markets": [
+   {
+    "title": "Appetites: How to have a really great hangover | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=POILmca0psY",
+    "channel": "Financial Times",
+    "published": "2026-12-13T23:00:34+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Vance tells CEOs the 'era of globalism is over'",
+    "url": "https://www.youtube.com/watch?v=eXKyJHsT9mo",
+    "channel": "Reuters",
+    "published": "2026-12-13T18:29:07+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Israeli police blast water cannon at protesters blocking Tel Aviv highway",
+    "url": "https://www.youtube.com/watch?v=C061Aa9q8B4",
+    "channel": "Reuters",
+    "published": "2026-12-13T17:47:46+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Pope Leo to appoint his first cardinals, including New York's archbishop",
+    "url": "https://www.youtube.com/watch?v=DXZWxjy7M08",
+    "channel": "Reuters",
+    "published": "2026-12-13T17:37:16+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "G20 in Miami, Lutnick in the Hot Seat",
+    "url": "https://www.youtube.com/watch?v=rjWceZ_Wnbs",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T16:36:06+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Du placard au jackpot : la revanche du raffinage",
+    "url": "https://www.youtube.com/watch?v=RiXF34kwHGw",
+    "channel": "Les Echos",
+    "published": "2026-12-13T16:30:40+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Sans elles, les satellites ne servent à rien : focus sur les gigantesques antennes au sol",
+    "url": "https://www.youtube.com/watch?v=n3dqNnOH3BA",
+    "channel": "BFM Business",
+    "published": "2026-12-13T16:00:35+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Bookmarked: News Stories On Our Reading List",
+    "url": "https://www.youtube.com/watch?v=dsSifi_CWkE",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T15:59:35+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+    "url": "https://www.youtube.com/watch?v=rtsQNqs_F3g",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T15:54:13+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+    "url": "https://www.youtube.com/watch?v=GAB21MQ9wPw",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T15:43:17+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+    "url": "https://www.youtube.com/watch?v=vfeoLPrw2k8",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T15:38:31+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Serbia factory blasts, Trump and Ukraine, Milwaukee mosque shooting | Reuters World News",
+    "url": "https://www.youtube.com/watch?v=re257HD7WcQ",
+    "channel": "Reuters",
+    "published": "2026-12-13T15:05:19+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Why Americans Keep Spending at Christmas",
+    "url": "https://www.youtube.com/watch?v=gENyZWich6o",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T15:00:29+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Disney’s Gaming Ambitions Raise Child Safety Concerns",
+    "url": "https://www.youtube.com/watch?v=827jYp3SkhM",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T14:40:38+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Explosives factory smolders after blasts destroy Belgrade neighborhood",
+    "url": "https://www.youtube.com/watch?v=QZDVGlyxPxA",
+    "channel": "Reuters",
+    "published": "2026-12-13T14:18:48+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "WARNING: GRAPHIC CONTENT: Survivors recount deadly Russian attack on Zaporizhzhia bus",
+    "url": "https://www.youtube.com/watch?v=loMW_SmMrF4",
+    "channel": "Reuters",
+    "published": "2026-12-13T14:06:01+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+    "url": "https://www.youtube.com/watch?v=rr3CVbcYhLY",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T14:03:46+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "🎲 Johnson, Black lead London 'Jumanji: Open World' premiere",
+    "url": "https://www.youtube.com/watch?v=BHNsTJH8RZM",
+    "channel": "Reuters",
+    "published": "2026-12-13T14:00:19+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Guild CEO on the responsibility she will never delegate to AI",
+    "url": "https://www.youtube.com/watch?v=M6_iu1q-FOE",
+    "channel": "CNBC Television",
+    "published": "2026-12-13T14:00:04+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Comment QGIS a changé la vie de Jules Grandin (et des milliers de cartographes)",
+    "url": "https://www.youtube.com/watch?v=nGksNWoS1s8",
+    "channel": "Les Echos",
+    "published": "2026-12-13T09:30:40+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "cette Aston Martin coûte aussi cher qu’un appartement",
+    "url": "https://www.youtube.com/watch?v=ejeClA2MvmQ",
+    "channel": "BFM Business",
+    "published": "2026-12-13T08:01:54+00:00",
+    "topic": "markets"
+   },
    {
     "title": "Survivors describe Serbian explosives factory blasts hitting their homes",
     "url": "https://www.youtube.com/watch?v=IjXQ56QLErs",
@@ -357,61 +1424,464 @@
     "topic": "markets"
    },
    {
-    "title": "Catalan separatist leader Puigdemont returns from nine-year exile",
-    "url": "https://www.youtube.com/watch?v=1SE0IVDwPNQ",
-    "channel": "Reuters",
-    "published": "2026-12-12T19:44:27+00:00",
+    "title": "Scott Boras on if the MLB will miss games this season",
+    "url": "https://www.youtube.com/watch?v=l7pE40IdoNE",
+    "channel": "CNBC Television",
+    "published": "2026-12-12T14:00:05+00:00",
     "topic": "markets"
    },
    {
-    "title": "The Women's World Cup draw is in, but equal pay questions simmer",
-    "url": "https://www.youtube.com/watch?v=U6QwiOi9ZoY",
-    "channel": "Reuters",
-    "published": "2026-12-12T19:04:56+00:00",
+    "title": "L’Europe face à l’urgence : entre montée des extrêmes au pouvoir, Trump, Poutine et l’Ukraine",
+    "url": "https://www.youtube.com/watch?v=KJTaKflpJzc",
+    "channel": "BFM Business",
+    "published": "2026-12-12T11:00:06+00:00",
     "topic": "markets"
    },
    {
-    "title": "🎭 Broadway's 'Mix and Master' spins tale of Bronx record shop's fate",
-    "url": "https://www.youtube.com/watch?v=U7AVC8dt_jw",
-    "channel": "Reuters",
-    "published": "2026-12-12T19:00:01+00:00",
+    "title": "Comment l'A400M s'adapte-t-il aux conflits de haute intensité ?",
+    "url": "https://www.youtube.com/watch?v=XO88gNWS5pQ",
+    "channel": "BFM Business",
+    "published": "2026-12-12T10:01:32+00:00",
     "topic": "markets"
    },
    {
-    "title": "All I want for Christmas is an F1 car (engine not included)",
-    "url": "https://www.youtube.com/watch?v=gBO-wHXcYXA",
-    "channel": "Reuters",
-    "published": "2026-12-12T15:41:42+00:00",
+    "title": "Embarqués avec un commando français dans l'A400M !",
+    "url": "https://www.youtube.com/watch?v=rwfdKohM42k",
+    "channel": "BFM Business",
+    "published": "2026-12-12T10:00:38+00:00",
     "topic": "markets"
    },
    {
-    "title": "Young mathematicians wonder where they fit in as AI upends their field",
-    "url": "https://www.youtube.com/watch?v=wGTpOPBYHDI",
-    "channel": "Reuters",
-    "published": "2026-12-12T15:14:24+00:00",
+    "title": "David Lisnard, le candidat de la French Tech ? Charlie vous explique pourquoi",
+    "url": "https://www.youtube.com/watch?v=rvTPBJ7mNMI",
+    "channel": "Les Echos",
+    "published": "2026-12-12T09:30:18+00:00",
     "topic": "markets"
    },
    {
-    "title": "Trump says Putin agreed to a holiday ceasefire",
-    "url": "https://www.youtube.com/watch?v=a2Ewsu-Sp3Q",
-    "channel": "Reuters",
-    "published": "2026-12-12T14:37:58+00:00",
+    "title": "How the plan to topple Iran's regime fell apart | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=h70ZQ7FcTEc",
+    "channel": "Financial Times",
+    "published": "2026-12-12T07:00:17+00:00",
     "topic": "markets"
    },
    {
-    "title": "US shutdown, Serbia explosion and Alice Huang | Reuters World News",
-    "url": "https://www.youtube.com/watch?v=QIIqV5cXAcw",
-    "channel": "Reuters",
-    "published": "2026-12-12T14:33:33+00:00",
+    "title": "Who's buying Texas's future data centre capacity? | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=yOvsNcxJCxs",
+    "channel": "Financial Times",
+    "published": "2026-12-12T03:11:27+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Mad Money: Cramer’s Must-Know Rules for New Investors 12/11/26 - Audio Only",
+    "url": "https://www.youtube.com/watch?v=YEEyZyy5MdA",
+    "channel": "CNBC Television",
+    "published": "2026-12-12T00:08:17+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "If Fed has to raise rates more it could be very damaging to bank stocks, says RBC's Gerard Cassidy",
+    "url": "https://www.youtube.com/watch?v=WiXeNOBlYRo",
+    "channel": "CNBC Television",
+    "published": "2026-12-11T22:58:58+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Cyber attacks are reaching 'apocalypse' levels, says Silverado Policy's Dmitri Alperovitch",
+    "url": "https://www.youtube.com/watch?v=i-dUlKwIDmM",
+    "channel": "CNBC Television",
+    "published": "2026-12-11T22:18:37+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "C'est votre argent - Bulle IA : on panique ?",
+    "url": "https://www.youtube.com/watch?v=VdxVmBdMZcQ",
+    "channel": "BFM Business",
+    "published": "2026-12-11T22:06:55+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Your money is still safe from cyber attacks, says Valley Bank CEO Ira Robbins",
+    "url": "https://www.youtube.com/watch?v=m9zevoXOUSk",
+    "channel": "CNBC Television",
+    "published": "2026-12-11T21:37:45+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Market Close: Stocks End Week Lower, Energy Stocks Tank, Cybersecurity Concerns Grow",
+    "url": "https://www.youtube.com/watch?v=kpixnHjrIVo",
+    "channel": "CNBC Television",
+    "published": "2026-12-11T21:37:16+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard",
+    "url": "https://www.youtube.com/watch?v=wLUCg8TQsik",
+    "channel": "CNBC Television",
+    "published": "2026-12-11T21:36:49+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Datacenters : 344 projets passent l'audit de l'ercot",
+    "url": "https://www.youtube.com/watch?v=3MJSP8Gm9F8",
+    "channel": "BFM Business",
+    "published": "2026-12-11T17:59:44+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Pourquoi 3 groupes européens se disputent deux nouveaux ports sur le canal de Panama",
+    "url": "https://www.youtube.com/watch?v=EHLodLU_nTQ",
+    "channel": "Les Echos",
+    "published": "2026-12-11T17:52:08+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Les projets de datacenters retardés",
+    "url": "https://www.youtube.com/watch?v=_ER5aJv3QZA",
+    "channel": "BFM Business",
+    "published": "2026-12-11T17:26:00+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "What will be in Andy Burnham’s 10-year plan? | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=Q9qXy5t679Q",
+    "channel": "Financial Times",
+    "published": "2026-12-11T17:00:38+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Can the Democrats unravel Trump’s agenda? | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=Hb_XZ54Ojdg",
+    "channel": "Financial Times",
+    "published": "2026-12-11T12:27:47+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Comment Shopify est passé d’une boutique de snowboards à géant de l’e-commerce ? Clarisse t'explique",
+    "url": "https://www.youtube.com/watch?v=zicJWq7BV00",
+    "channel": "Les Echos",
+    "published": "2026-12-11T09:30:38+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Israel’s Gadi Eisenkot wins confidence vote to form a new government | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM",
+    "channel": "Financial Times",
+    "published": "2026-12-11T04:33:38+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Putin vows to expand Crimea corridor and push deeper into Ukraine | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=2Mxy-TT67eM",
+    "channel": "Financial Times",
+    "published": "2026-12-10T23:21:50+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Can Europe and Russia stumble into war? | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=pMJK4ULm0dA",
+    "channel": "Financial Times",
+    "published": "2026-12-10T17:30:26+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Eau, électricité… OpenAI révèle ce que consomme ChatGPT pour chaque requête. Olivier t'explique",
+    "url": "https://www.youtube.com/watch?v=mNNh9e6KwaA",
+    "channel": "Les Echos",
+    "published": "2026-12-10T17:30:24+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Aésio Mutuelle | On vous dit que la santé au travail, c’est d’abord un coût…",
+    "url": "https://www.youtube.com/watch?v=X_Q8t_rjm4s",
+    "channel": "Les Echos",
+    "published": "2026-12-10T15:00:07+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Artex : l'outil chinois qui a visé le FBI, la CIA et l'Europe. Clarisse t'explique",
+    "url": "https://www.youtube.com/watch?v=cpptXAZHvvg",
+    "channel": "Les Echos",
+    "published": "2026-12-10T09:30:18+00:00",
     "topic": "markets"
    }
   ],
-  "ai-semis": [],
-  "transport": [],
-  "aerospace": [],
+  "ai-semis": [
+   {
+    "title": "The Rise and Fall of the United Air Monopoly",
+    "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+    "channel": "Asianometry",
+    "published": "2026-12-13T23:00:10+00:00",
+    "topic": "ai-semis"
+   },
+   {
+    "title": "Jensen Rehired, Encryption Scary! // The Tech Poutine 11th December 2026",
+    "url": "https://www.youtube.com/watch?v=-n7rNvzMmz0",
+    "channel": "TechTechPotato",
+    "published": "2026-12-12T06:31:50+00:00",
+    "topic": "ai-semis"
+   },
+   {
+    "title": "The Soviet UNIX Connected a Dying Country",
+    "url": "https://www.youtube.com/watch?v=82bDdAJ_UnI",
+    "channel": "Asianometry",
+    "published": "2026-12-10T23:00:06+00:00",
+    "topic": "ai-semis"
+   }
+  ],
+  "transport": [
+   {
+    "title": "FreightWaves Today | December 11",
+    "url": "https://www.youtube.com/watch?v=Lp7Bw5Y6u_M",
+    "channel": "FreightWaves",
+    "published": "2026-12-12T07:22:01+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "The Nuclear Verdict that could Change Freight Brokerages Forever | Freight Expectations",
+    "url": "https://www.youtube.com/watch?v=BchUgqKFxic",
+    "channel": "FreightWaves",
+    "published": "2026-12-11T21:30:12+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "FreightWaves Today | December 11",
+    "url": "https://www.youtube.com/watch?v=I3Ja7MJKOac",
+    "channel": "FreightWaves",
+    "published": "2026-12-11T21:00:13+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "Can Freight Brokers Survive Another Nuclear Verdict?",
+    "url": "https://www.youtube.com/watch?v=JmKF1EwBd0o",
+    "channel": "FreightWaves",
+    "published": "2026-12-11T19:43:47+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "TQL Hit With $396M Nuclear Verdict: What It Means For Brokers",
+    "url": "https://www.youtube.com/watch?v=TMxm85P8lcA",
+    "channel": "FreightWaves",
+    "published": "2026-12-11T18:19:14+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "Six Trucking Bankruptcies, $1.5M Cocaine Bust & Amazon Delivery Robots | Morning Minute",
+    "url": "https://www.youtube.com/watch?v=u2WHn0wRzeM",
+    "channel": "FreightWaves",
+    "published": "2026-12-11T14:00:21+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "Inflation stickiness hits supply chains",
+    "url": "https://www.youtube.com/watch?v=85I_dLfG3nI",
+    "channel": "FreightWaves",
+    "published": "2026-12-10T19:40:47+00:00",
+    "topic": "transport"
+   },
+   {
+    "title": "Spot Rates Exploding: What Shippers Need to Know",
+    "url": "https://www.youtube.com/watch?v=Sm2lxVJYZJw",
+    "channel": "FreightWaves",
+    "published": "2026-12-10T19:13:01+00:00",
+    "topic": "transport"
+   }
+  ],
+  "aerospace": [
+   {
+    "title": "How Blue Origin and SpaceX will support NASA's Artemis Program - Intrepid Museum Astro Live",
+    "url": "https://www.youtube.com/watch?v=LzuTO4MeSPg",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-13T21:49:56+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "My God It's Full Of Stars & Galaxies & Nebula - NASA's New Space Telescope",
+    "url": "https://www.youtube.com/watch?v=5g4nDorwFAg",
+    "channel": "Scott Manley",
+    "published": "2026-12-13T20:21:56+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "First Starship Super Heavy Booster Moves to Florida GigaBay",
+    "url": "https://www.youtube.com/watch?v=4CcgHzvZv0k",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-13T15:23:19+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "The First Starship Super Heavy Booster Docking at KSC",
+    "url": "https://www.youtube.com/watch?v=MKdsEyM6diY",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-12T23:25:33+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "SpaceX Starship Booster 24 arrives into Florida",
+    "url": "https://www.youtube.com/watch?v=z5q_y1twPgY",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-12T17:54:30+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "SpaceX Conducts Static Fire of Booster 23 + The Flame Trench",
+    "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-12T01:50:59+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "What comes next for the Space Development Agency",
+    "url": "https://www.youtube.com/watch?v=QHor8z3U_Xo",
+    "channel": "SpaceNews",
+    "published": "2026-12-12T01:09:51+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "SpaceX Launches Falcon 9 with USSF-321",
+    "url": "https://www.youtube.com/watch?v=xLMwPl33QMU",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-11T01:14:37+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Boosters On The Move - Starbase Summary",
+    "url": "https://www.youtube.com/watch?v=9SaA12dPc2s",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-11T00:44:24+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Swedish Defense Minister Jonson worries Ukraine may not be getting enough support from its allies.",
+    "url": "https://www.youtube.com/watch?v=5NOKoRLcuFI",
+    "channel": "Breaking Defense",
+    "published": "2026-12-11T00:00:13+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Why it’s risky for the Pentagon to get into the shipbuilding business",
+    "url": "https://www.youtube.com/watch?v=rdRlcPLjo9s",
+    "channel": "Breaking Defense",
+    "published": "2026-12-10T19:48:30+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "NASA Is Speed Running Their Nuclear Powered Space Mission",
+    "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
+    "channel": "Scott Manley",
+    "published": "2026-12-10T18:07:45+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "How U.S. Army Soldiers Train with the Stryker Combat Vehicle",
+    "url": "https://www.youtube.com/watch?v=KCfVSjDOics",
+    "channel": "Defense News",
+    "published": "2026-12-10T15:00:48+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "A new test for Space Force acquisition",
+    "url": "https://www.youtube.com/watch?v=gTZ14su175g",
+    "channel": "SpaceNews",
+    "published": "2026-12-10T15:00:37+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "How much money does the Pentagon want to modernize its arsenal of munitions?",
+    "url": "https://www.youtube.com/watch?v=Jj9KzZg6A-8",
+    "channel": "Breaking Defense",
+    "published": "2026-12-10T02:00:09+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Yes, Starship's Next Launch is Almost Here! | Starship Update",
+    "url": "https://www.youtube.com/watch?v=SxKTwwmowts",
+    "channel": "NASASpaceflight",
+    "published": "2026-12-10T00:01:10+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "A top US admiral called China's recent alleged space weapons test a \"brazen act.\" | Breaking Defense",
+    "url": "https://www.youtube.com/watch?v=-jmQb6ntYqA",
+    "channel": "Breaking Defense",
+    "published": "2026-12-10T00:00:24+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Rep. Joe Courtney on Navy shipbuilding, bipartisan priorities and Trump’s battleship",
+    "url": "https://www.youtube.com/watch?v=7Q9N88BGsHg",
+    "channel": "Breaking Defense",
+    "published": "2026-12-09T19:09:23+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
+    "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
+    "channel": "Scott Manley",
+    "published": "2026-12-09T18:45:16+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "Finding the gaps in space situational awareness",
+    "url": "https://www.youtube.com/watch?v=OtsOAuUBlZI",
+    "channel": "SpaceNews",
+    "published": "2026-12-09T18:01:01+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "How Lockheed is approaching the growing missile and missile defense market",
+    "url": "https://www.youtube.com/watch?v=iCb-phDAwVs",
+    "channel": "Breaking Defense",
+    "published": "2026-12-09T16:54:50+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "The Pentagon needs $45B in new missile money, comptroller says",
+    "url": "https://www.youtube.com/watch?v=rv03Sng7SoU",
+    "channel": "Breaking Defense",
+    "published": "2026-12-09T16:25:37+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "The White House is publicly pushing for a $1.5 trillion defense budget, but its chances are slim.",
+    "url": "https://www.youtube.com/watch?v=pcZteGojvrg",
+    "channel": "Breaking Defense",
+    "published": "2026-12-08T23:00:33+00:00",
+    "topic": "aerospace"
+   },
+   {
+    "title": "What Keeps the M1 Abrams Ready for the Battlefield",
+    "url": "https://www.youtube.com/watch?v=q0FMtIfUkCc",
+    "channel": "Defense News",
+    "published": "2026-12-08T12:48:47+00:00",
+    "topic": "aerospace"
+   }
+  ],
   "minerals": [],
-  "energy": [],
+  "energy": [
+   {
+    "title": "Podcast episode: Are the world’s electricity grids ready for what’s next?",
+    "url": "https://www.youtube.com/watch?v=LGNFqQFMyRU",
+    "channel": "IEA",
+    "published": "2026-12-10T10:36:30+00:00",
+    "topic": "energy"
+   }
+  ],
   "crypto": [
+   {
+    "title": "“You guys need to put more orders in.”",
+    "url": "https://www.youtube.com/watch?v=sRIX9KQTYHw",
+    "channel": "Into the Cryptoverse (Benjamin Cowen)",
+    "published": "2026-12-13T16:59:48+00:00",
+    "topic": "crypto"
+   },
+   {
+    "title": "Grant Cardone: Real Estate Bitcoin Hybrid - ITC Conference 2026",
+    "url": "https://www.youtube.com/watch?v=kv-m8EFYvi8",
+    "channel": "Into the Cryptoverse (Benjamin Cowen)",
+    "published": "2026-12-13T15:38:26+00:00",
+    "topic": "crypto"
+   },
    {
     "title": "“Something we talk about next year.”",
     "url": "https://www.youtube.com/watch?v=BgIZGStJ6CU",
@@ -441,6 +1911,20 @@
     "topic": "crypto"
    },
    {
+    "title": "Why Bitwise Is Publishing Its ETF Addresses",
+    "url": "https://www.youtube.com/watch?v=kG2uosLo758",
+    "channel": "CoinDesk",
+    "published": "2026-12-11T20:31:17+00:00",
+    "topic": "crypto"
+   },
+   {
+    "title": "Kids Lost $17M While Institutions Made $200M: Inside NYC's Case Against Prediction Markets",
+    "url": "https://www.youtube.com/watch?v=oGoF7_hd8QQ",
+    "channel": "CoinDesk",
+    "published": "2026-12-11T17:15:19+00:00",
+    "topic": "crypto"
+   },
+   {
     "title": "“Listen to other people’s opinions as well.”",
     "url": "https://www.youtube.com/watch?v=QaovBQ64T_4",
     "channel": "Into the Cryptoverse (Benjamin Cowen)",
@@ -455,36 +1939,228 @@
     "topic": "crypto"
    },
    {
-    "title": "“This is an opportunity.”",
-    "url": "https://www.youtube.com/watch?v=Q8Gg5Jz10H4",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-11T02:55:35+00:00",
+    "title": "Bitcoin's Bottom Is 'Very Close,' But $60K Is the Real Test",
+    "url": "https://www.youtube.com/watch?v=h5QGkH16w5w",
+    "channel": "CoinDesk",
+    "published": "2026-12-10T17:03:37+00:00",
     "topic": "crypto"
    },
    {
-    "title": "Cem Karsan: An Opportunity is Coming -  Fireside Chat with David Lin - ITC Conference 2026",
-    "url": "https://www.youtube.com/watch?v=_ceE_4LS4cQ",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-10T21:52:19+00:00",
+    "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks",
+    "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw",
+    "channel": "CoinDesk",
+    "published": "2026-12-10T08:21:00+00:00",
+    "topic": "crypto"
+   },
+   {
+    "title": "Kevin Warsh: “My first look isn’t to what’s happening in the stock market.”",
+    "url": "https://www.youtube.com/watch?v=GrAMp1dij7g",
+    "channel": "CoinDesk",
+    "published": "2026-12-09T21:09:30+00:00",
+    "topic": "crypto"
+   },
+   {
+    "title": "Fed Chair Warsh: Cyber Is \"Top of Mind\"",
+    "url": "https://www.youtube.com/watch?v=uqKDHvgLfyw",
+    "channel": "CoinDesk",
+    "published": "2026-12-09T20:11:02+00:00",
+    "topic": "crypto"
+   },
+   {
+    "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the ‘Best Performing’ in 2026",
+    "url": "https://www.youtube.com/watch?v=hMNusT6Zzlg",
+    "channel": "CoinDesk",
+    "published": "2026-12-07T19:36:31+00:00",
     "topic": "crypto"
    }
   ],
-  "tennis": [],
-  "luxury": [],
-  "robotics": [],
+  "tennis": [
+   {
+    "title": "Your 2026 Next Gen ATP Finals Champ 🇪🇸🏆",
+    "url": "https://www.youtube.com/watch?v=jvwfuX2G2rU",
+    "channel": "Tennis TV",
+    "published": "2026-12-13T18:49:00+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Landaluce Takes On Blanch For The Title 🔥🏆 | Next Gen ATP Finals Final Highlights",
+    "url": "https://www.youtube.com/watch?v=WXtZsAuV2fg",
+    "channel": "Tennis TV",
+    "published": "2026-12-13T18:32:58+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "EVERY ATP 500 Final in 2026 🏆🔥",
+    "url": "https://www.youtube.com/watch?v=7d9hWKLCC4E",
+    "channel": "Tennis TV",
+    "published": "2026-12-13T13:30:13+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Arthur Fils Did That 🥹",
+    "url": "https://www.youtube.com/watch?v=T61ylhPrErA",
+    "channel": "Tennis TV",
+    "published": "2026-12-13T12:30:23+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Landaluce Takes On Sakamoto & Blanch vs Kumstat Tense Battle 🔥 | Next Gen ATP Finals Semi-Finals",
+    "url": "https://www.youtube.com/watch?v=qLE66ttJDw0",
+    "channel": "Tennis TV",
+    "published": "2026-12-12T22:13:47+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Every Championship Point & Trophy Lift From The 2026 ATP Season! 🏆",
+    "url": "https://www.youtube.com/watch?v=AcD96sESaFg",
+    "channel": "Tennis TV",
+    "published": "2026-12-12T13:30:38+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "VAR Drama In Tense Blanch vs Schwaerzler Match 👀 | Next Gen ATP Finals Match Highlights",
+    "url": "https://www.youtube.com/watch?v=V24SOdFlxTw",
+    "channel": "Tennis TV",
+    "published": "2026-12-11T23:40:44+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "VAR Drama At Next Gen 👀📺",
+    "url": "https://www.youtube.com/watch?v=rfGGSOEg1m8",
+    "channel": "Tennis TV",
+    "published": "2026-12-11T23:05:14+00:00",
+    "topic": "tennis"
+   }
+  ],
+  "luxury": [
+   {
+    "title": "Luca de Meo on Transforming Kering for Luxury's Next Decade | The BoF Podcast",
+    "url": "https://www.youtube.com/watch?v=0Rs8oSe3kiA",
+    "channel": "Business of Fashion",
+    "published": "2026-12-11T19:09:12+00:00",
+    "topic": "luxury"
+   }
+  ],
+  "robotics": [
+   {
+    "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+    "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+    "channel": "NVIDIA",
+    "published": "2026-12-11T20:30:17+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+    "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
+    "channel": "NVIDIA",
+    "published": "2026-12-10T18:45:59+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "Driving Mission Impact in Government With Accelerated Computing",
+    "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
+    "channel": "NVIDIA",
+    "published": "2026-12-10T00:36:20+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+    "url": "https://www.youtube.com/watch?v=7af1WflDD2U",
+    "channel": "NVIDIA",
+    "published": "2026-12-09T22:18:23+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+    "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g",
+    "channel": "NVIDIA",
+    "published": "2026-12-09T20:36:14+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "How to Use AI to Accelerate Quantum Computing",
+    "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4",
+    "channel": "NVIDIA",
+    "published": "2026-12-09T17:30:50+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "How is AI changing molecular discovery?",
+    "url": "https://www.youtube.com/watch?v=1gU7bYJtAag",
+    "channel": "NVIDIA",
+    "published": "2026-12-09T16:41:34+00:00",
+    "topic": "robotics"
+   },
+   {
+    "title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
+    "url": "https://www.youtube.com/watch?v=T7MbX0Lcnrc",
+    "channel": "NVIDIA",
+    "published": "2026-12-09T16:33:33+00:00",
+    "topic": "robotics"
+   }
+  ],
   "us": [
    {
-    "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
-    "url": "https://www.youtube.com/watch?v=VyTg4ReOMHY",
+    "title": "NBC Nightly News Full Episode - Dec. 13",
+    "url": "https://www.youtube.com/watch?v=pnMFFvxrxmI",
     "channel": "NBC News",
-    "published": "2026-12-13T04:22:19+00:00",
+    "published": "2026-12-14T00:43:37+00:00",
     "topic": "us"
    },
    {
-    "title": "Republicans projected to win Louisiana runoff elections",
-    "url": "https://www.youtube.com/watch?v=ZGwLGGtcv14",
+    "title": "Meet the ‘Hogfarmers’: Football superfans supporting kids battling cancer",
+    "url": "https://www.youtube.com/watch?v=MNkcjObOZDo",
     "channel": "NBC News",
-    "published": "2026-12-13T04:06:19+00:00",
+    "published": "2026-12-14T00:36:28+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
+    "url": "https://www.youtube.com/watch?v=O30pUKLMxdo",
+    "channel": "NBC News",
+    "published": "2026-12-14T00:35:54+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
+    "url": "https://www.youtube.com/watch?v=MJcfvMR0ank",
+    "channel": "NBC News",
+    "published": "2026-12-14T00:33:03+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "President Trump to host world leaders for G20 summit",
+    "url": "https://www.youtube.com/watch?v=GBYykWNP8Xw",
+    "channel": "NBC News",
+    "published": "2026-12-14T00:29:44+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "UnitedHealthcare CEO’s family requests life sentence for Luigi Mangione",
+    "url": "https://www.youtube.com/watch?v=FWkYbirzJGk",
+    "channel": "NBC News",
+    "published": "2026-12-14T00:29:39+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Violent protests in Israel over new government",
+    "url": "https://www.youtube.com/watch?v=B99S-GpRk5E",
+    "channel": "NBC News",
+    "published": "2026-12-14T00:29:38+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Smoking car rolls backwards into high-speed traffic",
+    "url": "https://www.youtube.com/watch?v=2zBk9aIzM1s",
+    "channel": "NBC News",
+    "published": "2026-12-13T23:10:45+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Are the U.S. and China heading for a space race?",
+    "url": "https://www.youtube.com/watch?v=8cOT4B0nzIw",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-13T18:00:08+00:00",
     "topic": "us"
    },
    {
@@ -516,45 +2192,10 @@
     "topic": "us"
    },
    {
-    "title": "Steve Kornacki signs off after the final election night of 2026",
-    "url": "https://www.youtube.com/watch?v=PKcKt9CZBmo",
-    "channel": "NBC News",
-    "published": "2026-12-13T03:37:11+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "LIVE: Kornacki Cam: Watch Steve analyze Louisiana House runoff races | NBC News",
-    "url": "https://www.youtube.com/watch?v=cUKeefrvaXI",
-    "channel": "NBC News",
-    "published": "2026-12-13T03:04:44+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "NBC Nightly News Full Episode - Dec. 12",
-    "url": "https://www.youtube.com/watch?v=pHKF_DDSiF4",
-    "channel": "NBC News",
-    "published": "2026-12-13T03:03:49+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Nationwide rallies call for justice for Jacky Liang",
-    "url": "https://www.youtube.com/watch?v=ZZ4EEOYpQLA",
-    "channel": "NBC News",
-    "published": "2026-12-13T02:28:34+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Thousands march for chef who died after Brooklyn subway beating",
-    "url": "https://www.youtube.com/watch?v=hUiBs7xY8YI",
-    "channel": "NBC News",
-    "published": "2026-12-13T00:27:03+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Good News: 6-year-old best friends reunite in early holiday surprise",
-    "url": "https://www.youtube.com/watch?v=wRkxNGONvjM",
-    "channel": "NBC News",
-    "published": "2026-12-13T00:26:58+00:00",
+    "title": "WATCH: ‘The era of globalism is over,’ Vance tells business leaders in Florida ahead of G20 summit",
+    "url": "https://www.youtube.com/watch?v=hhL3kFwde0g",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T23:58:38+00:00",
     "topic": "us"
    },
    {
@@ -584,77 +2225,722 @@
     "channel": "CBS News",
     "published": "2026-12-12T23:15:32+00:00",
     "topic": "us"
+   },
+   {
+    "title": "Court: Kelly can’t be punished for ‘refuse illegal orders’ video",
+    "url": "https://www.youtube.com/watch?v=0XrRNgjxlXg",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T21:00:08+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "WATCH: Trump weighs in on funding bill he signed, Russia-Ukraine war, upcoming G20 summit",
+    "url": "https://www.youtube.com/watch?v=ryooRAXZYVE",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T19:46:34+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump, Putin agree to holiday ceasefires and prisoner swap",
+    "url": "https://www.youtube.com/watch?v=VjC1ptHnGOM",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T19:00:29+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "The issues China's Xi will face in the coming months",
+    "url": "https://www.youtube.com/watch?v=Qmhs3QJawpI",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T18:00:22+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Does gender influence seasonal affective disorder?",
+    "url": "https://www.youtube.com/watch?v=W1m8IG_p6mQ",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T17:00:21+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "1 killed in ‘targeted attack’ at Milwaukee mosque, police say",
+    "url": "https://www.youtube.com/watch?v=DWV4x9_Kajs",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-12T16:30:37+00:00",
+    "topic": "us"
    }
   ],
   "europe": [
    {
-    "title": "Why is everybody so worked up about tofu? | DW News",
-    "url": "https://www.youtube.com/watch?v=CRd2HXvlMTU",
-    "channel": "DW News",
-    "published": "2026-12-13T07:00:07+00:00",
+    "title": "Snow Forecast (2026/12/14)",
+    "url": "https://www.youtube.com/watch?v=X1pIH0saCqM",
+    "channel": "euronews",
+    "published": "2026-12-14T00:01:06+00:00",
     "topic": "europe"
    },
    {
-    "title": "She's challenging misogyny in Taiwan's rap scene | DW News",
-    "url": "https://www.youtube.com/watch?v=Erq97of5i0M",
-    "channel": "DW News",
-    "published": "2026-12-13T06:00:39+00:00",
+    "title": "Serbia investigates possible sabotage and tightens security after massive munitions blast | BBC News",
+    "url": "https://www.youtube.com/watch?v=nNqHRxTPSOc",
+    "channel": "BBC News",
+    "published": "2026-12-13T22:54:40+00:00",
     "topic": "europe"
    },
    {
-    "title": "AI hacking tools fuel cyberattacks on essential services: Can governments keep up? | DW News",
-    "url": "https://www.youtube.com/watch?v=-urhJ0GJwW0",
+    "title": "Saudi-backed Yemeni government forces clash with Houthis in Taiz | DW News",
+    "url": "https://www.youtube.com/watch?v=i2dPK0f-YLU",
     "channel": "DW News",
-    "published": "2026-12-13T05:30:00+00:00",
+    "published": "2026-12-13T22:45:28+00:00",
     "topic": "europe"
    },
    {
-    "title": "Why mathematics still needs humans | DW News",
-    "url": "https://www.youtube.com/watch?v=3rP_-eUPujU",
+    "title": "Germany's F-35 pilots take flight amid concerns over US dependence | DW News",
+    "url": "https://www.youtube.com/watch?v=vHJEvcXrcZ0",
     "channel": "DW News",
-    "published": "2026-12-13T05:00:31+00:00",
+    "published": "2026-12-13T22:00:16+00:00",
     "topic": "europe"
    },
    {
-    "title": "Child chess prodigy in the making? | DW News",
-    "url": "https://www.youtube.com/watch?v=7D_jg7Uyovk",
+    "title": "Deadly factory blast prompts tighter security at Serbia's defense sites | DW News",
+    "url": "https://www.youtube.com/watch?v=PKyCyBHuROg",
     "channel": "DW News",
-    "published": "2026-12-13T04:51:28+00:00",
+    "published": "2026-12-13T21:06:27+00:00",
     "topic": "europe"
    },
    {
-    "title": "Israelis rally for and against new government | DW News",
-    "url": "https://www.youtube.com/watch?v=0p90b1B3BLo",
-    "channel": "DW News",
-    "published": "2026-12-13T03:56:24+00:00",
+    "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+    "url": "https://www.youtube.com/watch?v=Bv0ttMTbdu4",
+    "channel": "euronews",
+    "published": "2026-12-13T20:08:35+00:00",
     "topic": "europe"
    },
    {
-    "title": "Should we worry about AI agents making secret plans? | DW News",
-    "url": "https://www.youtube.com/watch?v=riLxwbYG1y0",
-    "channel": "DW News",
-    "published": "2026-12-13T02:10:11+00:00",
+    "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+    "url": "https://www.youtube.com/watch?v=Rwrsq0YPizg",
+    "channel": "euronews",
+    "published": "2026-12-13T20:05:08+00:00",
     "topic": "europe"
    },
    {
-    "title": "Trump and Putin agree holiday truce. Where does that leave Ukraine? | DW News",
-    "url": "https://www.youtube.com/watch?v=y_lVbCe4j-Y",
+    "title": "What could Israel's new government mean for Gaza? | DW News",
+    "url": "https://www.youtube.com/watch?v=IkseR0PwUjY",
     "channel": "DW News",
-    "published": "2026-12-12T23:00:17+00:00",
+    "published": "2026-12-13T19:46:39+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Silence after the disaster: Looking for clues • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=E0v5m2xMSSs",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T19:16:33+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "French Presidential hopeful David Lisnard gathers 15,000 people at first campaign rally in Lyon",
+    "url": "https://www.youtube.com/watch?v=FjyXiuU2OHk",
+    "channel": "euronews",
+    "published": "2026-12-13T18:35:51+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "French Presidential hopeful David Lisnard gathers 15,000 people at first campaign rally in Lyon",
+    "url": "https://www.youtube.com/watch?v=Z-OTTw0PZYE",
+    "channel": "euronews",
+    "published": "2026-12-13T18:35:51+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Gaza doctors say they saved baby after mother killed in Israeli strike | DW News",
+    "url": "https://www.youtube.com/watch?v=YCQXTn4lag0",
+    "channel": "DW News",
+    "published": "2026-12-13T18:32:05+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "A leg-acy: Digging up William the Conqueror • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=W4nFXYtzEr0",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T18:28:25+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Should everyone pay for the BBC? | BBC Newscast",
+    "url": "https://www.youtube.com/watch?v=wvVbE36B9Wo",
+    "channel": "BBC News",
+    "published": "2026-12-13T18:00:35+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast",
+    "url": "https://www.youtube.com/watch?v=7y5IY1k3t7E",
+    "channel": "euronews",
+    "published": "2026-12-13T17:26:59+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast",
+    "url": "https://www.youtube.com/watch?v=9g-TOpcber0",
+    "channel": "euronews",
+    "published": "2026-12-13T17:26:57+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\" • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=lUldsOChT5s",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:08:38+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "David Lisnard slams political violence and calls for \"spirit of independence\" • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=f4OlmICsbDo",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:07:48+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "REPLAY: David Lisnard launches presidential campaign • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=RT0x38CpJGQ",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T17:06:32+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Latest news bulletin | December 13th, 2026 – Evening",
+    "url": "https://www.youtube.com/watch?v=nMA98MDcbuU",
+    "channel": "euronews",
+    "published": "2026-12-13T17:05:10+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "What we know about the Serbia munitions factory blast | BBC News",
+    "url": "https://www.youtube.com/watch?v=psc4-3DstQE",
+    "channel": "BBC News",
+    "published": "2026-12-13T16:30:58+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "French right-wing mayor Lisnard launches presidential campaign • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=tI7mwZgHaw4",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T15:53:49+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "New Israeli Foreing Minister Lapid decries \"human tragedy\" in Gaza • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=SlmSHhgUPtA",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T15:52:35+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Inside Serbian town of Baric after deadly factory blast. #Serbia #Baric #BBCNews",
+    "url": "https://www.youtube.com/watch?v=rXjI7e31eLk",
+    "channel": "BBC News",
+    "published": "2026-12-13T14:20:37+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Escaped tiger recaptured after eight-day search in India | DW News",
+    "url": "https://www.youtube.com/watch?v=-hsbuo3Wipk",
+    "channel": "DW News",
+    "published": "2026-12-13T14:00:26+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Israel to probe October 7 failures • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=FZilbugq9Es",
+    "channel": "FRANCE 24 English",
+    "published": "2026-12-13T13:46:14+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Netanyahu supporters clash with Israeli police in Tel Aviv | DW News",
+    "url": "https://www.youtube.com/watch?v=PBTjIwSWRn8",
+    "channel": "DW News",
+    "published": "2026-12-13T12:42:56+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Brazil hopes World Cup will accelerate women's football boom | DW News",
+    "url": "https://www.youtube.com/watch?v=iFBrciA-zcQ",
+    "channel": "DW News",
+    "published": "2026-12-13T12:38:00+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "BBC boss Brittin says council tax mechanism 'is not great'. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=1EdaGD0gDUs",
+    "channel": "BBC News",
+    "published": "2026-12-13T12:30:01+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "What do we know about cause of Serbia factory explosion? #Baric #Serbia #Belgrade #BBCNews",
+    "url": "https://www.youtube.com/watch?v=WWp4zifzuyw",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:30:49+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Can you die from a broken heart? | BBC News",
+    "url": "https://www.youtube.com/watch?v=ELsfrKaoscA",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:30:30+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Angela Rayner on 'blight of vape shops' on high street. #BBCNews | BBC News",
+    "url": "https://www.youtube.com/watch?v=EVDWzCEfkBw",
+    "channel": "BBC News",
+    "published": "2026-12-13T11:02:06+00:00",
     "topic": "europe"
    }
   ],
-  "brics": [],
+  "brics": [
+   {
+    "title": "US-Iran Clash Over Hormuz Intensifies as Tehran Defends Explosive Five-Tanker Claim",
+    "url": "https://www.youtube.com/watch?v=5viBDCEBXqo",
+    "channel": "Firstpost",
+    "published": "2026-12-14T00:46:37+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "'CIVILIANS AS HUMAN SHIELDS': Bukele Announces New Haiti Tactics! Accuses Gangs Of Using Civilians",
+    "url": "https://www.youtube.com/watch?v=Ga9OIpyF4A4",
+    "channel": "Firstpost",
+    "published": "2026-12-14T00:45:08+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Satellite images show devastation of Serbia blast | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=uBHa2rO6GTw",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-14T00:23:07+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "7 year old boy recounts 73 days in ICE detention | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=CqtwygJ7-gM",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:47:51+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israeli forces kill 7-year-old girl as deadly attacks continue in Gaza",
+    "url": "https://www.youtube.com/watch?v=2MOC9LzTjYY",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:45:38+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israel’s Yair Lapid vows to curb settler violence but rules out Palestinian statehood",
+    "url": "https://www.youtube.com/watch?v=vPCj7OqbXak",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T23:07:03+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "‘Russia’s A G20 Member, Zelenskiy’s Not’: Trump Gives Putin The Red Carpet, Kyiv The Cold Shoulder",
+    "url": "https://www.youtube.com/watch?v=mIG_PK75zIo",
+    "channel": "Firstpost",
+    "published": "2026-12-13T23:00:09+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Saudi-backed Yemeni government forces clash with Houthis in Taiz | DW News",
+    "url": "https://www.youtube.com/watch?v=i2dPK0f-YLU",
+    "channel": "DW News",
+    "published": "2026-12-13T22:45:28+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Pentagon Systems Breached, Foreign Hackers Hit US Military | WION Top Stories",
+    "url": "https://www.youtube.com/watch?v=XkR0tbcDBc4",
+    "channel": "WION",
+    "published": "2026-12-13T22:30:23+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US measles outbreak: Health workers battle to vaccinate Amish community",
+    "url": "https://www.youtube.com/watch?v=6qNX_IezKAg",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T22:30:23+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "'Meloni...Listen to the People!': Police Use Water Cannons As Anti-Meloni Protest Turns Violent",
+    "url": "https://www.youtube.com/watch?v=tuIAPGiZSfY",
+    "channel": "Firstpost",
+    "published": "2026-12-13T22:30:10+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Germany's F-35 pilots take flight amid concerns over US dependence | DW News",
+    "url": "https://www.youtube.com/watch?v=vHJEvcXrcZ0",
+    "channel": "DW News",
+    "published": "2026-12-13T22:00:16+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Somalia relaunches its national airline after a 35-year hiatus",
+    "url": "https://www.youtube.com/watch?v=Wvv6Y6Gzybw",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T21:57:16+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+    "url": "https://www.youtube.com/watch?v=oFUB56pvEJQ",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T21:53:15+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Iran Orders Nationwide Shutdown to Conserve Fuel as U.S. Blockade Deepens Crisis | Top Stories",
+    "url": "https://www.youtube.com/watch?v=Zfnts74boIc",
+    "channel": "WION",
+    "published": "2026-12-13T21:30:15+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Russia-Ukraine War LIVE: Ukraine Launches 600+ Drones Towards Moscow, Russia Retaliates | WION",
+    "url": "https://www.youtube.com/watch?v=7JxVAQ6KZSU",
+    "channel": "WION",
+    "published": "2026-12-13T21:24:33+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Bibi's Power Struggle, Netanyahu Refuses to Back Down Calls New Israeli Government ‘Dangerous’",
+    "url": "https://www.youtube.com/watch?v=M37Mo5g5pHE",
+    "channel": "Firstpost",
+    "published": "2026-12-13T21:15:07+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Deadly factory blast prompts tighter security at Serbia's defense sites | DW News",
+    "url": "https://www.youtube.com/watch?v=PKyCyBHuROg",
+    "channel": "DW News",
+    "published": "2026-12-13T21:06:27+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Afghanistan Launches Retaliatory Strikes on Pakistan | WION Top Stories",
+    "url": "https://www.youtube.com/watch?v=N73rHJ8sjRI",
+    "channel": "WION",
+    "published": "2026-12-13T20:30:17+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+    "url": "https://www.youtube.com/watch?v=bS4KwVqqYyA",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-13T20:21:53+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "‘Only India-Russia Can Together...’: Patrick Cronin On Global Power Shift | G20 Dialogues In Miami",
+    "url": "https://www.youtube.com/watch?v=0klUiXR_seo",
+    "channel": "Firstpost",
+    "published": "2026-12-13T20:20:41+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "What could Israel's new government mean for Gaza? | DW News",
+    "url": "https://www.youtube.com/watch?v=IkseR0PwUjY",
+    "channel": "DW News",
+    "published": "2026-12-13T19:46:39+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Turkish Cooperation and Coordination Agency provides support to Serbia explosion victims",
+    "url": "https://www.youtube.com/watch?v=IYz4vg5yrnw",
+    "channel": "TRT World",
+    "published": "2026-12-13T19:30:24+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Netanyahu supporters blocking Tel Aviv highway hit with police water cannons",
+    "url": "https://www.youtube.com/watch?v=EZLNpMe7uIM",
+    "channel": "TRT World",
+    "published": "2026-12-13T19:06:39+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Serbia Blast LIVE: Serbia Faces Aftermath of Deadly Blasts Near Belgrade | WION Live",
+    "url": "https://www.youtube.com/watch?v=jmFE8pvC01k",
+    "channel": "WION",
+    "published": "2026-12-13T18:53:12+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Deadly Milwaukee shooting highlights rising Islamophobia in US",
+    "url": "https://www.youtube.com/watch?v=2VpjgEh_UOg",
+    "channel": "TRT World",
+    "published": "2026-12-13T18:40:04+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "60 Palestinians detained in Israeli raids in Occupied West Bank",
+    "url": "https://www.youtube.com/watch?v=Gpg70wEkxxs",
+    "channel": "TRT World",
+    "published": "2026-12-13T18:37:42+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Counter-protesters chase Jake Lang away from Milwaukee Islamic Center",
+    "url": "https://www.youtube.com/watch?v=N1vNfvZ6NLw",
+    "channel": "TRT World",
+    "published": "2026-12-13T18:36:02+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "First Major Snowfall of Season Blankets Moscow | WION Shorts",
+    "url": "https://www.youtube.com/watch?v=ZLHXaG0AExU",
+    "channel": "WION",
+    "published": "2026-12-13T18:32:13+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Gaza doctors say they saved baby after mother killed in Israeli strike | DW News",
+    "url": "https://www.youtube.com/watch?v=YCQXTn4lag0",
+    "channel": "DW News",
+    "published": "2026-12-13T18:32:05+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Krampus Creatures With Terrifying Masks and Clanging Bells Storm Munich's Old Town | WION Shorts",
+    "url": "https://www.youtube.com/watch?v=yVtDE86H53g",
+    "channel": "WION",
+    "published": "2026-12-13T18:31:17+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Miami Gears Up for 21st G20 Summit | WION News",
+    "url": "https://www.youtube.com/watch?v=QyIYGanmDps",
+    "channel": "WION",
+    "published": "2026-12-13T18:30:33+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "LIVE: 'Americans Are Paying For Trump's...': Shri Thanedar At Firstpost's G20 Dialogues In Miami",
+    "url": "https://www.youtube.com/watch?v=zMlneHBzfOA",
+    "channel": "Firstpost",
+    "published": "2026-12-13T17:22:49+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "G20 Dialogues LIVE: Can Energy Security & Climate Justice Coexist? | Firstpost Mega Summit In Miami",
+    "url": "https://www.youtube.com/watch?v=Pm9iFIt1WLk",
+    "channel": "Firstpost",
+    "published": "2026-12-13T15:10:27+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Escaped tiger recaptured after eight-day search in India | DW News",
+    "url": "https://www.youtube.com/watch?v=-hsbuo3Wipk",
+    "channel": "DW News",
+    "published": "2026-12-13T14:00:26+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "A decade of attacks targeting mosques across the West",
+    "url": "https://www.youtube.com/watch?v=N0tN8nfopwo",
+    "channel": "TRT World",
+    "published": "2026-12-13T13:08:34+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Serbia declares three days of mourning after deadly Baric factory blasts",
+    "url": "https://www.youtube.com/watch?v=f81tdU1ggpc",
+    "channel": "TRT World",
+    "published": "2026-12-13T12:56:02+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Netanyahu supporters clash with Israeli police in Tel Aviv | DW News",
+    "url": "https://www.youtube.com/watch?v=PBTjIwSWRn8",
+    "channel": "DW News",
+    "published": "2026-12-13T12:42:56+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Brazil hopes World Cup will accelerate women's football boom | DW News",
+    "url": "https://www.youtube.com/watch?v=iFBrciA-zcQ",
+    "channel": "DW News",
+    "published": "2026-12-13T12:38:00+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Older Britons risk arrest supporting pro-Palestine activists",
+    "url": "https://www.youtube.com/watch?v=dKR_J0QRkhw",
+    "channel": "TRT World",
+    "published": "2026-12-13T11:33:04+00:00",
+    "topic": "brics"
+   }
+  ],
   "qwatch": [
+   {
+    "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+    "url": "https://www.youtube.com/watch?v=xYiE5qLtfp0",
+    "channel": "David Bombal",
+    "published": "2026-12-13T15:00:14+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "HackTheBox - Connected",
+    "url": "https://www.youtube.com/watch?v=5SMxQaghDhU",
+    "channel": "IppSec",
+    "published": "2026-12-12T15:00:10+00:00",
+    "topic": "qwatch"
+   },
    {
     "title": "Do You Know What AI Is Running in Your Company Right Now?",
     "url": "https://www.youtube.com/watch?v=c0Q4TW7bVcY",
     "channel": "NetworkChuck",
     "published": "2026-12-12T13:45:17+00:00",
     "topic": "qwatch"
+   },
+   {
+    "title": "God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://www.youtube.com/watch?v=38doGobtS88",
+    "channel": "Black Hat",
+    "published": "2026-12-11T16:53:06+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "CrocoRat Delivery Trick",
+    "url": "https://www.youtube.com/watch?v=TNzjxU_yfbY",
+    "channel": "John Hammond",
+    "published": "2026-12-11T16:33:15+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "OSINT Capture the Flag!",
+    "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+    "channel": "John Hammond",
+    "published": "2026-12-11T15:57:00+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+    "url": "https://www.youtube.com/watch?v=cY_L4BWX0P0",
+    "channel": "David Bombal",
+    "published": "2026-12-11T15:00:27+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "This Malware Hides Inside a Google DNS Lookup",
+    "url": "https://www.youtube.com/watch?v=uOl963VB3oA",
+    "channel": "John Hammond",
+    "published": "2026-12-11T14:00:22+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DC35 Call for Artists",
+    "url": "https://www.youtube.com/watch?v=Eke_k_YRpM4",
+    "channel": "DEF CON",
+    "published": "2026-12-09T20:57:24+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "Patching NemesIIS Isn't Enough",
+    "url": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
+    "channel": "John Hammond",
+    "published": "2026-12-09T20:00:30+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "nemesIIS",
+    "url": "https://www.youtube.com/watch?v=wQmqdYomwac",
+    "channel": "John Hammond",
+    "published": "2026-12-09T18:49:19+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "Industrial Control Logic",
+    "url": "https://www.youtube.com/watch?v=tzsInx2b0wY",
+    "channel": "John Hammond",
+    "published": "2026-12-08T17:06:13+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+    "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+    "channel": "John Hammond",
+    "published": "2026-12-08T06:34:36+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Scams @ Scale: Defending Public Safety w Agentic Micro-SOCs - Vinay Sachidananda",
+    "url": "https://www.youtube.com/watch?v=NXA1PXYxJC4",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Prompt Injection to Full Compromise - Gal Zror",
+    "url": "https://www.youtube.com/watch?v=OXMU1EGiRD0",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Invisible Hands Hijacking AI Browsers -  Gal Zror",
+    "url": "https://www.youtube.com/watch?v=P8hKC4XgYmo",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1- PSV - Our Fight Against Scams -  Assistant Commissioner of Police Aileen Yap",
+    "url": "https://www.youtube.com/watch?v=WslzMbFhhbE",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Composable PET Zoo Blueprint for Cross-Agency Safety Analytics - Miguel Felipe",
+    "url": "https://www.youtube.com/watch?v=Wv6DYa-xzd0",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Scale the Pyramid: Automating Malware Analysis w Karton & MCPs - Ng Yoon Yik",
+    "url": "https://www.youtube.com/watch?v=_2GQgrAnYmM",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "DEF CON SG1 - PSV - Covert Channels to Impact: Detect C2, Strengthen Natl Resilience - Brad Woodberg",
+    "url": "https://www.youtube.com/watch?v=oGVGGmGP4Pw",
+    "channel": "DEF CON",
+    "published": "2026-12-08T02:06:34+00:00",
+    "topic": "qwatch"
+   },
+   {
+    "title": "How We Built the NOC",
+    "url": "https://www.youtube.com/watch?v=-b2jCL6Cio8",
+    "channel": "Black Hat",
+    "published": "2026-12-07T17:15:00+00:00",
+    "topic": "qwatch"
    }
   ],
   "rwatch": [
+   {
+    "title": "My God It's Full Of Stars & Galaxies & Nebula - NASA's New Space Telescope",
+    "url": "https://www.youtube.com/watch?v=5g4nDorwFAg",
+    "channel": "Scott Manley",
+    "published": "2026-12-13T20:21:56+00:00",
+    "topic": "rwatch"
+   },
+   {
+    "title": "The Insane Engineering of Nokia 3310",
+    "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A",
+    "channel": "Real Engineering",
+    "published": "2026-12-12T16:04:26+00:00",
+    "topic": "rwatch"
+   },
    {
     "title": "Beat Army!",
     "url": "https://www.youtube.com/watch?v=5NBU01JCve4",
@@ -670,6 +2956,13 @@
     "topic": "rwatch"
    },
    {
+    "title": "Who else agrees with our flight test pilot Malcolm? 😎 #A350",
+    "url": "https://www.youtube.com/watch?v=FssRziNikIY",
+    "channel": "Airbus",
+    "published": "2026-12-11T11:30:04+00:00",
+    "topic": "rwatch"
+   },
+   {
     "title": "NASA Is Speed Running Their Nuclear Powered Space Mission",
     "url": "https://www.youtube.com/watch?v=gLWCeRRRf2I",
     "channel": "Scott Manley",
@@ -677,10 +2970,38 @@
     "topic": "rwatch"
    },
    {
+    "title": "What Is Point Cloud Toolbox?",
+    "url": "https://www.youtube.com/watch?v=P2Bu3SOAFzo",
+    "channel": "MATLAB",
+    "published": "2026-12-10T14:14:53+00:00",
+    "topic": "rwatch"
+   },
+   {
     "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
     "url": "https://www.youtube.com/watch?v=u8V1trxeehk",
     "channel": "Scott Manley",
     "published": "2026-12-09T18:45:16+00:00",
+    "topic": "rwatch"
+   },
+   {
+    "title": "The tiny metal strip that DOOMED Concorde",
+    "url": "https://www.youtube.com/watch?v=jsUBuQz76xc",
+    "channel": "Real Engineering",
+    "published": "2026-12-08T18:53:09+00:00",
+    "topic": "rwatch"
+   },
+   {
+    "title": "Aircraft Analysis with the Aero.FixedWing Object",
+    "url": "https://www.youtube.com/watch?v=e-Ndzeivovk",
+    "channel": "MATLAB",
+    "published": "2026-12-08T14:14:50+00:00",
+    "topic": "rwatch"
+   },
+   {
+    "title": "The Flaw in This Nuclear Fusion Breakthrough",
+    "url": "https://www.youtube.com/watch?v=_opk2rZzUEg",
+    "channel": "Real Engineering",
+    "published": "2026-12-07T18:39:56+00:00",
     "topic": "rwatch"
    },
    {
@@ -693,69 +3014,6 @@
   ]
  },
  "errors": [
-  "franceinfo: HTTP Error 503: Service Unavailable",
-  "HugoDécrypte – Actus du jour: HTTP Error 503: Service Unavailable",
-  "Le Monde: HTTP Error 503: Service Unavailable",
-  "FRANCE 24: HTTP Error 503: Service Unavailable",
-  "Le Dessous des Cartes – ARTE: HTTP Error 503: Service Unavailable",
-  "Al Jazeera English: HTTP Error 503: Service Unavailable",
-  "BBC News: HTTP Error 503: Service Unavailable",
-  "Arab News: HTTP Error 503: Service Unavailable",
-  "Al Arabiya English: HTTP Error 503: Service Unavailable",
-  "Asharq News: HTTP Error 503: Service Unavailable",
-  "i24NEWS English: HTTP Error 503: Service Unavailable",
-  "PGA TOUR: HTTP Error 503: Service Unavailable",
-  "LIV Golf: HTTP Error 503: Service Unavailable",
-  "Golf Channel: HTTP Error 503: Service Unavailable",
-  "World Rugby: HTTP Error 503: Service Unavailable",
-  "RugbyPass: HTTP Error 503: Service Unavailable",
-  "Six Nations Rugby: HTTP Error 503: Service Unavailable",
-  "Tifo Sports (The Athletic): HTTP Error 503: Service Unavailable",
-  "Sky Sports Football: HTTP Error 503: Service Unavailable",
-  "The Race: HTTP Error 503: Service Unavailable",
-  "Bloomberg Television: HTTP Error 503: Service Unavailable",
-  "Financial Times: HTTP Error 503: Service Unavailable",
-  "BFM Business: HTTP Error 503: Service Unavailable",
-  "Les Echos: HTTP Error 503: Service Unavailable",
-  "CNBC Television: HTTP Error 503: Service Unavailable",
-  "TechTechPotato: HTTP Error 503: Service Unavailable",
-  "Asianometry: HTTP Error 503: Service Unavailable",
-  "FreightWaves: HTTP Error 503: Service Unavailable",
-  "NASASpaceflight: HTTP Error 503: Service Unavailable",
-  "Scott Manley: HTTP Error 503: Service Unavailable",
-  "Breaking Defense: HTTP Error 503: Service Unavailable",
-  "SpaceNews: HTTP Error 503: Service Unavailable",
-  "Defense News: HTTP Error 503: Service Unavailable",
-  "Benchmark Mineral Intelligence: HTTP Error 503: Service Unavailable",
-  "IEA: HTTP Error 503: Service Unavailable",
-  "CoinDesk: HTTP Error 503: Service Unavailable",
-  "Tennis TV: HTTP Error 503: Service Unavailable",
-  "Business of Fashion: HTTP Error 503: Service Unavailable",
-  "NVIDIA: HTTP Error 503: Service Unavailable",
-  "PBS NewsHour: HTTP Error 503: Service Unavailable",
-  "Associated Press: HTTP Error 503: Service Unavailable",
-  "euronews: HTTP Error 503: Service Unavailable",
-  "FRANCE 24 English: HTTP Error 503: Service Unavailable",
-  "BBC News: HTTP Error 503: Service Unavailable",
-  "WION: HTTP Error 503: Service Unavailable",
-  "CGTN: HTTP Error 404: Not Found",
-  "Al Jazeera English: HTTP Error 503: Service Unavailable",
-  "DW News: HTTP Error 503: Service Unavailable",
-  "Firstpost: HTTP Error 503: Service Unavailable",
-  "TRT World: HTTP Error 503: Service Unavailable",
-  "IppSec: HTTP Error 503: Service Unavailable",
-  "John Hammond: HTTP Error 503: Service Unavailable",
-  "David Bombal: HTTP Error 503: Service Unavailable",
-  "13Cubed: HTTP Error 503: Service Unavailable",
-  "DEF CON: HTTP Error 503: Service Unavailable",
-  "Black Hat: HTTP Error 503: Service Unavailable",
-  "The Efficient Engineer: HTTP Error 503: Service Unavailable",
-  "Real Engineering: HTTP Error 503: Service Unavailable",
-  "Everyday Astronaut: HTTP Error 503: Service Unavailable",
-  "Brian Douglas: HTTP Error 503: Service Unavailable",
-  "Steve Brunton: HTTP Error 503: Service Unavailable",
-  "MATLAB: HTTP Error 503: Service Unavailable",
-  "Mustard: HTTP Error 503: Service Unavailable",
-  "Airbus: HTTP Error 503: Service Unavailable"
+  "CGTN: HTTP Error 404: Not Found"
  ]
 }
