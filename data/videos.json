@@ -1,7 +1,14 @@
 {
- "generatedAt": "2026-12-26T21:49:53.163919+00:00",
+ "generatedAt": "2026-12-27T05:45:07.706192+00:00",
  "topics": {
   "fr-national": [
+   {
+    "title": "Le journal de 13h de France Télévisions - 27 Dec 2026",
+    "url": "https://www.youtube.com/watch?v=rVyA0JL4VhY",
+    "channel": "franceinfo",
+    "published": "2026-12-27T05:00:03+00:00",
+    "topic": "fr-national"
+   },
    {
     "title": "Le président cubain promet \"l'enfer sur terre\" à tout agresseur : Trump va-t-il intervenir à Cuba ?",
     "url": "https://www.youtube.com/watch?v=9bquFRvzYj4",
@@ -45,13 +52,6 @@
     "topic": "fr-national"
    },
    {
-    "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
-    "url": "https://www.youtube.com/watch?v=nwvYFTnwJS4",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-26T19:32:48+00:00",
-    "topic": "fr-national"
-   },
-   {
     "title": "Irak : Le musée de Mossoul s'apprête à rouvrir grâce aux experts français",
     "url": "https://www.youtube.com/watch?v=FCPLRCUgV84",
     "channel": "franceinfo",
@@ -59,24 +59,10 @@
     "topic": "fr-national"
    },
    {
-    "title": "Vols dans les magasins : Quand des commerçants utilisent l'IA pour repérer les voleurs",
-    "url": "https://www.youtube.com/watch?v=nPCcELhtAMM",
-    "channel": "franceinfo",
-    "published": "2026-12-26T19:28:01+00:00",
-    "topic": "fr-national"
-   },
-   {
     "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
     "url": "https://www.youtube.com/watch?v=DkD-oieXYNA",
     "channel": "Le Monde",
     "published": "2026-12-26T17:32:26+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Si vous avez utilisé l’IA en 2026, vous n’êtes pas prêts pour 2027",
-    "url": "https://www.youtube.com/watch?v=pnLJDe3aBUY",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-26T17:21:21+00:00",
     "topic": "fr-national"
    },
    {
@@ -101,27 +87,6 @@
     "topic": "fr-national"
    },
    {
-    "title": "Le Français Cédric Doumbè a mis KO le youtubeur et boxeur americain Jake Paul",
-    "url": "https://www.youtube.com/watch?v=plqWmNgzRww",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-25T11:30:55+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Les dates de la présidentielle viennent de changer, les conséquences sont nombreuses",
-    "url": "https://www.youtube.com/watch?v=0uOO8x5tpnw",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-24T18:42:09+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Bonne nouvelle : un bébé de 6 mois a reçu une double greffe des poumons",
-    "url": "https://www.youtube.com/watch?v=lnOiS6CQa1k",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-24T15:01:41+00:00",
-    "topic": "fr-national"
-   },
-   {
     "title": "ONU : Catherine Pollard devient la première femme à la tête de l'organisation",
     "url": "https://www.youtube.com/watch?v=7HXUgaMurXM",
     "channel": "Le Monde",
@@ -129,24 +94,10 @@
     "topic": "fr-national"
    },
    {
-    "title": "Cet étudiant français a disparu depuis plus de 10 jours en Allemagne",
-    "url": "https://www.youtube.com/watch?v=XnE-Tg7gYOc",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-24T10:07:09+00:00",
-    "topic": "fr-national"
-   },
-   {
     "title": "Guerre en Ukraine : une première nuit de trêve respectée à l’occasion des fêtes",
     "url": "https://www.youtube.com/watch?v=P4XnZorJABM",
     "channel": "Le Monde",
     "published": "2026-12-24T07:52:05+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Gardez des billets chez vous, alerte l’Europe",
-    "url": "https://www.youtube.com/watch?v=MEA7Ll8v2WY",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-23T21:00:07+00:00",
     "topic": "fr-national"
    },
    {
@@ -161,13 +112,6 @@
     "url": "https://www.youtube.com/watch?v=6J42HfwNf2s",
     "channel": "Le Monde",
     "published": "2026-12-23T19:00:49+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "La guerre est déclarée entre les USA et la Chine sur l’IA",
-    "url": "https://www.youtube.com/watch?v=guczDCEKed0",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-22T19:09:19+00:00",
     "topic": "fr-national"
    }
   ],
@@ -245,10 +189,108 @@
   ],
   "me-region": [
    {
-    "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-    "url": "https://www.youtube.com/watch?v=kS5Y6B5LJIg",
+    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=s4px91-GrC0",
     "channel": "Al Jazeera English",
-    "published": "2026-12-26T21:35:52+00:00",
+    "published": "2026-12-27T05:04:57+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Chad's military says 56 soldiers killed in Boko Haram attack in Lake Chad region",
+    "url": "https://www.youtube.com/watch?v=9gT11OLlGaE",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T04:38:08+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israel releases footage of deadly airstrike in southern Syria | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=49dL912TNrQ",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T04:10:01+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Protesters tear down posters of Shah Rukh Khan’s latest film | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=fuRKmjt-N0M",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T03:42:06+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=vbaYO95fv0I",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T03:17:23+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Sudan-Ethiopia border crossing closed as fighting intensifies and tensions rise",
+    "url": "https://www.youtube.com/watch?v=RP7uC7a616w",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T02:36:24+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "A year of settler pogroms: Palestinians in the occupied West Bank live in fear",
+    "url": "https://www.youtube.com/watch?v=k43eA_wxkC0",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T01:40:34+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Clashes erupt at anti-government protests in Israel | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=wwpCEyLZgCM",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T01:35:19+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why is traditional Korean food struggling at home. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=pbDStPKevYw",
+    "channel": "BBC News",
+    "published": "2026-12-27T00:30:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Israel Police Say 13 Officers Injured in Tel Aviv Protest",
+    "url": "https://www.youtube.com/watch?v=og4vV1a4Cyg",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-26T23:53:33+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Pro-Netanyahu Protesters  Clash with Police  in Tel Aviv",
+    "url": "https://www.youtube.com/watch?v=mQwEGulgygk",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-26T23:51:17+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
+    "url": "https://www.youtube.com/watch?v=_ijK5UNvxSs",
+    "channel": "BBC News",
+    "published": "2026-12-26T23:19:12+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Emergency Crews Search Rubble After Israeli Strike in Lebanon",
+    "url": "https://www.youtube.com/watch?v=mfGBzV82T_w",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-26T23:12:34+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Protesters Block Tel Aviv Highway Over Eisenkot Government",
+    "url": "https://www.youtube.com/watch?v=oIGvSqUQoWY",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-26T22:07:36+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Fire Breaks Out in Beirut Apartment After Israeli Strike",
+    "url": "https://www.youtube.com/watch?v=UckMH9Z7g3U",
+    "channel": "Al Arabiya English",
+    "published": "2026-12-26T21:54:45+00:00",
     "topic": "me-region"
    },
    {
@@ -256,13 +298,6 @@
     "url": "https://www.youtube.com/watch?v=wDOL-y9mjnk",
     "channel": "Al Arabiya English",
     "published": "2026-12-26T21:32:21+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-    "url": "https://www.youtube.com/watch?v=GPnJqmc29VY",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T21:19:04+00:00",
     "topic": "me-region"
    },
    {
@@ -280,160 +315,6 @@
     "topic": "me-region"
    },
    {
-    "title": "المافيا الإيطالية.. إمبراطورية الجريمة في عالم الغذاء - الشرق الوثائقية",
-    "url": "https://www.youtube.com/watch?v=BZ4i-45Ens8",
-    "channel": "Asharq News",
-    "published": "2026-12-26T21:00:03+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Breaking News: Israel army says it targeted Hezbollah chief of staff near Beirut",
-    "url": "https://www.youtube.com/watch?v=0BvxYpv2EQI",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:51:11+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why did you convert to Christianity? | Busting MENA Myths (Part 2)",
-    "url": "https://www.youtube.com/watch?v=u0VU-YrD6tQ",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T20:47:37+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Travellers Walk to Beirut Airport Amid Roadblocks",
-    "url": "https://www.youtube.com/watch?v=GJo2K5fX05w",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-26T20:30:13+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-    "url": "https://www.youtube.com/watch?v=CwwKKzmeR08",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:19:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Handmade in Mexico, keeping traditions alive | Inside Latin America",
-    "url": "https://www.youtube.com/watch?v=VVqWF-J8pQo",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:00:39+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "كيف يتم قراءة المشهد حاليا في العراق؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=L0xTljZToGo",
-    "channel": "Asharq News",
-    "published": "2026-12-26T20:00:36+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Beirut airport road could stay blocked longer as Hezbollah protests escalate",
-    "url": "https://www.youtube.com/watch?v=SzeBKe7__Jw",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T19:56:36+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "كيف أنقذ خصم نتنياهو حكومته؟",
-    "url": "https://www.youtube.com/watch?v=yMKmYWFd3g8",
-    "channel": "Asharq News",
-    "published": "2026-12-26T19:50:52+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "تقدّم لوظيفة فوجد نفسه جندياً!",
-    "url": "https://www.youtube.com/watch?v=bFBQgQjfY3M",
-    "channel": "Asharq News",
-    "published": "2026-12-26T19:50:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Fire at Brazil Nursing Home Kills 14",
-    "url": "https://www.youtube.com/watch?v=VMg2Zw80_do",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-26T19:27:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Bangladesh tightens security along India as Sheikh Hasina plans return by Monday",
-    "url": "https://www.youtube.com/watch?v=0RzD1n2of2E",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T19:20:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "الفنانة يسرا ممثلة مصرية في ضيافة عبد اللطيف المناوي - بودكاست رؤية أخرى",
-    "url": "https://www.youtube.com/watch?v=2_aD2mzQo_Y",
-    "channel": "Asharq News",
-    "published": "2026-12-26T19:00:33+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Deputy Governor of Riyadh Region visits injured by Houthi attack",
-    "url": "https://www.youtube.com/watch?v=jhM-sJwdz9w",
-    "channel": "Arab News",
-    "published": "2026-12-26T18:54:16+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US Warship Spotted Off Cuba's Coast on Christmas Eve",
-    "url": "https://www.youtube.com/watch?v=Cow-0pQm5bI",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-26T18:50:15+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Passengers Climb Over Earth Barricades on Beirut Airport Road",
-    "url": "https://www.youtube.com/watch?v=rPXmJ9Co21o",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-26T18:47:39+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Hezbollah Supporters Renew Beirut Airport Road Blockade",
-    "url": "https://www.youtube.com/watch?v=BlZP-jYABOY",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-26T18:46:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "‘Hundreds killed’ in Lake Chad battle with Boko Haram",
-    "url": "https://www.youtube.com/watch?v=kuTLRiqJN6Q",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T18:42:38+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Dennis Ross warns Israel ‘cannot afford to lose America’ as bipartisan support erodes",
-    "url": "https://www.youtube.com/watch?v=7DspmFeG3qI",
-    "channel": "i24NEWS English",
-    "published": "2026-12-26T18:19:28+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "26/12 6PM GMT - 5 Top Stories",
-    "url": "https://www.youtube.com/watch?v=TP9LDuowPYI",
-    "channel": "Arab News",
-    "published": "2026-12-26T18:09:49+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "26/12 6PM GMT - 5 Top Stories",
-    "url": "https://www.youtube.com/watch?v=L5oxjvJR8ZY",
-    "channel": "Arab News",
-    "published": "2026-12-26T18:03:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "بيان الدفاع المدني السعودي بعد اعتراض وتدمير صاروخ كروز أطلقه الحوثيين باتجاه الرياض - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=Uyv9kOjfvfM",
-    "channel": "Asharq News",
-    "published": "2026-12-26T18:00:38+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Hezbollah supporters resume protests • FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=vD49ajXlWAg",
     "channel": "FRANCE 24 English",
@@ -445,13 +326,6 @@
     "url": "https://www.youtube.com/watch?v=PL0Ej3ryOFc",
     "channel": "FRANCE 24 English",
     "published": "2026-12-26T17:00:47+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "مباشر من عدن.. ماذا يحدث حاليا في الحديدة وميناء رأس عيسى؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=p4iifcm6YTg",
-    "channel": "Asharq News",
-    "published": "2026-12-26T17:00:38+00:00",
     "topic": "me-region"
    },
    {
@@ -483,24 +357,10 @@
     "topic": "me-region"
    },
    {
-    "title": "كيف يتم قراءة تحذير كتائب حزب الله للمواطنين بالإبتعاد عن السفارة الأميركية في بغداد؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=6rDSpU5LkIg",
-    "channel": "Asharq News",
-    "published": "2026-12-26T16:00:38+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Rescuers attempt to find survivors after deadly landslides in Ecuador. #BBCNews",
     "url": "https://www.youtube.com/watch?v=P4CtsQlpnHE",
     "channel": "BBC News",
     "published": "2026-12-26T15:56:51+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Does Israel’s media lean left? Jerusalem Post editor Zvika Klein weighs in",
-    "url": "https://www.youtube.com/watch?v=xyyMho70M2Y",
-    "channel": "i24NEWS English",
-    "published": "2026-12-26T15:55:00+00:00",
     "topic": "me-region"
    },
    {
@@ -518,31 +378,10 @@
     "topic": "me-region"
    },
    {
-    "title": "Hezbollah supporters block Beirut airport as anti-govt protests resume",
-    "url": "https://www.youtube.com/watch?v=KCTTi98VanE",
-    "channel": "Arab News",
-    "published": "2026-12-26T14:03:51+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "On set with the cast of the new Harry Potter TV series | BBC News",
     "url": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
     "channel": "BBC News",
     "published": "2026-12-26T14:00:18+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Yemeni forces continue to hit Houthi positions",
-    "url": "https://www.youtube.com/watch?v=5OiIIFXsMsk",
-    "channel": "Arab News",
-    "published": "2026-12-26T13:36:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Hezbollah supporters block Beirut airport road",
-    "url": "https://www.youtube.com/watch?v=E9-zXB9ZtXI",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T13:00:30+00:00",
     "topic": "me-region"
    },
    {
@@ -567,129 +406,10 @@
     "topic": "me-region"
    },
    {
-    "title": "Iran threatens to target US AI infrastructure in region if war resumes",
-    "url": "https://www.youtube.com/watch?v=95IhZ2wtuKs",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T07:04:16+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iranians mark Christmas season in Tehran hoping for peace and better future",
-    "url": "https://www.youtube.com/watch?v=crdcST6LooQ",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T06:14:09+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Is your brain creating your reality? | BBC Radical",
     "url": "https://www.youtube.com/watch?v=yxE-zGGq7cs",
     "channel": "BBC News",
     "published": "2026-12-26T06:00:01+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Hezbollah supporters clash with security forces as protests resume in Beirut",
-    "url": "https://www.youtube.com/watch?v=Wa_w3rRzPqQ",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T03:56:52+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israeli commander tells trainees to shoot Palestinian children as young as four",
-    "url": "https://www.youtube.com/watch?v=wbfdUdAVqlo",
-    "channel": "Middle East Eye",
-    "published": "2026-12-26T01:44:42+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why Athletic Club stands with Palestine",
-    "url": "https://www.youtube.com/watch?v=9iPT7c46mpI",
-    "channel": "Middle East Eye",
-    "published": "2026-12-25T19:21:14+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
-    "url": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
-    "channel": "BBC News",
-    "published": "2026-12-25T19:00:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "25/12 6PM GMT - 5 Top Stories",
-    "url": "https://www.youtube.com/watch?v=tQRUSuDC9zM",
-    "channel": "Arab News",
-    "published": "2026-12-25T18:02:59+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
-    "url": "https://www.youtube.com/watch?v=DhPvRqxozkM",
-    "channel": "BBC News",
-    "published": "2026-12-25T17:45:12+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Settlers set fire to Palestinian vehicles on Christmas",
-    "url": "https://www.youtube.com/watch?v=jNfuQoJIrJ4",
-    "channel": "Middle East Eye",
-    "published": "2026-12-25T17:21:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israeli settlers gather belongings after West Bank home demolitions",
-    "url": "https://www.youtube.com/watch?v=iOw_TWwijbc",
-    "channel": "Arab News",
-    "published": "2026-12-25T16:46:17+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Haftar's son named as Army Chief of East Libya",
-    "url": "https://www.youtube.com/watch?v=-43rISDdrIc",
-    "channel": "i24NEWS English",
-    "published": "2026-12-25T14:00:25+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "‘Dawn of Yemen’ operations continue combat missions against Houthis",
-    "url": "https://www.youtube.com/watch?v=70DsJZHIsQw",
-    "channel": "Arab News",
-    "published": "2026-12-25T13:08:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Debate: Is Israel on the verge of civil war as right-wing protests turn violent?",
-    "url": "https://www.youtube.com/watch?v=A-t8PqEWWEE",
-    "channel": "i24NEWS English",
-    "published": "2026-12-25T10:00:37+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why are French Jews choosing to study medicine in Eilat?",
-    "url": "https://www.youtube.com/watch?v=3mNKUxsJA0k",
-    "channel": "i24NEWS English",
-    "published": "2026-12-25T04:00:39+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Turkey moves closer to US F-35 deal as Ankara ditches Russian S-400 air defenses",
-    "url": "https://www.youtube.com/watch?v=MihVytXYygI",
-    "channel": "i24NEWS English",
-    "published": "2026-12-25T02:00:35+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Anti-government protesters congregate outside Arab lawmaker Tibi's home",
-    "url": "https://www.youtube.com/watch?v=-S0M1kXD74g",
-    "channel": "i24NEWS English",
-    "published": "2026-12-25T01:00:37+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israeli NGO backed for Nobel Peace Prize saves children with heart surgery in Ethiopia",
-    "url": "https://www.youtube.com/watch?v=CZi2lURtBRY",
-    "channel": "i24NEWS English",
-    "published": "2026-12-24T23:00:39+00:00",
     "topic": "me-region"
    }
   ],
@@ -699,13 +419,6 @@
     "url": "https://www.youtube.com/watch?v=-Iesf2drxOk",
     "channel": "PGA TOUR",
     "published": "2026-12-26T17:00:36+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "The Top-15 Best Golf Moments of 2026 | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=WfF878IP-yc",
-    "channel": "Golf Channel",
-    "published": "2026-12-26T16:09:11+00:00",
     "topic": "golf"
    },
    {
@@ -737,13 +450,6 @@
     "topic": "golf"
    },
    {
-    "title": "2026: The Year of the Fitzpatricks",
-    "url": "https://www.youtube.com/watch?v=asltz8iWcuo",
-    "channel": "Golf Channel",
-    "published": "2026-12-24T15:29:54+00:00",
-    "topic": "golf"
-   },
-   {
     "title": "Thoughts on Justin Thomas' rankings of these Christmas movies? 👀",
     "url": "https://www.youtube.com/watch?v=xIaeKtICiMI",
     "channel": "PGA TOUR",
@@ -762,13 +468,6 @@
     "url": "https://www.youtube.com/watch?v=F5BhAjmSi84",
     "channel": "DP World Tour",
     "published": "2026-12-24T09:00:13+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Best Chirps from the 2026 Optum Golf Channel Games | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=fE9plpwKg1o",
-    "channel": "Golf Channel",
-    "published": "2026-12-23T19:35:01+00:00",
     "topic": "golf"
    },
    {
@@ -826,51 +525,9 @@
     "channel": "DP World Tour",
     "published": "2026-12-21T16:00:32+00:00",
     "topic": "golf"
-   },
-   {
-    "title": "David and Brady Duval Win the PNC Championship | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=xvgQg8OANYQ",
-    "channel": "Golf Channel",
-    "published": "2026-12-20T22:30:45+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "PNC Championship Highlights | Final Round | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=a1ukwVcKCKU",
-    "channel": "Golf Channel",
-    "published": "2026-12-20T22:17:12+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "A moment David and Brady Duval will remember forever 🏆❤️",
-    "url": "https://www.youtube.com/watch?v=9_A8oVTLp28",
-    "channel": "Golf Channel",
-    "published": "2026-12-20T21:53:13+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Gary Player's Final Appearance 👏⛳️",
-    "url": "https://www.youtube.com/watch?v=fflqPcmIp3Q",
-    "channel": "Golf Channel",
-    "published": "2026-12-20T21:36:07+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Henrik Stenson Bunker Eagle 🦅🔥🍿",
-    "url": "https://www.youtube.com/watch?v=0VEWvSVtWp8",
-    "channel": "Golf Channel",
-    "published": "2026-12-20T20:17:12+00:00",
-    "topic": "golf"
    }
   ],
   "rugby": [
-   {
-    "title": "Can These Rugby Players Play On Mount Everest?! 🏔️🤯 | RugbyPass",
-    "url": "https://www.youtube.com/watch?v=2QI35sF6Sb8",
-    "channel": "RugbyPass",
-    "published": "2026-12-26T17:00:12+00:00",
-    "topic": "rugby"
-   },
    {
     "title": "What happened in Rugby in 2026? 🤔 | World Rugby Year in Review",
     "url": "https://www.youtube.com/watch?v=NiBqnMo3p9c",
@@ -907,27 +564,6 @@
     "topic": "rugby"
    },
    {
-    "title": "Incredible Play by All Blacks",
-    "url": "https://www.youtube.com/watch?v=-nJekvmMIeg",
-    "channel": "RugbyPass",
-    "published": "2026-12-24T12:30:16+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Rugby is so INTENSE...",
-    "url": "https://www.youtube.com/watch?v=VL0saVId26E",
-    "channel": "RugbyPass",
-    "published": "2026-12-24T08:45:34+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "He barked at him!?",
-    "url": "https://www.youtube.com/watch?v=aQC_vIkF1aQ",
-    "channel": "RugbyPass",
-    "published": "2026-12-23T15:30:05+00:00",
-    "topic": "rugby"
-   },
-   {
     "title": "An absolutely superb finish from Tommy Bowe 👏",
     "url": "https://www.youtube.com/watch?v=7upmY8O4oBA",
     "channel": "World Rugby",
@@ -935,38 +571,10 @@
     "topic": "rugby"
    },
    {
-    "title": "POV: Arguing with the family over Christmas over the laws of rugby",
-    "url": "https://www.youtube.com/watch?v=94BoMWasoro",
-    "channel": "Six Nations Rugby",
-    "published": "2026-12-23T13:00:21+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Most Insane Footrace",
-    "url": "https://www.youtube.com/watch?v=xkO7lu5-lx8",
-    "channel": "RugbyPass",
-    "published": "2026-12-23T10:00:07+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Every Drop Goal in Rugby World Cup History | 1987-2023",
-    "url": "https://www.youtube.com/watch?v=e90uYTmOzKw",
-    "channel": "RugbyPass",
-    "published": "2026-12-22T14:24:57+00:00",
-    "topic": "rugby"
-   },
-   {
     "title": "Nehe Milner-Skudder was untouchable 🥵",
     "url": "https://www.youtube.com/watch?v=RwwhwLAnTyA",
     "channel": "World Rugby",
     "published": "2026-12-22T06:15:12+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Joe Marler and Dan Cole Out of context 👀",
-    "url": "https://www.youtube.com/watch?v=CBn1SrX--dc",
-    "channel": "RugbyPass",
-    "published": "2026-12-21T16:36:30+00:00",
     "topic": "rugby"
    },
    {
@@ -979,66 +587,38 @@
   ],
   "football": [
    {
-    "title": "WILD own-goal! 🤯 | Notts County 2-0 Cambridge United | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=hTmDUckN4FY",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T19:31:36+00:00",
+    "title": "Will Vini Jr. really get moved or is it all just a smoke screen? 🤔 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=27Gcbmw13mI",
+    "channel": "ESPN FC",
+    "published": "2026-12-26T23:24:19+00:00",
     "topic": "football"
    },
    {
-    "title": "Haaland, Vitinha, Gyökeres… Les fins de match qui ont ENFLAMMÉ la chaîne L’Équipe",
-    "url": "https://www.youtube.com/watch?v=Mz46E9EPN88",
-    "channel": "L'Équipe",
-    "published": "2026-12-26T19:00:10+00:00",
+    "title": "Would Donnarumma start for Trinidad and Tobago? | ESPN FC Extra Time",
+    "url": "https://www.youtube.com/watch?v=Quyu8o1-Rgk",
+    "channel": "ESPN FC",
+    "published": "2026-12-26T23:15:44+00:00",
     "topic": "football"
    },
    {
-    "title": "Wells scores brace in THUMPING win | Luton 5-0 Bromley | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=sj-HevUeqPw",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:45:52+00:00",
+    "title": "Is Manchester United's match vs. Nottingham Forest a MUST WIN?! 👀 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=Q6CmjcEVVHY",
+    "channel": "ESPN FC",
+    "published": "2026-12-26T22:55:15+00:00",
     "topic": "football"
    },
    {
-    "title": "Stockport go top with HUGE win! | Bradford 0-2 Stockport | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=diiG13NXxLQ",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:36:23+00:00",
+    "title": "What to make of referee sidelining Joe Gomez moments before Hull City's equalizer ✍️ | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=nkInZFkn1Y0",
+    "channel": "ESPN FC",
+    "published": "2026-12-26T22:39:46+00:00",
     "topic": "football"
    },
    {
-    "title": "Foxes come from behind to seal convincing win! | Leicester 4-1 AFC Wimbledon | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=LxtEY4YpDgE",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:26:35+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Devine delivers stoppage-time equaliser for Lilywhites! 🙌 | Preston 1-1 Derby | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=g2dMI86ei3k",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:25:18+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Servais winner denies Bluebirds! 🚫 | Cardiff 0-1 Millwall | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=hxD428ZXu5Q",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:24:36+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Wrexham end Stoke's five-match winning run at home! | Stoke 1-2 Wrexham | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=btomXhSCMQI",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T17:44:44+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Hornets seal stunning comeback in eight-goal thriller! | Portsmouth 4-4 Watford | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=nw2PuyonOEY",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T17:40:03+00:00",
+    "title": "Can Man City make a race for the PL title? + Donnarumma's error woes 🤔 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=COIq1psFeRs",
+    "channel": "ESPN FC",
+    "published": "2026-12-26T22:28:38+00:00",
     "topic": "football"
    },
    {
@@ -1060,118 +640,6 @@
     "url": "https://www.youtube.com/watch?v=wJv93p163fI",
     "channel": "ESPN FC",
     "published": "2026-12-25T16:00:38+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Nedum Onuoha’s HONEST REACTION to the state of Manchester City | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=MOmyk__3GG8",
-    "channel": "ESPN FC",
-    "published": "2026-12-25T15:00:01+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Manchester United SIT BOTTOM: Relegation battle is … real?! | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=4RF5OjLv45Q",
-    "channel": "ESPN FC",
-    "published": "2026-12-25T14:00:05+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "WORLD CUP SUPERCUT 🏆 Reviewing 2026 FIFA World Cup | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=uR8E5WWvGcE",
-    "channel": "ESPN FC",
-    "published": "2026-12-25T13:00:12+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🎅 Combien de Noël ou Noëlle chez les sportifs et sportives ? #noel #christmas #sports",
-    "url": "https://www.youtube.com/watch?v=JTHy6ioUST0",
-    "channel": "L'Équipe",
-    "published": "2026-12-25T09:18:58+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🏀 Les Spurs de Wembanyama vainqueurs face à Brooklyn !  #shorts #basketball #nba",
-    "url": "https://www.youtube.com/watch?v=fOcho4zlH6E",
-    "channel": "L'Équipe",
-    "published": "2026-12-25T09:09:18+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🏸 Gicquel et Delrue, Lanier... Les moments marquants de l'année 2026 de badminton #shorts #badminton",
-    "url": "https://www.youtube.com/watch?v=vWuEQdfrI7A",
-    "channel": "L'Équipe",
-    "published": "2026-12-25T09:06:39+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Supercoupe d’Espagne : CLÁSICO DE FOLIE ! Le Barça et le Real s’affrontent en finale",
-    "url": "https://www.youtube.com/watch?v=xq7P-4r6hms",
-    "channel": "L'Équipe",
-    "published": "2026-12-24T19:00:11+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Premier League weekend preview 🍿 + VAR controversies | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=0Ktwu5jWLwc",
-    "channel": "ESPN FC",
-    "published": "2026-12-24T17:59:44+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "‘This would be perfect for Arsenal’ 👀 Stevie on the possibility of Vini Jr. going on loan | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=NjKMuyujcp0",
-    "channel": "ESPN FC",
-    "published": "2026-12-24T17:58:01+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "7 MATCHES EN 48 HEURES : L'IMPROBABLE ROAD TRIP",
-    "url": "https://www.youtube.com/watch?v=VQ37tV_Bli4",
-    "channel": "L'Équipe",
-    "published": "2026-12-24T17:34:24+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Why are the dart board numbers so weird?",
-    "url": "https://www.youtube.com/watch?v=I_CA1PziUkE",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-24T15:00:14+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Biathlon : Un relais XXL, le retour d'une Julia Simon CHIRURGICALE, revivez la victoire des Bleues",
-    "url": "https://www.youtube.com/watch?v=cMJRgB87Atg",
-    "channel": "L'Équipe",
-    "published": "2026-12-23T19:00:11+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🏉 Quels ont été les moments fort de l’année 2026 en rugby ? #rugby #france #dupont #shorts",
-    "url": "https://www.youtube.com/watch?v=TDEMprvZFiw",
-    "channel": "L'Équipe",
-    "published": "2026-12-23T18:00:08+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Why do elite athletes keep getting older?",
-    "url": "https://www.youtube.com/watch?v=2_10SSRs4DM",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-23T15:00:20+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Why haven’t the Buffalo Bills got rid of the snow at their stadium?",
-    "url": "https://www.youtube.com/watch?v=SH1R1f3Qy88",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-21T15:00:04+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "How can one running track be faster than another?",
-    "url": "https://www.youtube.com/watch?v=AKkZ0BmhzJQ",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-20T15:00:08+00:00",
     "topic": "football"
    }
   ],
@@ -1198,13 +666,6 @@
     "topic": "f1"
    },
    {
-    "title": "❓ Where things went wrong for Piastri",
-    "url": "https://www.youtube.com/watch?v=wNQM_IgNLF4",
-    "channel": "The Race",
-    "published": "2026-12-24T10:00:22+00:00",
-    "topic": "f1"
-   },
-   {
     "title": "Fernando's Gift For Lando Was So Smart! 🧠",
     "url": "https://www.youtube.com/watch?v=5BFsELzxxQc",
     "channel": "FORMULA 1",
@@ -1216,13 +677,6 @@
     "url": "https://www.youtube.com/watch?v=VauCbJ1lKJA",
     "channel": "FORMULA 1",
     "published": "2026-12-23T15:00:25+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "What went wrong for Oscar Piastri",
-    "url": "https://www.youtube.com/watch?v=ux3LIM5l8wU",
-    "channel": "The Race",
-    "published": "2026-12-23T10:00:20+00:00",
     "topic": "f1"
    },
    {
@@ -1244,13 +698,6 @@
     "url": "https://www.youtube.com/watch?v=k8Z4FW5MMK0",
     "channel": "FORMULA 1",
     "published": "2026-12-22T15:10:14+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "😳 Why Honda’s already in trouble again…",
-    "url": "https://www.youtube.com/watch?v=-7rlVTiPLfI",
-    "channel": "The Race",
-    "published": "2026-12-21T10:00:34+00:00",
     "topic": "f1"
    }
   ],
@@ -1438,13 +885,6 @@
     "topic": "markets"
    },
    {
-    "title": "Pourquoi Amazon a abandonné ce film ?",
-    "url": "https://www.youtube.com/watch?v=pi5anBXM1eE",
-    "channel": "Les Echos",
-    "published": "2026-12-24T16:48:19+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "OpenAI revises rogue AI account",
     "url": "https://www.youtube.com/watch?v=sJmhayCUvV4",
     "channel": "CNBC Television",
@@ -1463,13 +903,6 @@
     "url": "https://www.youtube.com/watch?v=hW3pCQ6ic84",
     "channel": "Financial Times",
     "published": "2026-12-24T14:31:09+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "« Je vise l’Inbox zéro » : à quoi ressemble la journée de l’entrepreneuse Carole Juge-Llewellyn ?",
-    "url": "https://www.youtube.com/watch?v=p3OY132Q1d0",
-    "channel": "Les Echos",
-    "published": "2026-12-24T10:30:30+00:00",
     "topic": "markets"
    },
    {
@@ -1508,13 +941,6 @@
     "topic": "markets"
    },
    {
-    "title": "« You Can See Everything », le documentaire qui valait 100 millions de dollars.",
-    "url": "https://www.youtube.com/watch?v=e51G6-0Gb9A",
-    "channel": "Les Echos",
-    "published": "2026-12-24T08:00:40+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "French Tech : Agoranov, incubateur de start-up sciences et tech",
     "url": "https://www.youtube.com/watch?v=FUQuUjRWMYs",
     "channel": "BFM Business",
@@ -1543,20 +969,6 @@
     "topic": "markets"
    },
    {
-    "title": "Pasqal, le champion français du quantique qui a choisi Wall Street",
-    "url": "https://www.youtube.com/watch?v=8QLF-hB54qo",
-    "channel": "Les Echos",
-    "published": "2026-12-23T17:00:39+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Des puces Nvidia dans des drones iraniens ?",
-    "url": "https://www.youtube.com/watch?v=fRu9mA2-B2k",
-    "channel": "Les Echos",
-    "published": "2026-12-23T16:17:42+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "The Unhedged 2026 year-end quiz | FT #shorts",
     "url": "https://www.youtube.com/watch?v=Gs87e4_2AT8",
     "channel": "Financial Times",
@@ -1564,31 +976,10 @@
     "topic": "markets"
    },
    {
-    "title": "EDF | Bas carbone, haute précision : la plasturgie se réinvente",
-    "url": "https://www.youtube.com/watch?v=DjwAl5ySrzI",
-    "channel": "Les Echos",
-    "published": "2026-12-23T14:00:01+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Cyberattaques : quelle somme faut-il garder en cash chez soi ?",
-    "url": "https://www.youtube.com/watch?v=cnFqMOC9nFY",
-    "channel": "Les Echos",
-    "published": "2026-12-23T08:15:17+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Are we prepared for AI hacks? | FT #shorts",
     "url": "https://www.youtube.com/watch?v=8YKEom6Xa_s",
     "channel": "Financial Times",
     "published": "2026-12-23T07:20:26+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Nscale, le géant du néocloud vacille",
-    "url": "https://www.youtube.com/watch?v=NPIS1ZUL9F0",
-    "channel": "Les Echos",
-    "published": "2026-12-22T17:13:08+00:00",
     "topic": "markets"
    }
   ],
@@ -1608,91 +999,13 @@
     "topic": "ai-semis"
    }
   ],
-  "transport": [
-   {
-    "title": "FreightWaves Today | December 23",
-    "url": "https://www.youtube.com/watch?v=pISG402l1Z0",
-    "channel": "FreightWaves",
-    "published": "2026-12-24T05:54:33+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "NTI Hits $5.03!",
-    "url": "https://www.youtube.com/watch?v=K1g8cZgDZyc",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T22:23:25+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
-    "url": "https://www.youtube.com/watch?v=OSXJa7u_3Vs",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T22:20:39+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "FreightWaves Today | December 23",
-    "url": "https://www.youtube.com/watch?v=TkIoqJffKys",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T19:00:20+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "CloudTrucks Burned $142M. Now What?",
-    "url": "https://www.youtube.com/watch?v=C3WdERg1lUg",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T18:52:24+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "Rockets, Feathers, and the Diesel Pump: Why Diesel Falls Slower than It Rises | The Long Haul",
-    "url": "https://www.youtube.com/watch?v=qHQCbrS8nYY",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T16:00:19+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "Cargo Theft Is Evolving: How Carriers Can Protect Their Freight",
-    "url": "https://www.youtube.com/watch?v=WahauumpWVg",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T15:30:32+00:00",
-    "topic": "transport"
-   },
-   {
-    "title": "Black Sea Ship Attacks, Mexico Rail Crew Rule & Port Houston’s Record November | Morning Minute",
-    "url": "https://www.youtube.com/watch?v=3rqRDBx2HUc",
-    "channel": "FreightWaves",
-    "published": "2026-12-23T14:00:27+00:00",
-    "topic": "transport"
-   }
-  ],
+  "transport": [],
   "aerospace": [
    {
     "title": "NASA Rolls Short Stack Artemis III SLS to 39B",
     "url": "https://www.youtube.com/watch?v=hAvDdX0T1PA",
     "channel": "NASASpaceflight",
     "published": "2026-12-26T20:50:25+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "U.S. Air Force Generates Combat Airpower and Responds to Short-Notice Missions",
-    "url": "https://www.youtube.com/watch?v=bO-jNoIsPVE",
-    "channel": "Defense News",
-    "published": "2026-12-26T15:19:03+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "How U.S. Warships Defend Against Incoming Threats",
-    "url": "https://www.youtube.com/watch?v=jLBeDMjO3T8",
-    "channel": "Defense News",
-    "published": "2026-12-25T12:45:32+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "How U.S. Marines Execute a Helicopter Raid",
-    "url": "https://www.youtube.com/watch?v=aswt8mce7mQ",
-    "channel": "Defense News",
-    "published": "2026-12-24T13:00:24+00:00",
     "topic": "aerospace"
    },
    {
@@ -1714,13 +1027,6 @@
     "url": "https://www.youtube.com/watch?v=CrNasB41vL0",
     "channel": "Scott Manley",
     "published": "2026-12-23T18:31:54+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Why Are U.S. Military Aircraft Practicing Emergency Landings?",
-    "url": "https://www.youtube.com/watch?v=8zHoD9SgP7M",
-    "channel": "Defense News",
-    "published": "2026-12-23T15:34:04+00:00",
     "topic": "aerospace"
    },
    {
@@ -1780,13 +1086,6 @@
     "topic": "aerospace"
    },
    {
-    "title": "Why are U.S. Marines launching unmanned boats?",
-    "url": "https://www.youtube.com/watch?v=fIEu3tWP1tg",
-    "channel": "Defense News",
-    "published": "2026-12-22T05:21:30+00:00",
-    "topic": "aerospace"
-   },
-   {
     "title": "SpaceX Recovers Their First V3 Booster",
     "url": "https://www.youtube.com/watch?v=_GEewY9Vfow",
     "channel": "Scott Manley",
@@ -1799,112 +1098,19 @@
     "channel": "Scott Manley",
     "published": "2026-12-21T16:59:51+00:00",
     "topic": "aerospace"
-   },
-   {
-    "title": "U.S. & South Korea Deploy Chinooks, Black Hawks & Apaches in Joint Air Assault",
-    "url": "https://www.youtube.com/watch?v=iywO7bvj8NA",
-    "channel": "Defense News",
-    "published": "2026-12-21T15:08:45+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "How U.S. Fighter Pilots Prepare for Modern Air Warfare",
-    "url": "https://www.youtube.com/watch?v=xES2xVsVNn8",
-    "channel": "Defense News",
-    "published": "2026-12-21T02:50:45+00:00",
-    "topic": "aerospace"
    }
   ],
-  "minerals": [
-   {
-    "title": "Copper's Year in Review 2026 I Benchmark's Copper Weekly",
-    "url": "https://www.youtube.com/watch?v=SxivcafB5Yw",
-    "channel": "Benchmark Mineral Intelligence",
-    "published": "2026-12-21T13:09:51+00:00",
-    "topic": "minerals"
-   }
-  ],
+  "minerals": [],
   "energy": [],
-  "crypto": [
-   {
-    "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-    "url": "https://www.youtube.com/watch?v=hek1zzwkNRw",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-25T18:32:50+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: The Ghost of Christmas Past",
-    "url": "https://www.youtube.com/watch?v=Y9GgouRfpk0",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-25T17:46:36+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-    "url": "https://www.youtube.com/watch?v=aZK1UcF2liE",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-24T20:07:19+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: 'Twas The Night Before Christmas",
-    "url": "https://www.youtube.com/watch?v=nV7tjtX9bRE",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-24T19:48:35+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "SharpLink CEO Joe Chalom Sees 24/7 Markets for Stocks, Bonds and Real Estate Within Two Years",
-    "url": "https://www.youtube.com/watch?v=XlU5-S_jVeo",
-    "channel": "CoinDesk",
-    "published": "2026-12-24T16:27:43+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Why Ether Beats Hyperliquid in 2027",
-    "url": "https://www.youtube.com/watch?v=tP7pbHB_eaI",
-    "channel": "CoinDesk",
-    "published": "2026-12-23T19:51:00+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "“BTC is an expression of excess liquidity.”",
-    "url": "https://www.youtube.com/watch?v=zNBlcdc7Zxc",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-22T22:05:52+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: An Expression of Excess Liquidity",
-    "url": "https://www.youtube.com/watch?v=XxW1KzUENe4",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-22T21:42:22+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-    "url": "https://www.youtube.com/watch?v=ccId9oMarBU",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-21T22:15:42+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: The Capitulation Process",
-    "url": "https://www.youtube.com/watch?v=2PoKzD_fWJQ",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-21T20:41:42+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "How Tokenization Reshapes the Capital Markets; AI Agents Start Trading for Retail",
-    "url": "https://www.youtube.com/watch?v=47ElueDSgGQ",
-    "channel": "CoinDesk",
-    "published": "2026-12-21T20:12:36+00:00",
-    "topic": "crypto"
-   }
-  ],
+  "crypto": [],
   "tennis": [
+   {
+    "title": "Around the net insanity 💪😈",
+    "url": "https://www.youtube.com/watch?v=x_xcuT0q55k",
+    "channel": "Tennis TV",
+    "published": "2026-12-27T01:45:06+00:00",
+    "topic": "tennis"
+   },
    {
     "title": "ALL ATP 500 & Masters 1000 Finals In 2026 💫",
     "url": "https://www.youtube.com/watch?v=681tgkdi4MU",
@@ -1953,40 +1159,11 @@
     "channel": "Tennis TV",
     "published": "2026-12-24T13:45:16+00:00",
     "topic": "tennis"
-   },
-   {
-    "title": "Top 5 Performance Ratings Of 2026 😮‍💨📈",
-    "url": "https://www.youtube.com/watch?v=JxFhqkf0Xqs",
-    "channel": "Tennis TV",
-    "published": "2026-12-24T13:00:37+00:00",
-    "topic": "tennis"
    }
   ],
-  "luxury": [
-   {
-    "title": "Dario Vitale on The Day He Was Fired From Versace #BoFVOICES #DarioVitale #Versace #Armani",
-    "url": "https://www.youtube.com/watch?v=KoC7PlHTA3U",
-    "channel": "Business of Fashion",
-    "published": "2026-12-20T18:51:40+00:00",
-    "topic": "luxury"
-   }
-  ],
+  "luxury": [],
   "robotics": [],
   "us": [
-   {
-    "title": "Franklin: ‘I’ve never played dirty in my life’",
-    "url": "https://www.youtube.com/watch?v=EGoP-ZCEscE",
-    "channel": "NBC News",
-    "published": "2026-12-26T20:06:25+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Florida police: 'One of the most horrific incidents we've had to deal with'",
-    "url": "https://www.youtube.com/watch?v=khAtEHV4rzM",
-    "channel": "NBC News",
-    "published": "2026-12-26T18:24:17+00:00",
-    "topic": "us"
-   },
    {
     "title": "Russia bombards Kyiv as Christmas truce ends",
     "url": "https://www.youtube.com/watch?v=64Ag47hIcBQ",
@@ -2009,24 +1186,10 @@
     "topic": "us"
    },
    {
-    "title": "Man says he ‘killed his family’ over Christmas weekend",
-    "url": "https://www.youtube.com/watch?v=f3p_6s1khkw",
-    "channel": "NBC News",
-    "published": "2026-12-26T17:58:37+00:00",
-    "topic": "us"
-   },
-   {
     "title": "Russian missile strikes hit Kyiv after Christmas truce",
     "url": "https://www.youtube.com/watch?v=QsY5E01vs6k",
     "channel": "PBS NewsHour",
     "published": "2026-12-26T17:30:35+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Man kayaks in his basement after storms flood homes",
-    "url": "https://www.youtube.com/watch?v=duvGFnXYHbg",
-    "channel": "NBC News",
-    "published": "2026-12-26T16:32:22+00:00",
     "topic": "us"
    },
    {
@@ -2041,34 +1204,6 @@
     "url": "https://www.youtube.com/watch?v=dmP_C3Wjczc",
     "channel": "PBS NewsHour",
     "published": "2026-12-26T16:30:11+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Cameras capture landslide in Indonesia",
-    "url": "https://www.youtube.com/watch?v=UGpxn5U4mQM",
-    "channel": "NBC News",
-    "published": "2026-12-26T15:47:33+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Car crashes into condos triggering explosion",
-    "url": "https://www.youtube.com/watch?v=IOg8uapxrVY",
-    "channel": "NBC News",
-    "published": "2026-12-26T15:13:53+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Booming sound of strikes heard in Kyiv",
-    "url": "https://www.youtube.com/watch?v=U3-ybjwVt5Y",
-    "channel": "NBC News",
-    "published": "2026-12-26T14:28:06+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "U.S. warship spotted near Cuba",
-    "url": "https://www.youtube.com/watch?v=wnljAjGpQK0",
-    "channel": "NBC News",
-    "published": "2026-12-26T13:54:09+00:00",
     "topic": "us"
    },
    {
@@ -2144,24 +1279,24 @@
   ],
   "europe": [
    {
-    "title": "Tensions flare in Bangladesh ahead of Sheikh Hasina’s planned return | DW News",
-    "url": "https://www.youtube.com/watch?v=OGPQTW_06t4",
-    "channel": "DW News",
-    "published": "2026-12-26T21:30:20+00:00",
+    "title": "Why is traditional Korean food struggling at home. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=pbDStPKevYw",
+    "channel": "BBC News",
+    "published": "2026-12-27T00:30:13+00:00",
     "topic": "europe"
    },
    {
-    "title": "Russia pounds Kyiv as Christmas truce ends: What's Putin's strategy? | DW News",
-    "url": "https://www.youtube.com/watch?v=MVyqL4GBrbs",
-    "channel": "DW News",
-    "published": "2026-12-26T20:45:18+00:00",
+    "title": "Snow Forecast (2026/12/27)",
+    "url": "https://www.youtube.com/watch?v=jB2L7fP6tsA",
+    "channel": "euronews",
+    "published": "2026-12-27T00:00:43+00:00",
     "topic": "europe"
    },
    {
-    "title": "Boko Haram attack kills dozens of Chad army soldiers | DW News",
-    "url": "https://www.youtube.com/watch?v=YHIN6Al0zRc",
-    "channel": "DW News",
-    "published": "2026-12-26T19:13:29+00:00",
+    "title": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
+    "url": "https://www.youtube.com/watch?v=_ijK5UNvxSs",
+    "channel": "BBC News",
+    "published": "2026-12-26T23:19:12+00:00",
     "topic": "europe"
    },
    {
@@ -2242,24 +1377,10 @@
     "topic": "europe"
    },
    {
-    "title": "Young, religious, online: How Gen Z is reinventing faith | DW Reporter",
-    "url": "https://www.youtube.com/watch?v=UKBvihtdObM",
-    "channel": "DW News",
-    "published": "2026-12-26T16:00:20+00:00",
-    "topic": "europe"
-   },
-   {
     "title": "Rescuers attempt to find survivors after deadly landslides in Ecuador. #BBCNews",
     "url": "https://www.youtube.com/watch?v=P4CtsQlpnHE",
     "channel": "BBC News",
     "published": "2026-12-26T15:56:51+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "The last chapter of colonialism? | DW News",
-    "url": "https://www.youtube.com/watch?v=awcXXUTm3iQ",
-    "channel": "DW News",
-    "published": "2026-12-26T15:00:24+00:00",
     "topic": "europe"
    },
    {
@@ -2298,38 +1419,10 @@
     "topic": "europe"
    },
    {
-    "title": "Ukraine war: What to expect in 2027 | DW News",
-    "url": "https://www.youtube.com/watch?v=lcIUdJdpAmY",
-    "channel": "DW News",
-    "published": "2026-12-26T13:31:12+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Blast at Indian mine kills at least five | DW News",
-    "url": "https://www.youtube.com/watch?v=V_PPTpEctRU",
-    "channel": "DW News",
-    "published": "2026-12-26T13:19:35+00:00",
-    "topic": "europe"
-   },
-   {
     "title": "Ukraine: Several Russian strikes reported after Christmas truce ends • FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=yZitScywHsw",
     "channel": "FRANCE 24 English",
     "published": "2026-12-26T12:55:30+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Iron-air batteries: Can rust solve one of renewable energy's biggest problems? | DW News",
-    "url": "https://www.youtube.com/watch?v=3z4I-jVvo4E",
-    "channel": "DW News",
-    "published": "2026-12-26T12:00:29+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Latest news bulletin | December 26th, 2026 – Midday",
-    "url": "https://www.youtube.com/watch?v=vEg8D7nIMEo",
-    "channel": "euronews",
-    "published": "2026-12-26T11:02:38+00:00",
     "topic": "europe"
    },
    {
@@ -2352,23 +1445,149 @@
     "channel": "BBC News",
     "published": "2026-12-26T06:00:01+00:00",
     "topic": "europe"
-   },
-   {
-    "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
-    "url": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
-    "channel": "BBC News",
-    "published": "2026-12-25T19:00:00+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
-    "url": "https://www.youtube.com/watch?v=DhPvRqxozkM",
-    "channel": "BBC News",
-    "published": "2026-12-25T17:45:12+00:00",
-    "topic": "europe"
    }
   ],
   "brics": [
+   {
+    "title": "Palestinians in occupied West Bank cut off from services",
+    "url": "https://www.youtube.com/watch?v=vw8h2ieiXgY",
+    "channel": "TRT World",
+    "published": "2026-12-27T05:26:09+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Sheikh Hasina Won't Back Down? Awami League Says Return Plan Firm | WION News",
+    "url": "https://www.youtube.com/watch?v=NLmixTunDOY",
+    "channel": "WION",
+    "published": "2026-12-27T05:11:22+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=s4px91-GrC0",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T05:04:57+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Chandigarh Municipal Election Results: Ward 19 EVM Glitch Triggers Repoll | WION News",
+    "url": "https://www.youtube.com/watch?v=jdzv7EFvXBA",
+    "channel": "WION",
+    "published": "2026-12-27T05:02:32+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires | WION Shorts",
+    "url": "https://www.youtube.com/watch?v=WIYiN8ZpySg",
+    "channel": "WION",
+    "published": "2026-12-27T05:01:15+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "India: Young innovators take on microplastics | DW News",
+    "url": "https://www.youtube.com/watch?v=8aL0OZzMJ_E",
+    "channel": "DW News",
+    "published": "2026-12-27T05:00:23+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Kyiv Residents Queue to See Christmas Tree Despite Air Raid Alerts After Truce | WION Shorts",
+    "url": "https://www.youtube.com/watch?v=bGhad7AvCmY",
+    "channel": "WION",
+    "published": "2026-12-27T04:59:21+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "“History Will Take Its Own Course” If Hasina Is Blocked, Her Party Awami League Warns | WION News",
+    "url": "https://www.youtube.com/watch?v=bKK-SLjhjRA",
+    "channel": "WION",
+    "published": "2026-12-27T04:57:07+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Bangladesh Official Questions Sheikh Hasina's Return Plan & Signature | WION News",
+    "url": "https://www.youtube.com/watch?v=I6gyfshDE0Q",
+    "channel": "WION",
+    "published": "2026-12-27T04:50:55+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Zelensky Warns of Massive Russian Strikes Before New Year | WION News",
+    "url": "https://www.youtube.com/watch?v=sAP-tJHXTo0",
+    "channel": "WION",
+    "published": "2026-12-27T04:43:44+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Blaze Kills 14 in Brazilian Retirement Home | WION News",
+    "url": "https://www.youtube.com/watch?v=xLQUA6yxl9U",
+    "channel": "WION",
+    "published": "2026-12-27T04:38:56+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Chad's military says 56 soldiers killed in Boko Haram attack in Lake Chad region",
+    "url": "https://www.youtube.com/watch?v=9gT11OLlGaE",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T04:38:08+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israel releases footage of deadly airstrike in southern Syria | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=49dL912TNrQ",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T04:10:01+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Protesters tear down posters of Shah Rukh Khan’s latest film | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=fuRKmjt-N0M",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T03:42:06+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=vbaYO95fv0I",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T03:17:23+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Sudan-Ethiopia border crossing closed as fighting intensifies and tensions rise",
+    "url": "https://www.youtube.com/watch?v=RP7uC7a616w",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T02:36:24+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "A year of settler pogroms: Palestinians in the occupied West Bank live in fear",
+    "url": "https://www.youtube.com/watch?v=k43eA_wxkC0",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T01:40:34+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Clashes erupt at anti-government protests in Israel | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=wwpCEyLZgCM",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-27T01:35:19+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israel targets senior Hezbollah figure in strike near Beirut | DW News",
+    "url": "https://www.youtube.com/watch?v=IPqgcUq_b7U",
+    "channel": "DW News",
+    "published": "2026-12-27T01:09:02+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News",
+    "url": "https://www.youtube.com/watch?v=StT4UoA2_LA",
+    "channel": "DW News",
+    "published": "2026-12-26T22:45:07+00:00",
+    "topic": "brics"
+   },
    {
     "title": "Israel naval forces restrict access to Gaza waters",
     "url": "https://www.youtube.com/watch?v=PMHyEmr7qN8",
@@ -2381,13 +1600,6 @@
     "url": "https://www.youtube.com/watch?v=OGPQTW_06t4",
     "channel": "DW News",
     "published": "2026-12-26T21:30:20+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-    "url": "https://www.youtube.com/watch?v=GPnJqmc29VY",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T21:19:04+00:00",
     "topic": "brics"
    },
    {
@@ -2405,31 +1617,10 @@
     "topic": "brics"
    },
    {
-    "title": "Breaking News: Israel army says it targeted Hezbollah chief of staff near Beirut",
-    "url": "https://www.youtube.com/watch?v=0BvxYpv2EQI",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:51:11+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "Russia pounds Kyiv as Christmas truce ends: What's Putin's strategy? | DW News",
     "url": "https://www.youtube.com/watch?v=MVyqL4GBrbs",
     "channel": "DW News",
     "published": "2026-12-26T20:45:18+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-    "url": "https://www.youtube.com/watch?v=CwwKKzmeR08",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:19:00+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Handmade in Mexico, keeping traditions alive | Inside Latin America",
-    "url": "https://www.youtube.com/watch?v=VVqWF-J8pQo",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T20:00:39+00:00",
     "topic": "brics"
    },
    {
@@ -2440,38 +1631,10 @@
     "topic": "brics"
    },
    {
-    "title": "Beirut airport road could stay blocked longer as Hezbollah protests escalate",
-    "url": "https://www.youtube.com/watch?v=SzeBKe7__Jw",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T19:56:36+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Bangladesh tightens security along India as Sheikh Hasina plans return by Monday",
-    "url": "https://www.youtube.com/watch?v=0RzD1n2of2E",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T19:20:32+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: Hezbollah Supporters Return to Streets, Beirut Gripped by Fresh Unrest | WION",
-    "url": "https://www.youtube.com/watch?v=0aEePoq4kVM",
-    "channel": "WION",
-    "published": "2026-12-26T19:17:14+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "Boko Haram attack kills dozens of Chad army soldiers | DW News",
     "url": "https://www.youtube.com/watch?v=YHIN6Al0zRc",
     "channel": "DW News",
     "published": "2026-12-26T19:13:29+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: ‘HASINA'S RETURN PLAN!’ India, Bangladesh Hold Back-Channel Discussions",
-    "url": "https://www.youtube.com/watch?v=KuqYKyoXY60",
-    "channel": "Firstpost",
-    "published": "2026-12-26T18:57:21+00:00",
     "topic": "brics"
    },
    {
@@ -2482,101 +1645,10 @@
     "topic": "brics"
    },
    {
-    "title": "‘Hundreds killed’ in Lake Chad battle with Boko Haram",
-    "url": "https://www.youtube.com/watch?v=kuTLRiqJN6Q",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T18:42:38+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "‘Cuba Is More Isolated Than Ever!’: Trump Envoy Mike Waltz Takes Aim At Havana‘Cuba Is More Isolated",
-    "url": "https://www.youtube.com/watch?v=Ue2XRLyhJ04",
-    "channel": "Firstpost",
-    "published": "2026-12-26T18:15:31+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Islamic Affairs Ministry Issues Clarification On Christmas Curbs | WION",
-    "url": "https://www.youtube.com/watch?v=TC8NnbfNAHg",
-    "channel": "WION",
-    "published": "2026-12-26T18:15:21+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "At Least 20 Killed in Christmas Crowd Crush in Northern Nigeria | WION",
-    "url": "https://www.youtube.com/watch?v=T8qaJhK5Cts",
-    "channel": "WION",
-    "published": "2026-12-26T18:14:09+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Houthi Missile Interception Kills 2 in Riyadh | Hezbollah Supporters Block Roads at Beirut Airport",
-    "url": "https://www.youtube.com/watch?v=antib-RgyoQ",
-    "channel": "WION",
-    "published": "2026-12-26T18:13:49+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Sudan-Ethiopia border crossing closed after clashes between Sudanese army and RSF",
-    "url": "https://www.youtube.com/watch?v=hJNoSQX1hk8",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-26T18:12:58+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "Hezbollah supporters resume protests after Christmas pause",
     "url": "https://www.youtube.com/watch?v=3kuYEgShqR0",
     "channel": "TRT World",
     "published": "2026-12-26T18:11:37+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: ‘ANSWER THE QUESTION!’ Adam Schiff Presses Kash Patel Over FBI | Rewind 2026",
-    "url": "https://www.youtube.com/watch?v=ZYZ1LZdQWVA",
-    "channel": "Firstpost",
-    "published": "2026-12-26T18:10:41+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "'Shame on You...' Hegseth Erupts as Democrat Grills Him Over Trump's Us Iran War Strategy Failure",
-    "url": "https://www.youtube.com/watch?v=AEL50aJ5jVs",
-    "channel": "Firstpost",
-    "published": "2026-12-26T18:00:08+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Trump's Iran War Turns Into a Quagmire | World at War",
-    "url": "https://www.youtube.com/watch?v=_lOAHZnpHUA",
-    "channel": "WION",
-    "published": "2026-12-26T17:50:32+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "J&K Avalanche: Fresh Avalanche Triggers Rescue Operations in Gurez | WION Shorts",
-    "url": "https://www.youtube.com/watch?v=BQwBzjMb2wE",
-    "channel": "WION",
-    "published": "2026-12-26T17:46:34+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Hundreds of Giant Displays Dazzle Chengdu | WION Shorts",
-    "url": "https://www.youtube.com/watch?v=WGfaDjIUjRU",
-    "channel": "WION",
-    "published": "2026-12-26T17:44:45+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Afghanistan Strikes Pakistan: Afghanistan Claims Retaliatory Strikes Inside Pakistan | Top Videos",
-    "url": "https://www.youtube.com/watch?v=E-ofGxLqDLA",
-    "channel": "WION",
-    "published": "2026-12-26T17:40:25+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Kim Jong Un’s Daughter Ju Ae Steals Spotlight as She Skis at New North Korea Resort",
-    "url": "https://www.youtube.com/watch?v=p7_r6Cl7VaU",
-    "channel": "Firstpost",
-    "published": "2026-12-26T17:25:54+00:00",
     "topic": "brics"
    },
    {
@@ -2599,72 +1671,9 @@
     "channel": "TRT World",
     "published": "2026-12-26T14:46:02+00:00",
     "topic": "brics"
-   },
-   {
-    "title": "LIVE: Iran's 'Alien' Drone: Tehran's Bold New Military Statement | Vantage on Firstpost",
-    "url": "https://www.youtube.com/watch?v=iu9ihRsB6uM",
-    "channel": "Firstpost",
-    "published": "2026-12-26T14:19:05+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Russian drone strikes residential building in Ukraine’s Zaporizhzhia",
-    "url": "https://www.youtube.com/watch?v=VTPw-Piq7PA",
-    "channel": "TRT World",
-    "published": "2026-12-26T14:04:25+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Ukraine war: What to expect in 2027 | DW News",
-    "url": "https://www.youtube.com/watch?v=lcIUdJdpAmY",
-    "channel": "DW News",
-    "published": "2026-12-26T13:31:12+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Blast at Indian mine kills at least five | DW News",
-    "url": "https://www.youtube.com/watch?v=V_PPTpEctRU",
-    "channel": "DW News",
-    "published": "2026-12-26T13:19:35+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: ‘India Won't Stop Her!’ Sheikh Hasina May Return To Bangladesh On December 28",
-    "url": "https://www.youtube.com/watch?v=x_lSoonndUc",
-    "channel": "Firstpost",
-    "published": "2026-12-26T12:23:33+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iron-air batteries: Can rust solve one of renewable energy's biggest problems? | DW News",
-    "url": "https://www.youtube.com/watch?v=3z4I-jVvo4E",
-    "channel": "DW News",
-    "published": "2026-12-26T12:00:29+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: Kash Patel Struggles To Respond As Senator Adam Schif Questions FBI Scandal | Rewind 2026",
-    "url": "https://www.youtube.com/watch?v=FKpjc9rjhk0",
-    "channel": "Firstpost",
-    "published": "2026-12-25T21:50:26+00:00",
-    "topic": "brics"
    }
   ],
   "qwatch": [
-   {
-    "title": "Feature drop: Burp Locator",
-    "url": "https://www.youtube.com/watch?v=bw6ZTPRsuh0",
-    "channel": "PortSwigger",
-    "published": "2026-12-25T14:01:25+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: SPAs in the Site Map",
-    "url": "https://www.youtube.com/watch?v=kcX_GnEzZ1g",
-    "channel": "PortSwigger",
-    "published": "2026-12-24T13:42:06+00:00",
-    "topic": "qwatch"
-   },
    {
     "title": "how to actually land a job",
     "url": "https://www.youtube.com/watch?v=Uq7dsKzw2zE",
@@ -2673,24 +1682,10 @@
     "topic": "qwatch"
    },
    {
-    "title": "Feature drop: Reflections in Repeater",
-    "url": "https://www.youtube.com/watch?v=1LyMCsXzvYc",
-    "channel": "PortSwigger",
-    "published": "2026-12-23T13:19:06+00:00",
-    "topic": "qwatch"
-   },
-   {
     "title": "hacking + Christmas",
     "url": "https://www.youtube.com/watch?v=42oRA9ubKZs",
     "channel": "NetworkChuck",
     "published": "2026-12-23T00:50:35+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: Burp Suite Academy tab",
-    "url": "https://www.youtube.com/watch?v=T_uUFnp0iaU",
-    "channel": "PortSwigger",
-    "published": "2026-12-22T14:23:41+00:00",
     "topic": "qwatch"
    },
    {
@@ -2708,13 +1703,6 @@
     "topic": "qwatch"
    },
    {
-    "title": "Feature drop: Clipboard history",
-    "url": "https://www.youtube.com/watch?v=hRUOhAgLRxc",
-    "channel": "PortSwigger",
-    "published": "2026-12-21T14:25:02+00:00",
-    "topic": "qwatch"
-   },
-   {
     "title": "DNS TXT Staging",
     "url": "https://www.youtube.com/watch?v=qgrZ2Em2sp8",
     "channel": "John Hammond",
@@ -2727,23 +1715,9 @@
     "channel": "NetworkChuck",
     "published": "2026-12-20T16:00:56+00:00",
     "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: The new Comparer",
-    "url": "https://www.youtube.com/watch?v=ZL6qStlo2-Q",
-    "channel": "PortSwigger",
-    "published": "2026-12-20T15:00:40+00:00",
-    "topic": "qwatch"
    }
   ],
   "rwatch": [
-   {
-    "title": "Before Stardom, Clint Eastwood Survived This Plane Crash",
-    "url": "https://www.youtube.com/watch?v=3zP9D60-_Pw",
-    "channel": "Ward Carroll",
-    "published": "2026-12-23T23:10:55+00:00",
-    "topic": "rwatch"
-   },
    {
     "title": "SpaceX Starship Catch - Multi Angle",
     "url": "https://www.youtube.com/watch?v=B2NDPBv1lBY",
@@ -2815,13 +1789,6 @@
     "topic": "rwatch"
    },
    {
-    "title": "Mooch Has Aftermarket Parts Now",
-    "url": "https://www.youtube.com/watch?v=TPQHKD7-Wi0",
-    "channel": "Ward Carroll",
-    "published": "2026-12-21T15:37:26+00:00",
-    "topic": "rwatch"
-   },
-   {
     "title": "Configure MATLAB Projects with matlab.toml",
     "url": "https://www.youtube.com/watch?v=oigJZIlGGwc",
     "channel": "MATLAB",
@@ -2841,17 +1808,45 @@
     "channel": "Everyday Astronaut",
     "published": "2026-12-20T18:00:28+00:00",
     "topic": "rwatch"
-   },
-   {
-    "title": "Cold War Ghosts in Earth Orbit",
-    "url": "https://www.youtube.com/watch?v=aKznO1RwMVE",
-    "channel": "Real Engineering",
-    "published": "2026-12-20T14:20:31+00:00",
-    "topic": "rwatch"
    }
   ]
  },
  "errors": [
-  "CGTN: HTTP Error 404: Not Found"
+  "HugoDécrypte – Actus du jour: HTTP Error 503: Service Unavailable",
+  "Middle East Eye: HTTP Error 503: Service Unavailable",
+  "Arab News: HTTP Error 503: Service Unavailable",
+  "Asharq News: HTTP Error 503: Service Unavailable",
+  "i24NEWS English: HTTP Error 503: Service Unavailable",
+  "LIV Golf: HTTP Error 503: Service Unavailable",
+  "Golf Channel: HTTP Error 503: Service Unavailable",
+  "RugbyPass: HTTP Error 503: Service Unavailable",
+  "Six Nations Rugby: HTTP Error 503: Service Unavailable",
+  "L'Équipe: HTTP Error 503: Service Unavailable",
+  "Tifo Sports (The Athletic): HTTP Error 503: Service Unavailable",
+  "Sky Sports Football: HTTP Error 503: Service Unavailable",
+  "The Race: HTTP Error 503: Service Unavailable",
+  "Les Echos: HTTP Error 503: Service Unavailable",
+  "FreightWaves: HTTP Error 503: Service Unavailable",
+  "Breaking Defense: HTTP Error 503: Service Unavailable",
+  "SpaceNews: HTTP Error 503: Service Unavailable",
+  "Defense News: HTTP Error 503: Service Unavailable",
+  "Benchmark Mineral Intelligence: HTTP Error 503: Service Unavailable",
+  "IEA: HTTP Error 503: Service Unavailable",
+  "Into the Cryptoverse (Benjamin Cowen): HTTP Error 503: Service Unavailable",
+  "CoinDesk: HTTP Error 503: Service Unavailable",
+  "Business of Fashion: HTTP Error 503: Service Unavailable",
+  "Associated Press: HTTP Error 503: Service Unavailable",
+  "NBC News: HTTP Error 503: Service Unavailable",
+  "DW News: HTTP Error 503: Service Unavailable",
+  "CGTN: HTTP Error 404: Not Found",
+  "Firstpost: HTTP Error 503: Service Unavailable",
+  "13Cubed: HTTP Error 503: Service Unavailable",
+  "PortSwigger: HTTP Error 503: Service Unavailable",
+  "The Efficient Engineer: HTTP Error 503: Service Unavailable",
+  "Real Engineering: HTTP Error 503: Service Unavailable",
+  "Brian Douglas: HTTP Error 503: Service Unavailable",
+  "Steve Brunton: HTTP Error 503: Service Unavailable",
+  "Ward Carroll: HTTP Error 503: Service Unavailable",
+  "Airbus: HTTP Error 503: Service Unavailable"
  ]
 }
