@@ -1,177 +1,29 @@
 {
- "generatedAt": "2026-12-28T22:28:13.251689+00:00",
+ "generatedAt": "2026-12-29T07:07:07.272086+00:00",
  "topics": {
-  "fr-national": [
-   {
-    "title": "\"Marco Rubio est très déterminé et rêverait de changer le régime cubain\" (Ben Barnier)",
-    "url": "https://www.youtube.com/watch?v=PncbjKBZA8k",
-    "channel": "franceinfo",
-    "published": "2026-12-28T22:09:26+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Partout dans le monde, des rassemblements en soutien à Cuba",
-    "url": "https://www.youtube.com/watch?v=eLg3TPBd3UY",
-    "channel": "franceinfo",
-    "published": "2026-12-28T22:07:50+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "\"Ici, personne ne se rend, p*tain !\" : Cuba peut-elle riposter aux frappes américaines ?",
-    "url": "https://www.youtube.com/watch?v=o271WQKLUo8",
-    "channel": "franceinfo",
-    "published": "2026-12-28T21:50:35+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Rassemblement en soutien à Cuba : un drapeau américain brûlé à Paris",
-    "url": "https://www.youtube.com/watch?v=sxYQKU1FU5w",
-    "channel": "franceinfo",
-    "published": "2026-12-28T21:23:40+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "\"Cette attaque n'a aucun sens\" : Que cherche vraiment Donald Trump à Cuba ?",
-    "url": "https://www.youtube.com/watch?v=WzdEDihhamA",
-    "channel": "franceinfo",
-    "published": "2026-12-28T20:24:14+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Plusieurs centaines de personnes réunies à Paris ce lundi soir en soutien à Cuba",
-    "url": "https://www.youtube.com/watch?v=oK1xMChBzh4",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-28T20:16:12+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "\"Donald Trump se pose en protecteur des États-Unis\" : Jérôme Viala-Gaudefroy sur les attaques à Cuba",
-    "url": "https://www.youtube.com/watch?v=Y7Lu_ggNhL0",
-    "channel": "franceinfo",
-    "published": "2026-12-28T20:15:03+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Le journal de 20h de France Télévisions - 28 décembre 2026",
-    "url": "https://www.youtube.com/watch?v=yAhSQ5qX3H4",
-    "channel": "franceinfo",
-    "published": "2026-12-28T19:59:40+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Sauvée de la noyade, elle retrouve son mystérieux sauveur",
-    "url": "https://www.youtube.com/watch?v=zLNqqTKT6-M",
-    "channel": "franceinfo",
-    "published": "2026-12-28T19:57:39+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Trump vient d’attaquer Cuba, qui répond",
-    "url": "https://www.youtube.com/watch?v=XmM4Nm4rdKc",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-28T19:17:09+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "L'historique des relations entre les Etats-Unis et Cuba",
-    "url": "https://www.youtube.com/watch?v=j1VkDOPNO68",
-    "channel": "Le Monde",
-    "published": "2026-12-28T17:30:30+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Trump se félicite des frappes menées sur La Havane et Cuba dément les accusations américaines",
-    "url": "https://www.youtube.com/watch?v=wtnr4xduOdo",
-    "channel": "Le Monde",
-    "published": "2026-12-28T16:40:54+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "“Pillage“ et “vol” : le BHV a dû avancer sa fermeture définitive à Paris ce dimanche",
-    "url": "https://www.youtube.com/watch?v=CnGnXzsFG98",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-28T15:08:39+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Le corps d’une adolescente a été repêché dans un canal en Meurthe-et-Moselle ce lundi",
-    "url": "https://www.youtube.com/watch?v=SDXWRfXo4ks",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-28T14:54:05+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
-    "url": "https://www.youtube.com/watch?v=MVd_WGgX4ic",
-    "channel": "Le Monde",
-    "published": "2026-12-28T13:23:56+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ?",
-    "url": "https://www.youtube.com/watch?v=9cO3yhzh16s",
-    "channel": "Le Monde",
-    "published": "2026-12-28T10:00:21+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Dernière minute : Donald Trump annonce que les États-Unis viennent d’attaquer Cuba",
-    "url": "https://www.youtube.com/watch?v=ycUuqDNhh2E",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-28T09:25:27+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "D'où vient ce célèbre surnom d'Emmanuel Macron ?",
-    "url": "https://www.youtube.com/watch?v=9EiQVbG-CYU",
-    "channel": "Le Monde",
-    "published": "2026-12-27T17:00:36+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Au concert de Tiakola, au moins 21 personnes décèdent dans une bousculade",
-    "url": "https://www.youtube.com/watch?v=mp-Pr-IwrvA",
-    "channel": "Le Monde",
-    "published": "2026-12-27T16:31:36+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban",
-    "url": "https://www.youtube.com/watch?v=SMejK1uzs-4",
-    "channel": "Le Monde",
-    "published": "2026-12-27T13:03:46+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "10 ans avec Macron : que s'est-il vraiment passé dans les coulisses de l'Elysée ? I Documentaire",
-    "url": "https://www.youtube.com/watch?v=trxyZW2jgx8",
-    "channel": "Le Monde",
-    "published": "2026-12-27T11:00:34+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
-    "url": "https://www.youtube.com/watch?v=nwvYFTnwJS4",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-26T19:32:48+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Si vous avez utilisé l’IA en 2026, vous n’êtes pas prêts pour 2027",
-    "url": "https://www.youtube.com/watch?v=pnLJDe3aBUY",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-26T17:21:21+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Le Français Cédric Doumbè a mis KO le youtubeur et boxeur americain Jake Paul",
-    "url": "https://www.youtube.com/watch?v=plqWmNgzRww",
-    "channel": "HugoDécrypte – Actus du jour",
-    "published": "2026-12-25T11:30:55+00:00",
-    "topic": "fr-national"
-   }
-  ],
+  "fr-national": [],
   "fr-international": [
+   {
+    "title": "Attaque américaine contre Cuba : simple avertissement ou prélude à une nouvelle offensive ?",
+    "url": "https://www.youtube.com/watch?v=6BcsKM5LiCA",
+    "channel": "FRANCE 24",
+    "published": "2026-12-29T06:18:01+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "À Miami, la diaspora cubaine se réjouit • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=WttLpJS54qo",
+    "channel": "FRANCE 24",
+    "published": "2026-12-29T04:08:35+00:00",
+    "topic": "fr-international"
+   },
+   {
+    "title": "USA / Cuba : le retour d'un bras de fer historique • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=Ol0O7YcgHWk",
+    "channel": "FRANCE 24",
+    "published": "2026-12-28T22:38:26+00:00",
+    "topic": "fr-international"
+   },
    {
     "title": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
     "url": "https://www.youtube.com/watch?v=ui8-_WYVvR8",
@@ -206,98 +58,182 @@
     "channel": "FRANCE 24",
     "published": "2026-12-28T18:00:32+00:00",
     "topic": "fr-international"
-   },
-   {
-    "title": "Frappes sur Cuba : Donald Trump se vante d'un succès total • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=ZO2T72NjXEc",
-    "channel": "FRANCE 24",
-    "published": "2026-12-28T17:37:19+00:00",
-    "topic": "fr-international"
-   },
-   {
-    "title": "Cuba : le régime communiste peut-il survivre à cette nouvelle crise ? • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=HKa3bAwYmnY",
-    "channel": "FRANCE 24",
-    "published": "2026-12-28T17:00:02+00:00",
-    "topic": "fr-international"
-   },
-   {
-    "title": "Le Mexique condamne fermement les frappes américaines à Cuba • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=zpvuzm6dWss",
-    "channel": "FRANCE 24",
-    "published": "2026-12-28T16:58:20+00:00",
-    "topic": "fr-international"
-   },
-   {
-    "title": "Israël : quelle politique étrangère en 2027 ?",
-    "url": "https://www.youtube.com/watch?v=Mn1fhsRO4zY",
-    "channel": "Le Dessous des Cartes – ARTE",
-    "published": "2026-12-28T11:00:01+00:00",
-    "topic": "fr-international"
-   },
-   {
-    "title": "Europe : Poutine et la stratégie de la zone grise",
-    "url": "https://www.youtube.com/watch?v=KvkcbLaBgcg",
-    "channel": "Le Dessous des Cartes – ARTE",
-    "published": "2026-12-26T17:00:12+00:00",
-    "topic": "fr-international"
-   },
-   {
-    "title": "Shenzhen : retour sur un sommet très observé",
-    "url": "https://www.youtube.com/watch?v=XcKApmFcl3o",
-    "channel": "Le Dessous des Cartes – ARTE",
-    "published": "2026-12-23T17:00:04+00:00",
-    "topic": "fr-international"
    }
   ],
   "me-region": [
    {
-    "title": "Moment US Strikes Hit Cuba",
-    "url": "https://www.youtube.com/watch?v=pHKfEtxde0g",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T22:06:41+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuba Won't Be Intimidated Into Talks With US: President",
-    "url": "https://www.youtube.com/watch?v=sbgMgQ_iMWU",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T22:03:51+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Trump pushes for Israel-Syria normalization: Can Washington broker a historic deal?",
-    "url": "https://www.youtube.com/watch?v=vmRfez_Yl00",
+    "title": "Greta Thunberg defends Cuban regime after US strikes on Havana",
+    "url": "https://www.youtube.com/watch?v=R1v7AZ63boc",
     "channel": "i24NEWS English",
-    "published": "2026-12-28T22:00:41+00:00",
+    "published": "2026-12-29T06:42:53+00:00",
     "topic": "me-region"
    },
    {
-    "title": "ما هو رد الفعل الداخلي الأميركي بعد ضرب كوبا؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=h0e8MJovocU",
-    "channel": "Asharq News",
-    "published": "2026-12-28T22:00:39+00:00",
+    "title": "Why Is Syria Backing Away From Peace With Israel?",
+    "url": "https://www.youtube.com/watch?v=EXPeaOi642I",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T06:00:27+00:00",
     "topic": "me-region"
    },
    {
-    "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-    "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
+    "title": "Thousands march in Havana to condemn US military strikes | AJ Shorts",
+    "url": "https://www.youtube.com/watch?v=jVRB3BgpIwM",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:58:28+00:00",
+    "published": "2026-12-29T05:21:20+00:00",
     "topic": "me-region"
    },
    {
-    "title": "World reacts to US strikes on Cuba",
-    "url": "https://www.youtube.com/watch?v=in1-MZIUirI",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:53:49+00:00",
+    "title": "CCTV footage shows moment of US strike on Cuba. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Rl1YV-Giyqo",
+    "channel": "BBC News",
+    "published": "2026-12-29T05:07:39+00:00",
     "topic": "me-region"
    },
    {
-    "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-    "url": "https://www.youtube.com/watch?v=udXsBx1pQrM",
+    "title": "Global protests erupt after US attacks Cuba",
+    "url": "https://www.youtube.com/watch?v=TlTEfpieFgk",
+    "channel": "Middle East Eye",
+    "published": "2026-12-29T05:05:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US strikes on Cuba deepen fear, uncertainty amid blackouts and shortages",
+    "url": "https://www.youtube.com/watch?v=wCSPr0j9MF8",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:39:16+00:00",
+    "published": "2026-12-29T05:00:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "What's next after US strikes on Cuba? #Cuba #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Owwtf25avx4",
+    "channel": "BBC News",
+    "published": "2026-12-29T04:52:20+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Jewish meditation: How to incorporate Jewish teachings into your daily practice",
+    "url": "https://www.youtube.com/watch?v=yShqm4x3O5o",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T04:00:34+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why is Israel delaying the appointment of a new ambassador to Spain?",
+    "url": "https://www.youtube.com/watch?v=o6baZnpdnxU",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T03:00:34+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump defends US strikes on Cuba as Havana cuts diplomatic ties",
+    "url": "https://www.youtube.com/watch?v=0abReA39Rm0",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T03:00:02+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Sheikh Hasina's Failed Return to Bangladesh: India's Growing Diplomatic Dilemma",
+    "url": "https://www.youtube.com/watch?v=1O16ZBca5tU",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T02:00:37+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "'Terrible experience' - Cubans describe moment of US strike. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=OFPkeTik_Ck",
+    "channel": "BBC News",
+    "published": "2026-12-29T02:00:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "url": "https://www.youtube.com/watch?v=VCOEXeb1ycM",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T01:53:34+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Meet the first ultra-Orthodox draft dodgers to join the IDF",
+    "url": "https://www.youtube.com/watch?v=hfRHeQc8GPU",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T01:00:37+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Protesters in London demand UK to condemn US attacks on Cuba",
+    "url": "https://www.youtube.com/watch?v=rjHvn2QRx-4",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T01:00:36+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why are some Cubans celebrating US strikes on Havana? | BBC News",
+    "url": "https://www.youtube.com/watch?v=gXm8R2PH2WQ",
+    "channel": "BBC News",
+    "published": "2026-12-29T00:53:25+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump warns Cuba the US \"may go all the way” after launching airstrikes | BBC News",
+    "url": "https://www.youtube.com/watch?v=H1aNGcLuVNg",
+    "channel": "BBC News",
+    "published": "2026-12-29T00:51:05+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Cuban president Diaz-Canel says nobody 'is giving up' following US attacks",
+    "url": "https://www.youtube.com/watch?v=xLeFR4sJciE",
+    "channel": "Middle East Eye",
+    "published": "2026-12-29T00:45:12+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump blames Cuba for funding Black Lives Matter protests | AJ Shorts",
+    "url": "https://www.youtube.com/watch?v=kxShYG8Nj70",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T00:17:10+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why did the US attack Cuba?",
+    "url": "https://www.youtube.com/watch?v=6bUwxvonwgc",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T00:07:28+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Could a Global Trade Corridor Unlock Israel-Saudi Normalization? | IMEC",
+    "url": "https://www.youtube.com/watch?v=i0b1yi4AUC8",
+    "channel": "i24NEWS English",
+    "published": "2026-12-29T00:00:40+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Protests against US strikes on Cuba spread across the world. #Cuba #BBCNews",
+    "url": "https://www.youtube.com/watch?v=B-5XW-4XqAY",
+    "channel": "BBC News",
+    "published": "2026-12-28T23:58:47+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "India: A young woman’s fight for her community | 101 East #shorts",
+    "url": "https://www.youtube.com/watch?v=76SClTed2RI",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-28T23:16:48+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why Trump Struck Cuba: The Iranian Connection",
+    "url": "https://www.youtube.com/watch?v=yUVxrJ5WP1s",
+    "channel": "i24NEWS English",
+    "published": "2026-12-28T23:00:41+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "LIVE: Trump threatens further action after US strikes Cuba | BBC News",
+    "url": "https://www.youtube.com/watch?v=E1v4D7oC468",
+    "channel": "BBC News",
+    "published": "2026-12-28T22:26:29+00:00",
     "topic": "me-region"
    },
    {
@@ -308,101 +244,10 @@
     "topic": "me-region"
    },
    {
-    "title": "Flight Tracker ShowsCuban Skies EmptiedAfter US Strikes",
-    "url": "https://www.youtube.com/watch?v=6-rZuO139zg",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T21:32:56+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ما وراء الضربة الأميركية لـ كوبا؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=Z32V7rEU12g",
-    "channel": "Asharq News",
-    "published": "2026-12-28T21:30:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuban President Marchesto US Embassy After USStrike",
-    "url": "https://www.youtube.com/watch?v=rvyjVza54a4",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T21:29:18+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Did Iran Secretly Respond to US Offer of Direct Talks?",
-    "url": "https://www.youtube.com/watch?v=Br09HZ_xSgI",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T21:24:26+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Excavator DestroysBangladesh’s AwamiLeague Headquarters",
-    "url": "https://www.youtube.com/watch?v=3ireIb43ZaM",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T21:24:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ماذا حدث لعائلة دوابشة؟",
-    "url": "https://www.youtube.com/watch?v=BnxANBHbioc",
-    "channel": "Asharq News",
-    "published": "2026-12-28T21:10:51+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "قاعدة جوانتانامو الأميركية.. التفاصيل الكاملة عنها - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=TUjrZxf3zxg",
-    "channel": "Asharq News",
-    "published": "2026-12-28T21:00:35+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ماذا تغير في تأشيرة السعودية السياحية؟",
-    "url": "https://www.youtube.com/watch?v=AYTtxOaD3W4",
-    "channel": "Asharq News",
-    "published": "2026-12-28T20:50:41+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Zelenskyy: RussiaPreparing ‘Around70’ Missiles",
-    "url": "https://www.youtube.com/watch?v=J_ATTiRzuqw",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T20:39:57+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israeli FM Lapid sets new rules for diplomatic contact with poltical extremists abroad",
-    "url": "https://www.youtube.com/watch?v=nt8BkOluZzE",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T20:30:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "كيف يتم تفسير تصريحات ترمب بشأن احترام قادة كوبا بالمناقشات مع أميركا؟ - البعد الرابع",
-    "url": "https://www.youtube.com/watch?v=tWF2r1PrbJY",
-    "channel": "Asharq News",
-    "published": "2026-12-28T20:30:00+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Syrian foreign minister says Damascus is 'nowhere near' Abraham Accords",
     "url": "https://www.youtube.com/watch?v=Bvqixqrz9n4",
     "channel": "Middle East Eye",
     "published": "2026-12-28T20:19:54+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "🔴 i24NEWS LIVE BROADCAST",
-    "url": "https://www.youtube.com/watch?v=9eKqZX6VId0",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T20:10:33+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Paris demonstrators rally in solidarity with Cuba amid US attacks",
-    "url": "https://www.youtube.com/watch?v=LwvYfB6JNys",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T20:01:21+00:00",
     "topic": "me-region"
    },
    {
@@ -413,101 +258,10 @@
     "topic": "me-region"
    },
    {
-    "title": "مباشر من واشنطن.. آخر التطورات في أميركا بعد ضرب كوبا - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=mBPNfimvdq8",
-    "channel": "Asharq News",
-    "published": "2026-12-28T20:00:14+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Al-Nassr's Ronaldo calls on leaders to 'stop all wars'",
-    "url": "https://www.youtube.com/watch?v=sYMIQGSDlJM",
-    "channel": "Arab News",
-    "published": "2026-12-28T19:56:01+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-    "url": "https://www.youtube.com/watch?v=6zfuX3XLR7A",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T19:55:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuban President  Defends Cutting  Ties with US",
-    "url": "https://www.youtube.com/watch?v=X6ooWE-facc",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T19:54:53+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Trump says willing to talk to Cuba only 'for a short period'",
-    "url": "https://www.youtube.com/watch?v=rpT08xPt54Q",
-    "channel": "Arab News",
-    "published": "2026-12-28T19:42:10+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuba faces growing hunger as US sanctions hit food production",
-    "url": "https://www.youtube.com/watch?v=w17571DOu4Y",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T19:41:52+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Eisenkot orders task force on protest violence: Will Israel's enemies exploit the unrest?",
-    "url": "https://www.youtube.com/watch?v=CvdAHythRMM",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T19:37:21+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "مع من تتواصل الإدارة الأميركية بعد إعلان كوبا قطع العلاقات مع أميركا؟ - البعد الرابع",
-    "url": "https://www.youtube.com/watch?v=FbjCxGlepx4",
-    "channel": "Asharq News",
-    "published": "2026-12-28T19:30:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why Cubans could find it hard to get information after US strike in Havana. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=_MT6_fKma4M",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:30:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "They vanished with their newborn. What happened next shocked Britain | BBC News",
-    "url": "https://www.youtube.com/watch?v=Xh8-LolZkSk",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:15:39+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Blasts heard in Havana as US strikes Cuba. #Cuba #Havana #BBCNews",
-    "url": "https://www.youtube.com/watch?v=Mz3Wxc6_VRw",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:00:39+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "US President Donald Trump claims Cuba had funded Black Lives Matter",
     "url": "https://www.youtube.com/watch?v=hj4DNEbifUE",
     "channel": "Middle East Eye",
     "published": "2026-12-28T18:52:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Rising prices and unemployment squeeze households across Indonesia | My story",
-    "url": "https://www.youtube.com/watch?v=9XQYNsELvmA",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T18:43:13+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-    "url": "https://www.youtube.com/watch?v=X8p3A8yH2R0",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T18:38:13+00:00",
     "topic": "me-region"
    },
    {
@@ -518,94 +272,10 @@
     "topic": "me-region"
    },
    {
-    "title": "29/12 6PM GMT - 5 Top Stories",
-    "url": "https://www.youtube.com/watch?v=uy-rmguRLjc",
-    "channel": "Arab News",
-    "published": "2026-12-28T18:10:48+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Yemeni army claims 872 Houthis killed or wounded in more than 1,000 operations across front lines",
-    "url": "https://www.youtube.com/watch?v=aWJKtStBths",
-    "channel": "Arab News",
-    "published": "2026-12-28T18:10:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "29/12 6PM GMT - 5 Top Stories",
-    "url": "https://www.youtube.com/watch?v=CnsRo6ESoXQ",
-    "channel": "Arab News",
-    "published": "2026-12-28T18:02:25+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "How has Russia responded to the US strike on Cuba. #Cuba #Russia #BBCNews",
-    "url": "https://www.youtube.com/watch?v=sWO0WSZYYlE",
-    "channel": "BBC News",
-    "published": "2026-12-28T18:00:01+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Lapid sets new rules for Israeli diplomats’ contacts with foreign political groups",
-    "url": "https://www.youtube.com/watch?v=-VeywjxQ1iY",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T17:36:26+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Why Trump’s fantasy of Israel-Saudi normalisation won’t happen",
     "url": "https://www.youtube.com/watch?v=NB2M6rryPgo",
     "channel": "Middle East Eye",
     "published": "2026-12-28T17:13:50+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "How will Cubans be feeling about the US strike? #Cuba #Havana #BBCNews",
-    "url": "https://www.youtube.com/watch?v=x8d2pLdIMa8",
-    "channel": "BBC News",
-    "published": "2026-12-28T17:00:10+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Why did Trump just ‘drop 32 bombs’ on Cuba? | BBC News",
-    "url": "https://www.youtube.com/watch?v=suLK0kLLQ6Y",
-    "channel": "BBC News",
-    "published": "2026-12-28T17:00:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=moIfEAWpkE8",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:45:09+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Trump says Cuba had 'unbelievably sophisticated' weapons • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=34UYCnwWc5Y",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:41:23+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuba: Trump issues stark warning after US airstrikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=-bl2cXWzbso",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:38:36+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Trump warns Cuba of 'crippling, devastating' attack if it retaliates",
-    "url": "https://www.youtube.com/watch?v=YEgv_kKcWyA",
-    "channel": "Arab News",
-    "published": "2026-12-28T16:20:46+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Cuba FM breaks off relations with the US after military strike",
-    "url": "https://www.youtube.com/watch?v=T_eWfaMU4xg",
-    "channel": "Arab News",
-    "published": "2026-12-28T16:19:00+00:00",
     "topic": "me-region"
    },
    {
@@ -614,396 +284,51 @@
     "channel": "Middle East Eye",
     "published": "2026-12-28T16:15:43+00:00",
     "topic": "me-region"
-   },
-   {
-    "title": "🚨 LIVE: Latest News, Interviews & More from Al Arabiya English",
-    "url": "https://www.youtube.com/watch?v=m7Mnu8O3cLY",
-    "channel": "Al Arabiya English",
-    "published": "2026-12-28T16:13:14+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Lana Nusseibeh: Defending the UAE, from Israel to Sudan",
-    "url": "https://www.youtube.com/watch?v=e6H96zSjawk",
-    "channel": "Middle East Eye",
-    "published": "2026-12-28T16:09:46+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Trump urges Eisenkot to normalize ties with Syria, renweing calls for a security agreement",
-    "url": "https://www.youtube.com/watch?v=lRG9SdmZd5M",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T15:59:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=2FnBC4eaSa8",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:57:53+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Istanbul building collapses onto busy highway during controlled demolition",
-    "url": "https://www.youtube.com/watch?v=Z73I5Rzx_lE",
-    "channel": "Middle East Eye",
-    "published": "2026-12-28T15:56:46+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US-Cuba: A history of tensions between two neighbours • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=tYzLbNO7DhA",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:24:17+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\" • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=3hUhDtmdrNM",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:20:05+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\" • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=Vx1MzfEIfnU",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:16:30+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US-Cuba: Marco Rubio's relationship with the island • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=GRb45d_94o0",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:10:26+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "What is Trump's endgame in Cuba after US strikes on Havana?",
-    "url": "https://www.youtube.com/watch?v=wsgTuauAtPU",
-    "channel": "i24NEWS English",
-    "published": "2026-12-28T14:50:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Syria says 'nowhere near' discussing normalization with Israel",
-    "url": "https://www.youtube.com/watch?v=iycI97HUi2g",
-    "channel": "Arab News",
-    "published": "2026-12-28T14:21:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "LIVE: Trump threatens further action after US strikes Cuba | BBC News",
-    "url": "https://www.youtube.com/watch?v=E1v4D7oC468",
-    "channel": "BBC News",
-    "published": "2026-12-28T07:48:42+00:00",
-    "topic": "me-region"
    }
   ],
-  "golf": [
-   {
-    "title": "No time to waste ⛳️😂 (via oshai_golfs/TT)",
-    "url": "https://www.youtube.com/watch?v=_1CNtQGT1eo",
-    "channel": "Golf Channel",
-    "published": "2026-12-28T16:31:20+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Can Annika Sorenstam & Her Son Break 30?",
-    "url": "https://www.youtube.com/watch?v=XhWyxFWFe7Y",
-    "channel": "PGA TOUR",
-    "published": "2026-12-28T14:00:19+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Rory DELIVERING, as always! 😮‍💨",
-    "url": "https://www.youtube.com/watch?v=Q5e98LY8uVw",
-    "channel": "DP World Tour",
-    "published": "2026-12-28T13:00:02+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Golf Is Hard | 2026 Edition",
-    "url": "https://www.youtube.com/watch?v=cGMpmfJuxXo",
-    "channel": "DP World Tour",
-    "published": "2026-12-28T09:00:17+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Koepka-Koivun love story ❤️",
-    "url": "https://www.youtube.com/watch?v=fVB2PfQwb8g",
-    "channel": "PGA TOUR",
-    "published": "2026-12-27T23:39:45+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "30 years of unseen Tiger Woods footage 🎞️👀",
-    "url": "https://www.youtube.com/watch?v=TpHn1SQexG0",
-    "channel": "PGA TOUR",
-    "published": "2026-12-27T17:00:21+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "CRAZIEST shots from the 2026 PGA Tour season",
-    "url": "https://www.youtube.com/watch?v=ki1_F2RGwpc",
-    "channel": "PGA TOUR",
-    "published": "2026-12-27T14:00:23+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Bryson DeChambeau’s final Tour shot of 2026 💪",
-    "url": "https://www.youtube.com/watch?v=119U6z3Vfu4",
-    "channel": "DP World Tour",
-    "published": "2026-12-27T13:00:12+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "The Last 60 Minutes Of The Final Round | 2026 Abu Dhabi Championship",
-    "url": "https://www.youtube.com/watch?v=Qw6yb0FqFaI",
-    "channel": "DP World Tour",
-    "published": "2026-12-27T08:00:08+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "The stare down 😂",
-    "url": "https://www.youtube.com/watch?v=-Iesf2drxOk",
-    "channel": "PGA TOUR",
-    "published": "2026-12-26T17:00:36+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "The Top-15 Best Golf Moments of 2026 | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=WfF878IP-yc",
-    "channel": "Golf Channel",
-    "published": "2026-12-26T16:09:11+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Funniest Moments from the 2026 Season",
-    "url": "https://www.youtube.com/watch?v=o-X28cgHGKA",
-    "channel": "PGA TOUR",
-    "published": "2026-12-26T14:00:13+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "2026 out of context.",
-    "url": "https://www.youtube.com/watch?v=gb0gspDduug",
-    "channel": "PGA TOUR",
-    "published": "2026-12-26T14:00:09+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Jon Rahm tries VERY LONG driver 😉",
-    "url": "https://www.youtube.com/watch?v=OmLuvVeL4yg",
-    "channel": "DP World Tour",
-    "published": "2026-12-26T13:00:09+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Merry Christmas from the PGA Tour! 🎄🎅",
-    "url": "https://www.youtube.com/watch?v=gdWW8K72reU",
-    "channel": "PGA TOUR",
-    "published": "2026-12-25T15:00:39+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "2026: The Year of the Fitzpatricks",
-    "url": "https://www.youtube.com/watch?v=asltz8iWcuo",
-    "channel": "Golf Channel",
-    "published": "2026-12-24T15:29:54+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Worth the wait… just 😉",
-    "url": "https://www.youtube.com/watch?v=tCxed08XUVY",
-    "channel": "DP World Tour",
-    "published": "2026-12-24T13:00:34+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Unlucky Golf Shots | 2026 Edition",
-    "url": "https://www.youtube.com/watch?v=F5BhAjmSi84",
-    "channel": "DP World Tour",
-    "published": "2026-12-24T09:00:13+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "Best Chirps from the 2026 Optum Golf Channel Games | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=fE9plpwKg1o",
-    "channel": "Golf Channel",
-    "published": "2026-12-23T19:35:01+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "WHAT are the odds? 😮",
-    "url": "https://www.youtube.com/watch?v=SsDwufjfgRI",
-    "channel": "DP World Tour",
-    "published": "2026-12-23T13:00:20+00:00",
-    "topic": "golf"
-   }
-  ],
-  "rugby": [
-   {
-    "title": "Doing what they do best 😮‍💨",
-    "url": "https://www.youtube.com/watch?v=uZM-LvhMxv4",
-    "channel": "World Rugby",
-    "published": "2026-12-28T15:30:07+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "What a series it's been 🙌 | Whistle Watch presented by Emirates",
-    "url": "https://www.youtube.com/watch?v=okIzJNSnS7o",
-    "channel": "World Rugby",
-    "published": "2026-12-28T12:00:24+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Every HISTORIC Second 🏆 | South Africa v New Zealand | Rugby's Greatest Rivalry in Full",
-    "url": "https://www.youtube.com/watch?v=3xutmcDPgqQ",
-    "channel": "World Rugby",
-    "published": "2026-12-27T15:15:15+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "What a Test match that was! 💥",
-    "url": "https://www.youtube.com/watch?v=EAOYq4Feoj4",
-    "channel": "World Rugby",
-    "published": "2026-12-27T13:00:24+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Can These Rugby Players Play On Mount Everest?! 🏔️🤯 | RugbyPass",
-    "url": "https://www.youtube.com/watch?v=2QI35sF6Sb8",
-    "channel": "RugbyPass",
-    "published": "2026-12-26T17:00:12+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "What happened in Rugby in 2026? 🤔 | World Rugby Year in Review",
-    "url": "https://www.youtube.com/watch?v=NiBqnMo3p9c",
-    "channel": "World Rugby",
-    "published": "2026-12-26T10:00:04+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Levani Botia 🤝 Vinaya Habosi",
-    "url": "https://www.youtube.com/watch?v=150mHrcYzmQ",
-    "channel": "World Rugby",
-    "published": "2026-12-26T04:15:07+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "The sweetest strike from Handre Pollard ☄️",
-    "url": "https://www.youtube.com/watch?v=oRDeFoaIiM4",
-    "channel": "World Rugby",
-    "published": "2026-12-25T06:30:23+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Two EPIC Encounters 👏 | France v South Africa | Nations Championship Full-Match Replays",
-    "url": "https://www.youtube.com/watch?v=f51YUvY4mTU",
-    "channel": "World Rugby",
-    "published": "2026-12-24T16:00:35+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Incredible Play by All Blacks",
-    "url": "https://www.youtube.com/watch?v=-nJekvmMIeg",
-    "channel": "RugbyPass",
-    "published": "2026-12-24T12:30:16+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Rugby is so INTENSE...",
-    "url": "https://www.youtube.com/watch?v=VL0saVId26E",
-    "channel": "RugbyPass",
-    "published": "2026-12-24T08:45:34+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "He barked at him!?",
-    "url": "https://www.youtube.com/watch?v=aQC_vIkF1aQ",
-    "channel": "RugbyPass",
-    "published": "2026-12-23T15:30:05+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "POV: Arguing with the family over Christmas over the laws of rugby",
-    "url": "https://www.youtube.com/watch?v=94BoMWasoro",
-    "channel": "Six Nations Rugby",
-    "published": "2026-12-23T13:00:21+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Most Insane Footrace",
-    "url": "https://www.youtube.com/watch?v=xkO7lu5-lx8",
-    "channel": "RugbyPass",
-    "published": "2026-12-23T10:00:07+00:00",
-    "topic": "rugby"
-   },
-   {
-    "title": "Every Drop Goal in Rugby World Cup History | 1987-2023",
-    "url": "https://www.youtube.com/watch?v=e90uYTmOzKw",
-    "channel": "RugbyPass",
-    "published": "2026-12-22T14:24:57+00:00",
-    "topic": "rugby"
-   }
-  ],
+  "golf": [],
+  "rugby": [],
   "football": [
    {
-    "title": "Cristiano Ronaldo admits he has no set date for retirement after picking up 'The Greatest' award ⚽️",
-    "url": "https://www.youtube.com/watch?v=nCB7YASehvk",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-28T22:03:41+00:00",
+    "title": "\"Yamal!\" 😭(via Zias!/YT)",
+    "url": "https://www.youtube.com/watch?v=CIpsPj3aN3U",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T23:55:26+00:00",
     "topic": "football"
    },
    {
-    "title": "🫨🫨 IL JOUE EN CONVERSE EN NBA ?! ET TERMINE EN DOUBLE-DOUBLE #NBA #sports",
-    "url": "https://www.youtube.com/watch?v=l3pvmoQVe7o",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T17:34:20+00:00",
+    "title": "EPL breakdown: Man United on the rise, Arsenal’s form, January transfer window & more | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=Bn6Xf1YW574",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T23:50:32+00:00",
     "topic": "football"
    },
    {
-    "title": "Fléchettes : Luke Littler BOUSCULÉ par Scott Williams au 3e tour des Mondiaux",
-    "url": "https://www.youtube.com/watch?v=8QjxBvhLj-s",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T16:53:18+00:00",
+    "title": "Has the top talent in the Premier League declined over the years? 🤔 | ESPN FC Extra Time",
+    "url": "https://www.youtube.com/watch?v=XvK8KhSaqlY",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T23:42:56+00:00",
     "topic": "football"
    },
    {
-    "title": "Fléchettes : LA PHÉNOMÈNE Beau Greaves affronte Jack Drayton, le résumé du 3e tour des Mondiaux",
-    "url": "https://www.youtube.com/watch?v=_nzOsYR4NyQ",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T15:43:18+00:00",
+    "title": "How can Xabi Alonso fix Chelsea’s problems? 🤔 + Will Spurs buy a striker in January? | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=zlAJ-F_MyjY",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T22:49:57+00:00",
     "topic": "football"
    },
    {
-    "title": "Why is it called an \"oche\" in darts?",
-    "url": "https://www.youtube.com/watch?v=iMtIwzPJfbc",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-28T15:00:18+00:00",
+    "title": "Manchester United OUT OF RELEGATION ZONE for the time being 👀 What has changed for them? 🤔 | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=cX5I45TiVHE",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T22:41:09+00:00",
     "topic": "football"
    },
    {
-    "title": "👑 MADAME Beau Greaves file en 8es des Mondiaux de fléchettes ! #darts #sports #fléchettes",
-    "url": "https://www.youtube.com/watch?v=zWEQxQXXFuI",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T08:49:36+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🎯 NINE-DARTEEEER pour Martin Schindler, la folie à Ally Pally ! #darts #fléchettes #sports",
-    "url": "https://www.youtube.com/watch?v=8hcQHwq4qQU",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T08:46:33+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🧨 Wout van Aert IS BACK en cyclo-cross #sports #vanaert",
-    "url": "https://www.youtube.com/watch?v=Lxhqw6iX5Xg",
-    "channel": "L'Équipe",
-    "published": "2026-12-28T08:42:08+00:00",
+    "title": "‘They need to be more creative’ 👀 Does Arteta need to change Arsenal’s style of play? | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=Xa7-_Hia-5Y",
+    "channel": "ESPN FC",
+    "published": "2026-12-28T22:33:44+00:00",
     "topic": "football"
    },
    {
@@ -1019,214 +344,115 @@
     "channel": "ESPN FC",
     "published": "2026-12-27T23:05:17+00:00",
     "topic": "football"
-   },
-   {
-    "title": "Should Man City drop Donnarumma from the starting XI? | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=flFJUU_ez0Y",
-    "channel": "ESPN FC",
-    "published": "2026-12-27T22:33:16+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez ✍️ | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=1HrGIPImFNo",
-    "channel": "ESPN FC",
-    "published": "2026-12-27T22:32:59+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "‘He’s everything you want Isak to be’ 👀 Don on Joao Pedro’s hat trick in Chelsea’s win | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=j7YNXuYRsWc",
-    "channel": "ESPN FC",
-    "published": "2026-12-27T22:29:54+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "'There's a lot from Manchester United to be really happy about' - Shaka Hislop 👏  | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=RVgIRuviAAo",
-    "channel": "ESPN FC",
-    "published": "2026-12-27T22:12:24+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "‘Frustrating to watch’ 😳 Reaction to Arsenal’s 1-1 draw vs. Crystal Palace | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=HtTZyZ3fojk",
-    "channel": "ESPN FC",
-    "published": "2026-12-27T21:56:59+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Altena free-kick earns hosts Edinburgh derby win | Hearts 1-0 Hibernian | SPFL Highlights",
-    "url": "https://www.youtube.com/watch?v=NaoJa6pYp8Y",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-27T20:11:29+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Badminton : 2026, l'année de tous les exploits français",
-    "url": "https://www.youtube.com/watch?v=0ZItETSzCro",
-    "channel": "L'Équipe",
-    "published": "2026-12-27T17:00:23+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Nothing but love… for the Edinburgh Derby! | Hearts vs Hibernian countdown with James Emmanuel",
-    "url": "https://www.youtube.com/watch?v=oPNCbh4nlA8",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-27T11:00:28+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "🤾‍♀️Les Bleues championnes d'Europe, les Lorraines... Les moments forts de l’année 2026 au handball",
-    "url": "https://www.youtube.com/watch?v=FHNq4PegB4E",
-    "channel": "L'Équipe",
-    "published": "2026-12-27T09:48:48+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Rangers move FOUR points clear! | Kilmarnock 1-4 Rangers | SPFL Highlights",
-    "url": "https://www.youtube.com/watch?v=sjq8a_8TByM",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-27T07:58:07+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Late drama as Celtic DROP points! | Celtic 1-1 Motherwell | SPFL Highlights",
-    "url": "https://www.youtube.com/watch?v=l4vsI0Yk56w",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-27T07:50:50+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Will Vini Jr. really get moved or is it all just a smoke screen? 🤔 | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=27Gcbmw13mI",
-    "channel": "ESPN FC",
-    "published": "2026-12-26T23:24:19+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "WILD own-goal! 🤯 | Notts County 2-0 Cambridge United | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=hTmDUckN4FY",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T19:31:36+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Wells scores brace in THUMPING win | Luton 5-0 Bromley | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=sj-HevUeqPw",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:45:52+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Stockport go top with HUGE win! | Bradford 0-2 Stockport | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=diiG13NXxLQ",
-    "channel": "Sky Sports Football",
-    "published": "2026-12-26T18:36:23+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Why are the dart board numbers so weird?",
-    "url": "https://www.youtube.com/watch?v=I_CA1PziUkE",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-24T15:00:14+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Why do elite athletes keep getting older?",
-    "url": "https://www.youtube.com/watch?v=2_10SSRs4DM",
-    "channel": "Tifo Sports (The Athletic)",
-    "published": "2026-12-23T15:00:20+00:00",
-    "topic": "football"
    }
   ],
-  "f1": [
-   {
-    "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-    "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-    "channel": "FORMULA 1",
-    "published": "2026-12-28T16:00:16+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "When Pierre Got Pole In Monza! 🤩",
-    "url": "https://www.youtube.com/watch?v=vnwEspcRmQg",
-    "channel": "FORMULA 1",
-    "published": "2026-12-28T14:25:01+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "Best of Team Radios 2026 | Formula 1",
-    "url": "https://www.youtube.com/watch?v=mU-B9I7pnGc",
-    "channel": "FORMULA 1",
-    "published": "2026-12-27T15:00:21+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "Hamilton and Leclerc’s team-mate battle ⚔️",
-    "url": "https://www.youtube.com/watch?v=v7cpnVy5AGU",
-    "channel": "The Race",
-    "published": "2026-12-27T10:00:18+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "What's really behind Haas’s multi-million dollar problem",
-    "url": "https://www.youtube.com/watch?v=hZrGD2_Sm7g",
-    "channel": "The Race",
-    "published": "2026-12-27T10:00:12+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "Every 2026 Grill The Grid Episode!",
-    "url": "https://www.youtube.com/watch?v=-alshl-fGt0",
-    "channel": "FORMULA 1",
-    "published": "2026-12-26T15:00:01+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "We need to hear all about George's speech at Alex's wedding 🎤🫢",
-    "url": "https://www.youtube.com/watch?v=LZUPitQpFK4",
-    "channel": "FORMULA 1",
-    "published": "2026-12-24T17:00:34+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "New Albono meme content alert! 🚨 🎁",
-    "url": "https://www.youtube.com/watch?v=xC3LhWtsA8Q",
-    "channel": "FORMULA 1",
-    "published": "2026-12-24T11:00:16+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "❓ Where things went wrong for Piastri",
-    "url": "https://www.youtube.com/watch?v=wNQM_IgNLF4",
-    "channel": "The Race",
-    "published": "2026-12-24T10:00:22+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "Fernando's Gift For Lando Was So Smart! 🧠",
-    "url": "https://www.youtube.com/watch?v=5BFsELzxxQc",
-    "channel": "FORMULA 1",
-    "published": "2026-12-23T15:15:07+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "The F1 Grid Does Secret Santa 2026!",
-    "url": "https://www.youtube.com/watch?v=VauCbJ1lKJA",
-    "channel": "FORMULA 1",
-    "published": "2026-12-23T15:00:25+00:00",
-    "topic": "f1"
-   },
-   {
-    "title": "What went wrong for Oscar Piastri",
-    "url": "https://www.youtube.com/watch?v=ux3LIM5l8wU",
-    "channel": "The Race",
-    "published": "2026-12-23T10:00:20+00:00",
-    "topic": "f1"
-   }
-  ],
+  "f1": [],
   "markets": [
+   {
+    "title": "Putin expresses regret over Russian missile entering Finland",
+    "url": "https://www.youtube.com/watch?v=gkq0TLHhnmo",
+    "channel": "Reuters",
+    "published": "2026-12-29T06:30:45+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Eight shy of 1,000 goals, Ronaldo feels the pressure",
+    "url": "https://www.youtube.com/watch?v=XbAt-7Fjey8",
+    "channel": "Reuters",
+    "published": "2026-12-29T06:18:26+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "House Democrats seek to block further military action in Cuba",
+    "url": "https://www.youtube.com/watch?v=1j5ot_TwdXU",
+    "channel": "Reuters",
+    "published": "2026-12-29T06:11:16+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+    "url": "https://www.youtube.com/watch?v=JCXGiVJ41yw",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-29T05:14:12+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+    "url": "https://www.youtube.com/watch?v=xF8hawgzERY",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-29T05:13:43+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "LIVE: Crowds gather in Miami's Little Havana after US strikes on Cuba",
+    "url": "https://www.youtube.com/watch?v=zv2BCLJB7R8",
+    "channel": "Reuters",
+    "published": "2026-12-29T03:03:06+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Mad Money: Cramer Shares His Framework For Investing 12/28/26 - Audio Only",
+    "url": "https://www.youtube.com/watch?v=U_A77q9C064",
+    "channel": "CNBC Television",
+    "published": "2026-12-29T00:18:29+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "LIVE: People in Mexico City protest US attacks on Cuba",
+    "url": "https://www.youtube.com/watch?v=WsVz4-U9S84",
+    "channel": "Reuters",
+    "published": "2026-12-28T23:50:25+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Protests erupt across Europe following US strikes on Cuba",
+    "url": "https://www.youtube.com/watch?v=u89tqhsK_2k",
+    "channel": "Reuters",
+    "published": "2026-12-28T23:10:14+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Trump Strikes Cuba, Targeting Naval Shipyard",
+    "url": "https://www.youtube.com/watch?v=69LBvwnrSOQ",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-28T23:07:15+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Cuba Calls US Attack an Unjustified Act of Aggression",
+    "url": "https://www.youtube.com/watch?v=nEIU53lVb9Q",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-28T23:06:43+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+    "url": "https://www.youtube.com/watch?v=LSZ6N3aYXP8",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-28T23:06:25+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Signs Cubans 'Willing to Talk', Says Brig. Gen. Mark Kimmitt",
+    "url": "https://www.youtube.com/watch?v=7alAJb_LRBo",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-28T23:04:39+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "New Year's Eve ball gets a crystal makeover for 2027 drop",
+    "url": "https://www.youtube.com/watch?v=O8NPTbDl71Q",
+    "channel": "Reuters",
+    "published": "2026-12-28T22:46:32+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Bloomingdale’s CEO on Holiday Shopping Outlook",
+    "url": "https://www.youtube.com/watch?v=5r8VPh3BlVg",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-28T22:21:28+00:00",
+    "topic": "markets"
+   },
    {
     "title": "Nordstrom Forges Path Forward as a Private Company",
     "url": "https://www.youtube.com/watch?v=ywuMH1WPtjg",
@@ -1249,31 +475,10 @@
     "topic": "markets"
    },
    {
-    "title": "Cubans in Miami celebrate US strikes",
-    "url": "https://www.youtube.com/watch?v=quQaqlIf-kw",
-    "channel": "Reuters",
-    "published": "2026-12-28T21:13:04+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "LIVE: Artemis III moon rocket fueling test at Cape Canaveral",
     "url": "https://www.youtube.com/watch?v=3GXTo0r0gc0",
     "channel": "Reuters",
     "published": "2026-12-28T21:11:19+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Could there be further military action against Cuba?",
-    "url": "https://www.youtube.com/watch?v=FK3VfJGqXhQ",
-    "channel": "Reuters",
-    "published": "2026-12-28T21:07:33+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "LIVE: Cubans demonstrate against US military strike in Havana",
-    "url": "https://www.youtube.com/watch?v=iSC5OL58u54",
-    "channel": "Reuters",
-    "published": "2026-12-28T20:47:47+00:00",
     "topic": "markets"
    },
    {
@@ -1284,52 +489,10 @@
     "topic": "markets"
    },
    {
-    "title": "LIVE: Groups in Berlin protest US attacks on Cuba",
-    "url": "https://www.youtube.com/watch?v=g9E5ZUZMUA4",
-    "channel": "Reuters",
-    "published": "2026-12-28T20:06:44+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "US Targets Cuban Drone and Missile Sites",
-    "url": "https://www.youtube.com/watch?v=lK9dKNGasgE",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T19:59:19+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "LIVE: Havana port after US military strike",
-    "url": "https://www.youtube.com/watch?v=dW3lesPY9Wk",
-    "channel": "Reuters",
-    "published": "2026-12-28T19:42:59+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Trump's move on exports is a surprise to the market but it shouldn't be: Roundhill's Drew Pettit",
     "url": "https://www.youtube.com/watch?v=-pbqwAzuSmE",
     "channel": "CNBC Television",
     "published": "2026-12-28T19:33:53+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Trump says the US won't be 'finished' with Cuba if talks don't go well",
-    "url": "https://www.youtube.com/watch?v=zM16_DadxzE",
-    "channel": "Reuters",
-    "published": "2026-12-28T19:28:33+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens",
-    "url": "https://www.youtube.com/watch?v=8pxgMf_eksU",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T19:24:11+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "LIVE: People in Paris protest US attacks on Cuba",
-    "url": "https://www.youtube.com/watch?v=WEpkvNh3DGk",
-    "channel": "Reuters",
-    "published": "2026-12-28T19:15:23+00:00",
     "topic": "markets"
    },
    {
@@ -1354,59 +517,10 @@
     "topic": "markets"
    },
    {
-    "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-    "url": "https://www.youtube.com/watch?v=8OgoaQe4ZCQ",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T17:45:16+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Squawk Pod: Precision strike in Cuba & AI chip export controls - 12/28/26 | Audio Only",
     "url": "https://www.youtube.com/watch?v=KQf2CnscYYE",
     "channel": "CNBC Television",
     "published": "2026-12-28T17:39:44+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Paracétamol : le made in France dès juillet",
-    "url": "https://www.youtube.com/watch?v=9N1rS6B2flc",
-    "channel": "BFM Business",
-    "published": "2026-12-28T17:33:05+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Market Midday: Stocks Lower, Defense Stocks Gain on Cuba Strike, Chip Export Controls",
-    "url": "https://www.youtube.com/watch?v=blIPchLPAmA",
-    "channel": "CNBC Television",
-    "published": "2026-12-28T17:28:59+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Pékin menace Washington de contre-mesures",
-    "url": "https://www.youtube.com/watch?v=eaY9dvkR2CI",
-    "channel": "BFM Business",
-    "published": "2026-12-28T17:27:18+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Drones cubains : un arsenal difficile à évaluer",
-    "url": "https://www.youtube.com/watch?v=gKLhgclNqdM",
-    "channel": "BFM Business",
-    "published": "2026-12-28T17:19:10+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Une opération menée avec succès pour Trump",
-    "url": "https://www.youtube.com/watch?v=mCJfFKloWJ0",
-    "channel": "BFM Business",
-    "published": "2026-12-28T17:15:37+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Cuba : les États-Unis passent à l’acte",
-    "url": "https://www.youtube.com/watch?v=usvlECj92-k",
-    "channel": "BFM Business",
-    "published": "2026-12-28T17:12:20+00:00",
     "topic": "markets"
    },
    {
@@ -1417,34 +531,6 @@
     "topic": "markets"
    },
    {
-    "title": "Frappes sur Cuba : Trump salue un « succès total »",
-    "url": "https://www.youtube.com/watch?v=jN19Kn9Bsh4",
-    "channel": "Les Echos",
-    "published": "2026-12-28T16:36:26+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Bloomberg Surveillance 12/28/2026",
-    "url": "https://www.youtube.com/watch?v=SKQK9MyCNrA",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T16:20:34+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Mexico Condemns US Attack on Cuba and Vows to Maintain Aid",
-    "url": "https://www.youtube.com/watch?v=DToZBov3_TA",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T16:16:00+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Trump Calls Cuba Strikes a Success, Warns Against Retaliation",
-    "url": "https://www.youtube.com/watch?v=SrAscUkqGyg",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T15:19:39+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Donald Trump has conducted military strikes on Cuba. Why now? | FT #shorts",
     "url": "https://www.youtube.com/watch?v=ZIaza23oxh0",
     "channel": "Financial Times",
@@ -1452,52 +538,10 @@
     "topic": "markets"
    },
    {
-    "title": "IA : Une vingtaine de pays se sont réunis à Rennes pour discuter de l'IA militaire",
-    "url": "https://www.youtube.com/watch?v=K4ZnMNa90gA",
-    "channel": "BFM Business",
-    "published": "2026-12-28T14:55:47+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "The Strategic Objectives of the US Airstrikes on Cuba",
-    "url": "https://www.youtube.com/watch?v=-LQprKoXvAE",
-    "channel": "Bloomberg Television",
-    "published": "2026-12-28T14:38:30+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Pourquoi Trump s’en prend à Cuba ? Raphaëlle t'explique",
-    "url": "https://www.youtube.com/watch?v=x4iQG-HIXLQ",
-    "channel": "Les Echos",
-    "published": "2026-12-28T13:19:57+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "IA : Ce qu’il faut retenir de l’année 2026",
-    "url": "https://www.youtube.com/watch?v=FgBsk8g5xQU",
-    "channel": "BFM Business",
-    "published": "2026-12-28T12:16:02+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Immobilier : Après une année 2026 catastrophique, est-ce le moment d'y retourner ?",
-    "url": "https://www.youtube.com/watch?v=K4AmcUTcWPg",
-    "channel": "BFM Business",
-    "published": "2026-12-28T11:20:15+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "The SpaceX moonshot | FT #shorts",
     "url": "https://www.youtube.com/watch?v=Hs3PqTH_Q_g",
     "channel": "Financial Times",
     "published": "2026-12-28T08:00:34+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Pourquoi les Etats-Unis ont renommé 827 lieux en 5 ans",
-    "url": "https://www.youtube.com/watch?v=1gxz3kKqFIg",
-    "channel": "Les Echos",
-    "published": "2026-12-27T16:00:01+00:00",
     "topic": "markets"
    },
    {
@@ -1515,13 +559,6 @@
     "topic": "markets"
    },
    {
-    "title": "Pourquoi Amazon a abandonné ce film ?",
-    "url": "https://www.youtube.com/watch?v=pi5anBXM1eE",
-    "channel": "Les Echos",
-    "published": "2026-12-24T16:48:19+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Was George Peabody the real life Ebenezer Scrooge? | FT #shorts",
     "url": "https://www.youtube.com/watch?v=hW3pCQ6ic84",
     "channel": "Financial Times",
@@ -1529,38 +566,10 @@
     "topic": "markets"
    },
    {
-    "title": "« Je vise l’Inbox zéro » : à quoi ressemble la journée de l’entrepreneuse Carole Juge-Llewellyn ?",
-    "url": "https://www.youtube.com/watch?v=p3OY132Q1d0",
-    "channel": "Les Echos",
-    "published": "2026-12-24T10:30:30+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Are young people’s financial desperation being exploited? | FT #shorts",
     "url": "https://www.youtube.com/watch?v=eyHyA6mkHnw",
     "channel": "Financial Times",
     "published": "2026-12-24T08:12:11+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "« You Can See Everything », le documentaire qui valait 100 millions de dollars.",
-    "url": "https://www.youtube.com/watch?v=e51G6-0Gb9A",
-    "channel": "Les Echos",
-    "published": "2026-12-24T08:00:40+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Pasqal, le champion français du quantique qui a choisi Wall Street",
-    "url": "https://www.youtube.com/watch?v=8QLF-hB54qo",
-    "channel": "Les Echos",
-    "published": "2026-12-23T17:00:39+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Des puces Nvidia dans des drones iraniens ?",
-    "url": "https://www.youtube.com/watch?v=fRu9mA2-B2k",
-    "channel": "Les Echos",
-    "published": "2026-12-23T16:17:42+00:00",
     "topic": "markets"
    }
   ],
@@ -1571,16 +580,16 @@
     "channel": "Asianometry",
     "published": "2026-12-27T23:00:31+00:00",
     "topic": "ai-semis"
-   },
-   {
-    "title": "This went about as well as expected",
-    "url": "https://www.youtube.com/watch?v=zsYdrr2iXfM",
-    "channel": "TechTechPotato",
-    "published": "2026-12-25T18:19:28+00:00",
-    "topic": "ai-semis"
    }
   ],
   "transport": [
+   {
+    "title": "FreightWaves Today | December 28",
+    "url": "https://www.youtube.com/watch?v=MRiwJM9OwcQ",
+    "channel": "FreightWaves",
+    "published": "2026-12-29T06:08:46+00:00",
+    "topic": "transport"
+   },
    {
     "title": "FreightWaves Today | December 28",
     "url": "https://www.youtube.com/watch?v=FY8r8wjoHlk",
@@ -1610,13 +619,6 @@
     "topic": "transport"
    },
    {
-    "title": "FreightWaves Today | December 28",
-    "url": "https://www.youtube.com/watch?v=MRiwJM9OwcQ",
-    "channel": "FreightWaves",
-    "published": "2026-12-28T16:59:49+00:00",
-    "topic": "transport"
-   },
-   {
     "title": "North American Trade Warning, Anti-Trafficking Rule & UniUni’s Full Collapse | Morning Minute",
     "url": "https://www.youtube.com/watch?v=3_kIf_EGB9Q",
     "channel": "FreightWaves",
@@ -1638,330 +640,145 @@
     "topic": "transport"
    }
   ],
-  "aerospace": [
-   {
-    "title": "NASA Rolls Short Stack Artemis III SLS to 39B",
-    "url": "https://www.youtube.com/watch?v=hAvDdX0T1PA",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-28T22:14:41+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "U S  Navy Destroyer USS Mustin Fires New 30mm Gun",
-    "url": "https://www.youtube.com/watch?v=EJwVF2WHNt4",
-    "channel": "Defense News",
-    "published": "2026-12-28T13:00:04+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Astronomers Don't Know This Star's Distance",
-    "url": "https://www.youtube.com/watch?v=aRWLvcdxJtY",
-    "channel": "Scott Manley",
-    "published": "2026-12-27T21:54:10+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "U.S. Air Force Generates Combat Airpower and Responds to Short-Notice Missions",
-    "url": "https://www.youtube.com/watch?v=bO-jNoIsPVE",
-    "channel": "Defense News",
-    "published": "2026-12-26T15:19:03+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "How U.S. Warships Defend Against Incoming Threats",
-    "url": "https://www.youtube.com/watch?v=jLBeDMjO3T8",
-    "channel": "Defense News",
-    "published": "2026-12-25T12:45:32+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "How U.S. Marines Execute a Helicopter Raid",
-    "url": "https://www.youtube.com/watch?v=aswt8mce7mQ",
-    "channel": "Defense News",
-    "published": "2026-12-24T13:00:24+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Who is the Smartest NSF Host of 2026? - Flame Trench Extravaganza",
-    "url": "https://www.youtube.com/watch?v=74GnQ36XHPY",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-24T02:16:48+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "SpaceX Starship Catch - Multi Angle",
-    "url": "https://www.youtube.com/watch?v=B2NDPBv1lBY",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T18:57:32+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Did NASA Astronauts See Chinese Nuclear Test From Space?",
-    "url": "https://www.youtube.com/watch?v=CrNasB41vL0",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T18:31:54+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Why Are U.S. Military Aircraft Practicing Emergency Landings?",
-    "url": "https://www.youtube.com/watch?v=8zHoD9SgP7M",
-    "channel": "Defense News",
-    "published": "2026-12-23T15:34:04+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Historic! SpaceX Bring Everything Home",
-    "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T06:59:57+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Booster & Starship Catch Combined! #spacex #starship #elonmusk",
-    "url": "https://www.youtube.com/watch?v=aAbSWX4KpUI",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-23T02:00:14+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "POV: You're Under A Landing Starship #spacex #starship #elonmusk",
-    "url": "https://www.youtube.com/watch?v=vLM_0LPEgRg",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-22T23:12:16+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Starship Return and Catch Attempt - SpaceX Starship Flight 16",
-    "url": "https://www.youtube.com/watch?v=rxC6JHX25Do",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-22T22:02:38+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
-    "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
-    "channel": "Scott Manley",
-    "published": "2026-12-22T20:41:20+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "THE HOLY GRAIL OF ROCKETRY #spacex #starship #elonmusk",
-    "url": "https://www.youtube.com/watch?v=HlxO68QFaMY",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-22T20:11:06+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "SpaceX Starship Flight 16 - Coast Phase Part 2 - LIVE",
-    "url": "https://www.youtube.com/watch?v=lbT3Ysoc8Wg",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-22T16:56:09+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "SpaceX Starship Flight 16 - Coast Phase Part 1 - LIVE",
-    "url": "https://www.youtube.com/watch?v=1KSNNkgemrk",
-    "channel": "NASASpaceflight",
-    "published": "2026-12-22T11:32:05+00:00",
-    "topic": "aerospace"
-   },
-   {
-    "title": "Why are U.S. Marines launching unmanned boats?",
-    "url": "https://www.youtube.com/watch?v=fIEu3tWP1tg",
-    "channel": "Defense News",
-    "published": "2026-12-22T05:21:30+00:00",
-    "topic": "aerospace"
-   }
-  ],
+  "aerospace": [],
   "minerals": [],
   "energy": [],
-  "crypto": [
-   {
-    "title": "“The bottom formation process.”",
-    "url": "https://www.youtube.com/watch?v=ae21P6siE-Q",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-28T21:17:40+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: Dubious Speculation",
-    "url": "https://www.youtube.com/watch?v=z_O4cqnNHv0",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-28T20:48:58+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Is This Bitcoin's Santa Claus Rally?",
-    "url": "https://www.youtube.com/watch?v=LbPPQ0McImU",
-    "channel": "CoinDesk",
-    "published": "2026-12-28T19:26:19+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "“That leaves room… for an ATH.”",
-    "url": "https://www.youtube.com/watch?v=RiqzUhFbVNU",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-28T00:21:08+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: The Lost Decade",
-    "url": "https://www.youtube.com/watch?v=ZmyRiN7nago",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-27T23:09:22+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-    "url": "https://www.youtube.com/watch?v=hek1zzwkNRw",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-25T18:32:50+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: The Ghost of Christmas Past",
-    "url": "https://www.youtube.com/watch?v=Y9GgouRfpk0",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-25T17:46:36+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-    "url": "https://www.youtube.com/watch?v=aZK1UcF2liE",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-24T20:07:19+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Bitcoin: 'Twas The Night Before Christmas",
-    "url": "https://www.youtube.com/watch?v=nV7tjtX9bRE",
-    "channel": "Into the Cryptoverse (Benjamin Cowen)",
-    "published": "2026-12-24T19:48:35+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "SharpLink CEO Joe Chalom Sees 24/7 Markets for Stocks, Bonds and Real Estate Within Two Years",
-    "url": "https://www.youtube.com/watch?v=XlU5-S_jVeo",
-    "channel": "CoinDesk",
-    "published": "2026-12-24T16:27:43+00:00",
-    "topic": "crypto"
-   },
-   {
-    "title": "Why Ether Beats Hyperliquid in 2027",
-    "url": "https://www.youtube.com/watch?v=tP7pbHB_eaI",
-    "channel": "CoinDesk",
-    "published": "2026-12-23T19:51:00+00:00",
-    "topic": "crypto"
-   }
-  ],
-  "tennis": [
-   {
-    "title": "Carlos Alcaraz Won This Set. 🤯",
-    "url": "https://www.youtube.com/watch?v=JeBzDZJ3mUY",
-    "channel": "Tennis TV",
-    "published": "2026-12-28T15:00:20+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "The GREATEST Performance Of The 2026 Season! ‼️ | Jannik Sinner vs Alexander Zverev Madrid Final 🇪🇸",
-    "url": "https://www.youtube.com/watch?v=6BoTBcRVecE",
-    "channel": "Tennis TV",
-    "published": "2026-12-28T14:00:06+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "The BEST Performance Of 2026 📈",
-    "url": "https://www.youtube.com/watch?v=8XjSp2muv9I",
-    "channel": "Tennis TV",
-    "published": "2026-12-28T13:00:24+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Top 5 Doing Top 5 Things 🥵",
-    "url": "https://www.youtube.com/watch?v=FjkE7z3iXS4",
-    "channel": "Tennis TV",
-    "published": "2026-12-27T17:00:22+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Every Top 50 ATP Player’s BEST Point in 2026! 🤩",
-    "url": "https://www.youtube.com/watch?v=UCjNL55Ga3c",
-    "channel": "Tennis TV",
-    "published": "2026-12-27T17:00:06+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Top 10 Most LUNG-BUSTING Rallies of 2026 🥵🫁",
-    "url": "https://www.youtube.com/watch?v=A2REkqWooZM",
-    "channel": "Tennis TV",
-    "published": "2026-12-27T12:30:00+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Around the net insanity 💪😈",
-    "url": "https://www.youtube.com/watch?v=x_xcuT0q55k",
-    "channel": "Tennis TV",
-    "published": "2026-12-27T01:45:06+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "ALL ATP 500 & Masters 1000 Finals In 2026 💫",
-    "url": "https://www.youtube.com/watch?v=681tgkdi4MU",
-    "channel": "Tennis TV",
-    "published": "2026-12-26T16:05:46+00:00",
-    "topic": "tennis"
-   }
-  ],
+  "crypto": [],
+  "tennis": [],
   "luxury": [],
   "robotics": [],
   "us": [
    {
-    "title": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
-    "url": "https://www.youtube.com/watch?v=GodIcvIkivg",
+    "title": "Ballerina Farm recalls food products over botulism risk",
+    "url": "https://www.youtube.com/watch?v=coxIGVcnUj4",
     "channel": "NBC News",
-    "published": "2026-12-28T21:59:46+00:00",
+    "published": "2026-12-29T06:45:50+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Wisconsin driver charged after lake rescue",
+    "url": "https://www.youtube.com/watch?v=OPepDCJPRZE",
+    "channel": "NBC News",
+    "published": "2026-12-29T05:57:31+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
+    "url": "https://www.youtube.com/watch?v=roYARsV6lNk",
+    "channel": "NBC News",
+    "published": "2026-12-29T05:41:06+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Athens lights up the sky with wishes for 2027",
+    "url": "https://www.youtube.com/watch?v=a9fLW0UFfJI",
+    "channel": "NBC News",
+    "published": "2026-12-29T04:46:59+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Protesters across U.S. rally against airstrikes in Cuba",
+    "url": "https://www.youtube.com/watch?v=kn67-UUgZqw",
+    "channel": "NBC News",
+    "published": "2026-12-29T04:10:17+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 28",
+    "url": "https://www.youtube.com/watch?v=zPZYqwo8YNU",
+    "channel": "NBC News",
+    "published": "2026-12-29T02:57:08+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Videos show U.S. strikes on Cuba and pictures reveal aftermath",
+    "url": "https://www.youtube.com/watch?v=KFEyWVIZjtM",
+    "channel": "CBS News",
+    "published": "2026-12-29T02:31:15+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Powerful nor’easter threatens year-end travel",
+    "url": "https://www.youtube.com/watch?v=mCU1xxt8WFU",
+    "channel": "NBC News",
+    "published": "2026-12-29T02:13:37+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Top Story with Tom Llamas - Dec. 28 | NBC News NOW",
+    "url": "https://www.youtube.com/watch?v=K5dWKAYQNbM",
+    "channel": "NBC News",
+    "published": "2026-12-29T02:05:53+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "PBS News Hour full episode, Dec. 28, 2026",
+    "url": "https://www.youtube.com/watch?v=hExKi27pmwo",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-29T00:09:55+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Why electric ferries could be the next wave of clean transportation",
+    "url": "https://www.youtube.com/watch?v=ncNkJHBh_GE",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-29T00:04:31+00:00",
     "topic": "us"
    },
    {
     "title": "PBS News Hour live episode, Dec. 28, 2026",
     "url": "https://www.youtube.com/watch?v=ButcqJdjO9U",
     "channel": "PBS NewsHour",
-    "published": "2026-12-28T21:55:42+00:00",
+    "published": "2026-12-29T00:00:24+00:00",
     "topic": "us"
    },
    {
-    "title": "Protests around the world after U.S. strikes Cuba",
-    "url": "https://www.youtube.com/watch?v=c_rHBza2a1c",
-    "channel": "NBC News",
-    "published": "2026-12-28T21:28:33+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Rooftop security camera captures U.S. strikes on Cuba",
-    "url": "https://www.youtube.com/watch?v=O3kN-qfX8KY",
-    "channel": "NBC News",
-    "published": "2026-12-28T21:20:39+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Why ‘rebuke’ could be the theme of 2026",
-    "url": "https://www.youtube.com/watch?v=gELJ7yh6dSw",
+    "title": "Wheelchair users fight for the right to repair their devices",
+    "url": "https://www.youtube.com/watch?v=e319QXcwFu8",
     "channel": "PBS NewsHour",
-    "published": "2026-12-28T21:15:33+00:00",
+    "published": "2026-12-28T23:59:28+00:00",
     "topic": "us"
    },
    {
-    "title": "Cuban president vows to defend country’s independence",
-    "url": "https://www.youtube.com/watch?v=D37oBjIZxGw",
-    "channel": "NBC News",
-    "published": "2026-12-28T20:49:16+00:00",
+    "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+    "url": "https://www.youtube.com/watch?v=JHVni4u_Tns",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-28T23:55:16+00:00",
     "topic": "us"
    },
    {
-    "title": "Man shows projectile from U.S. strike in his home",
-    "url": "https://www.youtube.com/watch?v=-wVcVdOYYPI",
-    "channel": "NBC News",
-    "published": "2026-12-28T20:46:37+00:00",
+    "title": "Meet the new class of military veterans bringing their experience to Congress",
+    "url": "https://www.youtube.com/watch?v=Ag_zTcOSlb0",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-28T23:43:06+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+    "url": "https://www.youtube.com/watch?v=ELUhnF1ANoQ",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-28T23:35:56+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "News Wrap: Powerful nor'easter batters East Coast",
+    "url": "https://www.youtube.com/watch?v=FssgXotvgXs",
+    "channel": "PBS NewsHour",
+    "published": "2026-12-28T23:30:26+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Breaking down the AI chip export bill set to become law",
+    "url": "https://www.youtube.com/watch?v=mCeGKqC3oyg",
+    "channel": "CBS News",
+    "published": "2026-12-28T22:44:42+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Rep. Rob Menendez says strikes on Cuba without involving Congress are unconstitutional",
+    "url": "https://www.youtube.com/watch?v=9LmDrZriFU8",
+    "channel": "CBS News",
+    "published": "2026-12-28T22:15:04+00:00",
     "topic": "us"
    },
    {
@@ -1979,45 +796,10 @@
     "topic": "us"
    },
    {
-    "title": "Why analysts dispute Hegseth’s Iran victory claim",
-    "url": "https://www.youtube.com/watch?v=HejO8pOkjzw",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T19:57:33+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Full Episode: TODAY Show - Dec. 28",
-    "url": "https://www.youtube.com/watch?v=etWGrMOGfR4",
-    "channel": "NBC News",
-    "published": "2026-12-28T19:33:09+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
-    "url": "https://www.youtube.com/watch?v=4oUOlHp2iZc",
-    "channel": "NBC News",
-    "published": "2026-12-28T19:32:44+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Singapore charges Megaspeed in Nvidia chip case",
-    "url": "https://www.youtube.com/watch?v=qXVpwVN8Th8",
-    "channel": "NBC News",
-    "published": "2026-12-28T19:32:18+00:00",
-    "topic": "us"
-   },
-   {
     "title": "What to know about the U.S. strikes against Cuba and what comes next",
     "url": "https://www.youtube.com/watch?v=UtQ8VI2i-zk",
     "channel": "CBS News",
     "published": "2026-12-28T18:51:21+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "WATCH: UN chief António Guterres says U.S. attack on Cuba violates international law",
-    "url": "https://www.youtube.com/watch?v=Ve4266lje4k",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T18:20:59+00:00",
     "topic": "us"
    },
    {
@@ -2033,58 +815,79 @@
     "channel": "CBS News",
     "published": "2026-12-28T17:49:51+00:00",
     "topic": "us"
-   },
-   {
-    "title": "Trump won’t say which countries gave Cuba weapons",
-    "url": "https://www.youtube.com/watch?v=kkdS-hUYJuU",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T17:49:35+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Trump warns Cuba against retaliation after U.S. conducts \"precision strike\"",
-    "url": "https://www.youtube.com/watch?v=3In-_SEvvjM",
-    "channel": "CBS News",
-    "published": "2026-12-28T17:22:06+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Trump calls Cuba ‘direct threat’ to U.S., defending strikes",
-    "url": "https://www.youtube.com/watch?v=Rw78HohAjH4",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T17:01:03+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "WATCH: Trump claims U.S. hasn’t fought Iran in months. ‘We’re just hanging around.’",
-    "url": "https://www.youtube.com/watch?v=bfJaNCQEXpY",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T16:52:33+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "WATCH LIVE: Trump holds a bill signing ceremony",
-    "url": "https://www.youtube.com/watch?v=fOVhMd2dOsM",
-    "channel": "PBS NewsHour",
-    "published": "2026-12-28T16:52:18+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Trump claims \"new and deadly threat\" from Cuba led to U.S. strikes on island | full coverage",
-    "url": "https://www.youtube.com/watch?v=pa0kUoyafq8",
-    "channel": "CBS News",
-    "published": "2026-12-28T16:37:51+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Trump, Rubio and others speak after U.S. strikes on Cuba | Special Report",
-    "url": "https://www.youtube.com/watch?v=ZAymMimbz28",
-    "channel": "CBS News",
-    "published": "2026-12-28T16:29:13+00:00",
-    "topic": "us"
    }
   ],
   "europe": [
+   {
+    "title": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+    "url": "https://www.youtube.com/watch?v=pYo_AbDQTu0",
+    "channel": "euronews",
+    "published": "2026-12-29T06:31:44+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Latest news bulletin | December 29th, 2026 – Morning",
+    "url": "https://www.youtube.com/watch?v=_BoOMF74-6w",
+    "channel": "euronews",
+    "published": "2026-12-29T06:07:50+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "CCTV footage shows moment of US strike on Cuba. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Rl1YV-Giyqo",
+    "channel": "BBC News",
+    "published": "2026-12-29T05:07:39+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "What's next after US strikes on Cuba? #Cuba #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Owwtf25avx4",
+    "channel": "BBC News",
+    "published": "2026-12-29T04:52:20+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "'Terrible experience' - Cubans describe moment of US strike. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=OFPkeTik_Ck",
+    "channel": "BBC News",
+    "published": "2026-12-29T02:00:13+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Why are some Cubans celebrating US strikes on Havana? | BBC News",
+    "url": "https://www.youtube.com/watch?v=gXm8R2PH2WQ",
+    "channel": "BBC News",
+    "published": "2026-12-29T00:53:25+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Trump warns Cuba the US \"may go all the way” after launching airstrikes | BBC News",
+    "url": "https://www.youtube.com/watch?v=H1aNGcLuVNg",
+    "channel": "BBC News",
+    "published": "2026-12-29T00:51:05+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Snow Forecast (2026/12/29)",
+    "url": "https://www.youtube.com/watch?v=Kx-QkbKZIVQ",
+    "channel": "euronews",
+    "published": "2026-12-29T00:01:01+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Protests against US strikes on Cuba spread across the world. #Cuba #BBCNews",
+    "url": "https://www.youtube.com/watch?v=B-5XW-4XqAY",
+    "channel": "BBC News",
+    "published": "2026-12-28T23:58:47+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "LIVE: Trump threatens further action after US strikes Cuba | BBC News",
+    "url": "https://www.youtube.com/watch?v=E1v4D7oC468",
+    "channel": "BBC News",
+    "published": "2026-12-28T22:26:29+00:00",
+    "topic": "europe"
+   },
    {
     "title": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident",
     "url": "https://www.youtube.com/watch?v=k-ZZOkWAlcY",
@@ -2100,24 +903,10 @@
     "topic": "europe"
    },
    {
-    "title": "US strikes on Cuba: Reaction from Washington | DW News",
-    "url": "https://www.youtube.com/watch?v=5aYdNsGd1Xw",
-    "channel": "DW News",
-    "published": "2026-12-28T20:55:11+00:00",
-    "topic": "europe"
-   },
-   {
     "title": "International condemnation of US strikes on Cuba grows as EU urges 'rapid de-escalation'",
     "url": "https://www.youtube.com/watch?v=DhDYlk2wO4c",
     "channel": "euronews",
     "published": "2026-12-28T19:32:21+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Why Cubans could find it hard to get information after US strike in Havana. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=_MT6_fKma4M",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:30:09+00:00",
     "topic": "europe"
    },
    {
@@ -2135,460 +924,124 @@
     "topic": "europe"
    },
    {
-    "title": "They vanished with their newborn. What happened next shocked Britain | BBC News",
-    "url": "https://www.youtube.com/watch?v=Xh8-LolZkSk",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:15:39+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Blasts heard in Havana as US strikes Cuba. #Cuba #Havana #BBCNews",
-    "url": "https://www.youtube.com/watch?v=Mz3Wxc6_VRw",
-    "channel": "BBC News",
-    "published": "2026-12-28T19:00:39+00:00",
-    "topic": "europe"
-   },
-   {
     "title": "Leverkusen apartment building collapse leaves at least two dead",
     "url": "https://www.youtube.com/watch?v=NpyGvE_ElDM",
     "channel": "euronews",
     "published": "2026-12-28T18:59:29+00:00",
     "topic": "europe"
-   },
-   {
-    "title": "How has Russia responded to the US strike on Cuba. #Cuba #Russia #BBCNews",
-    "url": "https://www.youtube.com/watch?v=sWO0WSZYYlE",
-    "channel": "BBC News",
-    "published": "2026-12-28T18:00:01+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US strikes on Cuba: Three things to know | DW News",
-    "url": "https://www.youtube.com/watch?v=Y45v5FzJ2yk",
-    "channel": "DW News",
-    "published": "2026-12-28T17:15:38+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Latest news bulletin | December 28th, 2026 – Evening",
-    "url": "https://www.youtube.com/watch?v=FdtGaZpiY5U",
-    "channel": "euronews",
-    "published": "2026-12-28T17:07:24+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "How will Cubans be feeling about the US strike? #Cuba #Havana #BBCNews",
-    "url": "https://www.youtube.com/watch?v=x8d2pLdIMa8",
-    "channel": "BBC News",
-    "published": "2026-12-28T17:00:10+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Why did Trump just ‘drop 32 bombs’ on Cuba? | BBC News",
-    "url": "https://www.youtube.com/watch?v=suLK0kLLQ6Y",
-    "channel": "BBC News",
-    "published": "2026-12-28T17:00:02+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=moIfEAWpkE8",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:45:09+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Trump says Cuba had 'unbelievably sophisticated' weapons • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=34UYCnwWc5Y",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:41:23+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Cuba: Trump issues stark warning after US airstrikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=-bl2cXWzbso",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T16:38:36+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Trump says Cuba strikes were 'complete success' | DW News",
-    "url": "https://www.youtube.com/watch?v=o6Q7IQHWgZA",
-    "channel": "DW News",
-    "published": "2026-12-28T16:13:00+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=2FnBC4eaSa8",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:57:53+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-    "url": "https://www.youtube.com/watch?v=Cx4otMyQMLw",
-    "channel": "euronews",
-    "published": "2026-12-28T15:46:56+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-    "url": "https://www.youtube.com/watch?v=jcARdA2tDwk",
-    "channel": "euronews",
-    "published": "2026-12-28T15:42:34+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "A troubled past: Cuba and the US | DW News",
-    "url": "https://www.youtube.com/watch?v=Ue1AQaH-ejA",
-    "channel": "DW News",
-    "published": "2026-12-28T15:26:49+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US-Cuba: A history of tensions between two neighbours • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=tYzLbNO7DhA",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:24:17+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\" • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=3hUhDtmdrNM",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:20:05+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "LIVE: Trump addresses Cuba attack as fears of escalation grow | DW News",
-    "url": "https://www.youtube.com/watch?v=KqZDh96R2iM",
-    "channel": "DW News",
-    "published": "2026-12-28T15:17:40+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\" • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=Vx1MzfEIfnU",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:16:30+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US-Cuba: Marco Rubio's relationship with the island • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=GRb45d_94o0",
-    "channel": "FRANCE 24 English",
-    "published": "2026-12-28T15:10:26+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "LIVE: World condemns US strikes on Cuba | DW News",
-    "url": "https://www.youtube.com/watch?v=TynkoQxqiVo",
-    "channel": "DW News",
-    "published": "2026-12-28T12:57:24+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Witnesses to US attacks on Cuba describe 'sound of bombs' | DW News",
-    "url": "https://www.youtube.com/watch?v=KyFbAvGTxG0",
-    "channel": "DW News",
-    "published": "2026-12-28T12:15:25+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "LIVE: Trump orders precision strikes on Cuba | DW News",
-    "url": "https://www.youtube.com/watch?v=B_W9VY6PhfM",
-    "channel": "DW News",
-    "published": "2026-12-28T10:26:25+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "LIVE: Trump threatens further action after US strikes Cuba | BBC News",
-    "url": "https://www.youtube.com/watch?v=E1v4D7oC468",
-    "channel": "BBC News",
-    "published": "2026-12-28T07:48:42+00:00",
-    "topic": "europe"
    }
   ],
   "brics": [
    {
-    "title": "RAW FOOTAGE: Hundreds of Thousands Flood Havana Streets in Massive Protest Against Trump’s Strikes",
-    "url": "https://www.youtube.com/watch?v=TZtZXgGM-g8",
-    "channel": "Firstpost",
-    "published": "2026-12-28T22:15:10+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "26 Miners Rescued After Being Trapped In Flooded Mine",
-    "url": "https://www.youtube.com/watch?v=2fFrk43I4Mw",
-    "channel": "Firstpost",
-    "published": "2026-12-28T22:00:47+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Cuba Hits Back After Trump Strikes, Crushes US Claims; 'Unlike Maduro, We Will Cut All...'",
-    "url": "https://www.youtube.com/watch?v=NrVs6nCu5zY",
-    "channel": "Firstpost",
-    "published": "2026-12-28T21:58:59+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-    "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:58:28+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "World reacts to US strikes on Cuba",
-    "url": "https://www.youtube.com/watch?v=in1-MZIUirI",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:53:49+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE:  Hasina's Return Bid Turns Fatal! Bangladesh Blocks Entry as Border Tensions Explode",
-    "url": "https://www.youtube.com/watch?v=_cqy5kl7Bj0",
-    "channel": "Firstpost",
-    "published": "2026-12-28T21:47:02+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "RAW FOOTAGE: 32 BOMBS IN 24 HOURS! Trump Reveals Scale of US Attack on Cuba| MUST WATCH",
-    "url": "https://www.youtube.com/watch?v=PhvhvJjyqFY",
-    "channel": "Firstpost",
-    "published": "2026-12-28T21:45:06+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-    "url": "https://www.youtube.com/watch?v=udXsBx1pQrM",
-    "channel": "Al Jazeera English",
-    "published": "2026-12-28T21:39:16+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Italy Rescues Four Stranded Hikers In Two Helicopter Operations",
-    "url": "https://www.youtube.com/watch?v=PUyvJm4PXhY",
-    "channel": "Firstpost",
-    "published": "2026-12-28T21:25:09+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "'Get the Hell Out Eisenkot...' Israeli Mob Rages on Tel Aviv Streets | Anti-Government Protests",
-    "url": "https://www.youtube.com/watch?v=UCT-c_PH9UI",
-    "channel": "Firstpost",
-    "published": "2026-12-28T21:15:08+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Diaz-Canel says Havana won't be intimidated into talks with US",
-    "url": "https://www.youtube.com/watch?v=dv9vQscDQFw",
-    "channel": "TRT World",
-    "published": "2026-12-28T21:11:35+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US strikes on Cuba: Reaction from Washington | DW News",
-    "url": "https://www.youtube.com/watch?v=5aYdNsGd1Xw",
-    "channel": "DW News",
-    "published": "2026-12-28T20:55:11+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Ousted ex-PM Hasina vows to 'rescue' Bangladesh despite entry ban",
-    "url": "https://www.youtube.com/watch?v=CQ-TVwho4GI",
-    "channel": "TRT World",
-    "published": "2026-12-28T20:39:05+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Sheikh Hasina Bangladesh Return: What's Happening at the Bangladesh Border Right Now? | WION LIVE",
-    "url": "https://www.youtube.com/watch?v=aYV7d8Jev_Y",
+    "title": "US Strikes Cuba: Report Reveals Details of Weapons Used in Cuba Strikes | WION Newspoint",
+    "url": "https://www.youtube.com/watch?v=R5iHhm8zB3o",
     "channel": "WION",
-    "published": "2026-12-28T20:34:30+00:00",
+    "published": "2026-12-29T07:04:08+00:00",
     "topic": "brics"
    },
    {
-    "title": "Political newcomer Radomir Saicic wins Serbia presidency",
-    "url": "https://www.youtube.com/watch?v=S62Z1vsDLWU",
-    "channel": "TRT World",
-    "published": "2026-12-28T20:33:37+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "From Epstein to Havana: New War, Unanswered Questions | WION Race to Power",
-    "url": "https://www.youtube.com/watch?v=kzKYCaV6rJY",
+    "title": "AI Billionaires Build Underground Escapes As Doomsday Fears Grow | WION Newspoint",
+    "url": "https://www.youtube.com/watch?v=GAiMhC7Pvco",
     "channel": "WION",
-    "published": "2026-12-28T20:29:13+00:00",
+    "published": "2026-12-29T06:57:34+00:00",
     "topic": "brics"
    },
    {
-    "title": "Cuba's UN envoy condemns US strikes as violation of international law",
-    "url": "https://www.youtube.com/watch?v=4B00XcLO6CE",
-    "channel": "TRT World",
-    "published": "2026-12-28T20:28:10+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Did PM Tarique Get Trapped? Hasina's Dramatic Day | WION Race to Power",
-    "url": "https://www.youtube.com/watch?v=xWwGwxVG38Y",
+    "title": "Lieberman Claims 30 'Terrorists' Killed in Gaza Last Week | WION Newspoint",
+    "url": "https://www.youtube.com/watch?v=Qw9QSui90DU",
     "channel": "WION",
-    "published": "2026-12-28T20:24:37+00:00",
+    "published": "2026-12-29T06:57:06+00:00",
     "topic": "brics"
    },
    {
-    "title": "Cuba denies acquiring or developing arms to attack US territory",
-    "url": "https://www.youtube.com/watch?v=BJ1dF4VPX6o",
-    "channel": "TRT World",
-    "published": "2026-12-28T20:24:24+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Rahman Blames India: Ties Remain Tense | WION Race to Power",
-    "url": "https://www.youtube.com/watch?v=CQm75KofFwk",
+    "title": "Uday Saharan Smashes 18 Sixes in 196-Run Knock Against Goa | WION Newspoint",
+    "url": "https://www.youtube.com/watch?v=owG45yh8OX8",
     "channel": "WION",
-    "published": "2026-12-28T20:19:28+00:00",
+    "published": "2026-12-29T06:39:02+00:00",
     "topic": "brics"
    },
    {
-    "title": "Anti-Trump Protests LIVE: Thousands March in Havana, Condemn US Military Strikes",
-    "url": "https://www.youtube.com/watch?v=oniOguDtDlU",
-    "channel": "Firstpost",
-    "published": "2026-12-28T20:10:53+00:00",
+    "title": "Cambridge Researchers Convert Type A and B Kidneys Into Universal Type O Organs |Gravitas Highlights",
+    "url": "https://www.youtube.com/watch?v=LPeMAltTDOM",
+    "channel": "WION",
+    "published": "2026-12-29T06:28:47+00:00",
     "topic": "brics"
    },
    {
-    "title": "Paris demonstrators rally in solidarity with Cuba amid US attacks",
-    "url": "https://www.youtube.com/watch?v=LwvYfB6JNys",
+    "title": "Bangladesh Summons Indian Envoy Over Sheikh Hasina's Failed Return Attempt | WION Breaking",
+    "url": "https://www.youtube.com/watch?v=kT5wtHtWlT0",
+    "channel": "WION",
+    "published": "2026-12-29T06:24:07+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Cuba Severs Diplomatic Ties With US | Putin Issues 'Rare Apology' to Finland | WION HEADLINES",
+    "url": "https://www.youtube.com/watch?v=WahRU8fwPZU",
+    "channel": "WION",
+    "published": "2026-12-29T06:13:03+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Thousands march in Havana to condemn US military strikes | AJ Shorts",
+    "url": "https://www.youtube.com/watch?v=jVRB3BgpIwM",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T20:01:21+00:00",
+    "published": "2026-12-29T05:21:20+00:00",
     "topic": "brics"
    },
    {
-    "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-    "url": "https://www.youtube.com/watch?v=6zfuX3XLR7A",
+    "title": "US strikes on Cuba deepen fear, uncertainty amid blackouts and shortages",
+    "url": "https://www.youtube.com/watch?v=wCSPr0j9MF8",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T19:55:09+00:00",
+    "published": "2026-12-29T05:00:21+00:00",
     "topic": "brics"
    },
    {
-    "title": "Sudan recalls its ambassador to Ethiopia for consultations",
-    "url": "https://www.youtube.com/watch?v=Z_6YH82DTSI",
-    "channel": "TRT World",
-    "published": "2026-12-28T19:42:10+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Cuba faces growing hunger as US sanctions hit food production",
-    "url": "https://www.youtube.com/watch?v=w17571DOu4Y",
+    "title": "Trump defends US strikes on Cuba as Havana cuts diplomatic ties",
+    "url": "https://www.youtube.com/watch?v=0abReA39Rm0",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T19:41:52+00:00",
+    "published": "2026-12-29T03:00:02+00:00",
     "topic": "brics"
    },
    {
-    "title": "LIVE: Trump's Selective Show of Force: US Strikes Cuba, Goes Soft on China | GRAVITAS",
-    "url": "https://www.youtube.com/watch?v=-kV3Lx-0fwA",
-    "channel": "WION",
-    "published": "2026-12-28T19:05:55+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Cuba Tensions LIVE: Trump Signs Bill, Take Questions on U.S. Precision Strikes on Cuba | WION",
-    "url": "https://www.youtube.com/watch?v=KmEv-9fyH_I",
-    "channel": "WION",
-    "published": "2026-12-28T18:56:47+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Why Strike Cuba? Trump's Military Calculus | WION",
-    "url": "https://www.youtube.com/watch?v=OOb4zc3zCH0",
-    "channel": "WION",
-    "published": "2026-12-28T18:55:42+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Antidote to Endless Phone Scrolling | GRAVITAS",
-    "url": "https://www.youtube.com/watch?v=Zp00GR50VoA",
-    "channel": "WION",
-    "published": "2026-12-28T18:54:12+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Rising prices and unemployment squeeze households across Indonesia | My story",
-    "url": "https://www.youtube.com/watch?v=9XQYNsELvmA",
+    "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "url": "https://www.youtube.com/watch?v=VCOEXeb1ycM",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T18:43:13+00:00",
+    "published": "2026-12-29T01:53:34+00:00",
     "topic": "brics"
    },
    {
-    "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-    "url": "https://www.youtube.com/watch?v=X8p3A8yH2R0",
+    "title": "Russia-Ukraine War LIVE: Putin Prepares 70 Missiles to Strike Ukraine's Energy Infrastructure | WION",
+    "url": "https://www.youtube.com/watch?v=LRyHnivHEPg",
+    "channel": "WION",
+    "published": "2026-12-29T01:46:09+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Protesters in London demand UK to condemn US attacks on Cuba",
+    "url": "https://www.youtube.com/watch?v=rjHvn2QRx-4",
     "channel": "Al Jazeera English",
-    "published": "2026-12-28T18:38:13+00:00",
+    "published": "2026-12-29T01:00:36+00:00",
     "topic": "brics"
    },
    {
-    "title": "Finland's Stubb says Putin acknowledged missile incursion",
-    "url": "https://www.youtube.com/watch?v=kpvU1o7iNK0",
-    "channel": "TRT World",
-    "published": "2026-12-28T18:16:42+00:00",
+    "title": "Trump blames Cuba for funding Black Lives Matter protests | AJ Shorts",
+    "url": "https://www.youtube.com/watch?v=kxShYG8Nj70",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T00:17:10+00:00",
     "topic": "brics"
    },
    {
-    "title": "Anyone who says ‘Cuba poses a threat to the US’ is lying: Cuban UN ambassador",
-    "url": "https://www.youtube.com/watch?v=5aoZ2AxmLYc",
-    "channel": "TRT World",
-    "published": "2026-12-28T18:12:49+00:00",
+    "title": "Why did the US attack Cuba?",
+    "url": "https://www.youtube.com/watch?v=6bUwxvonwgc",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-29T00:07:28+00:00",
     "topic": "brics"
    },
    {
-    "title": "US strikes on Cuba: Three things to know | DW News",
-    "url": "https://www.youtube.com/watch?v=Y45v5FzJ2yk",
-    "channel": "DW News",
-    "published": "2026-12-28T17:15:38+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Trump says Cuba strikes were 'complete success' | DW News",
-    "url": "https://www.youtube.com/watch?v=o6Q7IQHWgZA",
-    "channel": "DW News",
-    "published": "2026-12-28T16:13:00+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "A troubled past: Cuba and the US | DW News",
-    "url": "https://www.youtube.com/watch?v=Ue1AQaH-ejA",
-    "channel": "DW News",
-    "published": "2026-12-28T15:26:49+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: Trump addresses Cuba attack as fears of escalation grow | DW News",
-    "url": "https://www.youtube.com/watch?v=KqZDh96R2iM",
-    "channel": "DW News",
-    "published": "2026-12-28T15:17:40+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: World condemns US strikes on Cuba | DW News",
-    "url": "https://www.youtube.com/watch?v=TynkoQxqiVo",
-    "channel": "DW News",
-    "published": "2026-12-28T12:57:24+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Witnesses to US attacks on Cuba describe 'sound of bombs' | DW News",
-    "url": "https://www.youtube.com/watch?v=KyFbAvGTxG0",
-    "channel": "DW News",
-    "published": "2026-12-28T12:15:25+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: Trump orders precision strikes on Cuba | DW News",
-    "url": "https://www.youtube.com/watch?v=B_W9VY6PhfM",
-    "channel": "DW News",
-    "published": "2026-12-28T10:26:25+00:00",
+    "title": "India: A young woman’s fight for her community | 101 East #shorts",
+    "url": "https://www.youtube.com/watch?v=76SClTed2RI",
+    "channel": "Al Jazeera English",
+    "published": "2026-12-28T23:16:48+00:00",
     "topic": "brics"
    }
   ],
@@ -2601,45 +1054,10 @@
     "topic": "qwatch"
    },
    {
-    "title": "Coming soon: Request visibility",
-    "url": "https://www.youtube.com/watch?v=9Oz2KH_8Ork",
-    "channel": "PortSwigger",
-    "published": "2026-12-28T14:00:56+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Coming soon: Header autocomplete",
-    "url": "https://www.youtube.com/watch?v=DuGl5PsQd2o",
-    "channel": "PortSwigger",
-    "published": "2026-12-27T14:00:47+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: Burp Locator",
-    "url": "https://www.youtube.com/watch?v=bw6ZTPRsuh0",
-    "channel": "PortSwigger",
-    "published": "2026-12-25T14:01:25+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: SPAs in the Site Map",
-    "url": "https://www.youtube.com/watch?v=kcX_GnEzZ1g",
-    "channel": "PortSwigger",
-    "published": "2026-12-24T13:42:06+00:00",
-    "topic": "qwatch"
-   },
-   {
     "title": "how to actually land a job",
     "url": "https://www.youtube.com/watch?v=Uq7dsKzw2zE",
     "channel": "NetworkChuck",
     "published": "2026-12-23T22:15:19+00:00",
-    "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: Reflections in Repeater",
-    "url": "https://www.youtube.com/watch?v=1LyMCsXzvYc",
-    "channel": "PortSwigger",
-    "published": "2026-12-23T13:19:06+00:00",
     "topic": "qwatch"
    },
    {
@@ -2648,110 +1066,63 @@
     "channel": "NetworkChuck",
     "published": "2026-12-23T00:50:35+00:00",
     "topic": "qwatch"
-   },
-   {
-    "title": "Feature drop: Burp Suite Academy tab",
-    "url": "https://www.youtube.com/watch?v=T_uUFnp0iaU",
-    "channel": "PortSwigger",
-    "published": "2026-12-22T14:23:41+00:00",
-    "topic": "qwatch"
    }
   ],
-  "rwatch": [
-   {
-    "title": "Super Heavy Booster 23 caught by Tower 2 at Starbase TX, on December 21, 2026.",
-    "url": "https://www.youtube.com/watch?v=KwimFj8MIvo",
-    "channel": "Everyday Astronaut",
-    "published": "2026-12-28T22:11:00+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Deep Intel Behind the American Strike on Cuba",
-    "url": "https://www.youtube.com/watch?v=gChyEkhaHF8",
-    "channel": "Ward Carroll",
-    "published": "2026-12-28T18:51:57+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Create, Run, and Test a Microservice with MATLAB Compiler SDK",
-    "url": "https://www.youtube.com/watch?v=9ofZ6J-9JQM",
-    "channel": "MATLAB",
-    "published": "2026-12-28T14:14:52+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Astronomers Don't Know This Star's Distance",
-    "url": "https://www.youtube.com/watch?v=aRWLvcdxJtY",
-    "channel": "Scott Manley",
-    "published": "2026-12-27T21:54:10+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Before Stardom, Clint Eastwood Survived This Plane Crash",
-    "url": "https://www.youtube.com/watch?v=3zP9D60-_Pw",
-    "channel": "Ward Carroll",
-    "published": "2026-12-23T23:10:55+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "SpaceX Starship Catch - Multi Angle",
-    "url": "https://www.youtube.com/watch?v=B2NDPBv1lBY",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T18:57:32+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Did NASA Astronauts See Chinese Nuclear Test From Space?",
-    "url": "https://www.youtube.com/watch?v=CrNasB41vL0",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T18:31:54+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!",
-    "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg",
-    "channel": "Everyday Astronaut",
-    "published": "2026-12-23T17:37:14+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Historic! SpaceX Bring Everything Home",
-    "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4",
-    "channel": "Scott Manley",
-    "published": "2026-12-23T06:59:57+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "[4K] Watch Starship Flight 16's Starship Catch!!!",
-    "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
-    "channel": "Everyday Astronaut",
-    "published": "2026-12-22T20:56:27+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "First Full Recovery Of Orbital Rocket! SpaceX Catch Them All",
-    "url": "https://www.youtube.com/watch?v=vYFO65M_uUY",
-    "channel": "Scott Manley",
-    "published": "2026-12-22T20:41:20+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Agentic AI for NTN Design",
-    "url": "https://www.youtube.com/watch?v=AeUz_EHAVAA",
-    "channel": "MATLAB",
-    "published": "2026-12-22T14:14:48+00:00",
-    "topic": "rwatch"
-   },
-   {
-    "title": "Watch Starship Flight 16 Launch and Booster Catch!!!",
-    "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
-    "channel": "Everyday Astronaut",
-    "published": "2026-12-21T23:39:44+00:00",
-    "topic": "rwatch"
-   }
-  ]
+  "rwatch": []
  },
  "errors": [
-  "CGTN: HTTP Error 404: Not Found"
+  "franceinfo: HTTP Error 503: Service Unavailable",
+  "HugoDécrypte – Actus du jour: HTTP Error 503: Service Unavailable",
+  "Le Monde: HTTP Error 503: Service Unavailable",
+  "Le Dessous des Cartes – ARTE: HTTP Error 503: Service Unavailable",
+  "FRANCE 24 English: HTTP Error 503: Service Unavailable",
+  "Arab News: HTTP Error 503: Service Unavailable",
+  "Al Arabiya English: HTTP Error 503: Service Unavailable",
+  "Asharq News: HTTP Error 503: Service Unavailable",
+  "PGA TOUR: HTTP Error 503: Service Unavailable",
+  "DP World Tour: HTTP Error 503: Service Unavailable",
+  "LIV Golf: HTTP Error 503: Service Unavailable",
+  "Golf Channel: HTTP Error 503: Service Unavailable",
+  "World Rugby: HTTP Error 503: Service Unavailable",
+  "RugbyPass: HTTP Error 503: Service Unavailable",
+  "Six Nations Rugby: HTTP Error 503: Service Unavailable",
+  "L'Équipe: HTTP Error 503: Service Unavailable",
+  "Tifo Sports (The Athletic): HTTP Error 503: Service Unavailable",
+  "Sky Sports Football: HTTP Error 503: Service Unavailable",
+  "FORMULA 1: HTTP Error 503: Service Unavailable",
+  "The Race: HTTP Error 503: Service Unavailable",
+  "BFM Business: HTTP Error 503: Service Unavailable",
+  "Les Echos: HTTP Error 503: Service Unavailable",
+  "TechTechPotato: HTTP Error 503: Service Unavailable",
+  "NASASpaceflight: HTTP Error 503: Service Unavailable",
+  "Scott Manley: HTTP Error 503: Service Unavailable",
+  "Breaking Defense: HTTP Error 503: Service Unavailable",
+  "SpaceNews: HTTP Error 503: Service Unavailable",
+  "Defense News: HTTP Error 503: Service Unavailable",
+  "Benchmark Mineral Intelligence: HTTP Error 503: Service Unavailable",
+  "IEA: HTTP Error 503: Service Unavailable",
+  "Into the Cryptoverse (Benjamin Cowen): HTTP Error 503: Service Unavailable",
+  "CoinDesk: HTTP Error 503: Service Unavailable",
+  "Tennis TV: HTTP Error 503: Service Unavailable",
+  "Business of Fashion: HTTP Error 503: Service Unavailable",
+  "DW News: HTTP Error 503: Service Unavailable",
+  "FRANCE 24 English: HTTP Error 503: Service Unavailable",
+  "CGTN: HTTP Error 404: Not Found",
+  "DW News: HTTP Error 503: Service Unavailable",
+  "Firstpost: HTTP Error 503: Service Unavailable",
+  "TRT World: HTTP Error 503: Service Unavailable",
+  "David Bombal: HTTP Error 503: Service Unavailable",
+  "13Cubed: HTTP Error 503: Service Unavailable",
+  "PortSwigger: HTTP Error 503: Service Unavailable",
+  "SANS DFIR: HTTP Error 503: Service Unavailable",
+  "DEF CON: HTTP Error 503: Service Unavailable",
+  "Black Hat: HTTP Error 503: Service Unavailable",
+  "Scott Manley: HTTP Error 503: Service Unavailable",
+  "Everyday Astronaut: HTTP Error 503: Service Unavailable",
+  "Brian Douglas: HTTP Error 503: Service Unavailable",
+  "Steve Brunton: HTTP Error 503: Service Unavailable",
+  "MATLAB: HTTP Error 503: Service Unavailable",
+  "Ward Carroll: HTTP Error 503: Service Unavailable",
+  "Airbus: HTTP Error 503: Service Unavailable"
  ]
 }
