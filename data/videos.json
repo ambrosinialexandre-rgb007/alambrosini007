@@ -1,19 +1,75 @@
 {
- "generatedAt": "2027-01-02T13:52:53.386997+00:00",
+ "generatedAt": "2027-01-02T19:59:22.203706+00:00",
  "topics": {
   "fr-national": [
    {
-    "title": "Iran : \"Personne ne sait bombarder efficacement à plus de 30 mètres de profondeur\" (Guillaume Ancel)",
-    "url": "https://www.youtube.com/watch?v=eapZkld-FyM",
+    "title": "Galette des rois : Pourquoi les Français en raffolent toujours",
+    "url": "https://www.youtube.com/watch?v=beI2S_WnPIk",
     "channel": "franceinfo",
-    "published": "2027-01-02T13:30:24+00:00",
+    "published": "2027-01-02T19:39:30+00:00",
     "topic": "fr-national"
    },
    {
-    "title": "Cyberattaques : qui est le pirate qui défie les autorités ?",
-    "url": "https://www.youtube.com/watch?v=LiNLsP3DgtA",
+    "title": "Le journal de 20h de France Télévisions - 2 janvier 2027",
+    "url": "https://www.youtube.com/watch?v=JP-73taF4Ok",
     "channel": "franceinfo",
-    "published": "2027-01-02T13:06:00+00:00",
+    "published": "2027-01-02T19:35:21+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Un an après le drame de Crans-Montana, les discothèques sont-elles mieux sécurisées ?",
+    "url": "https://www.youtube.com/watch?v=gyk6EC0i0CA",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:29:52+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Supermarchés : Pourquoi certains produits manquent dans les rayons ?",
+    "url": "https://www.youtube.com/watch?v=M9g4tE3HGwA",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:29:15+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "\"13 heures sur la route\" : Avalanche et routes bloquées, le retour de vacances vire au cauchemar",
+    "url": "https://www.youtube.com/watch?v=v7A0LkREVg0",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:25:03+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Tempête Eric : 150 000 foyers toujours privés d’électricité, le trafic ferroviaire perturbé",
+    "url": "https://www.youtube.com/watch?v=xyuH4No3ecE",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:24:29+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Tempête Eric : Un mort et un disparu après d’importantes inondations",
+    "url": "https://www.youtube.com/watch?v=IWL-Fv1UADA",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:20:25+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Frappes en Iran : Le récit d’une nouvelle offensive américaine et israélienne",
+    "url": "https://www.youtube.com/watch?v=hNMHW3L1R7U",
+    "channel": "franceinfo",
+    "published": "2027-01-02T19:17:18+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Donald Trump s’exprime après les bombardements israélo-américains en Iran",
+    "url": "https://www.youtube.com/watch?v=rUG9mzACyUo",
+    "channel": "Le Monde",
+    "published": "2027-01-02T17:32:42+00:00",
+    "topic": "fr-national"
+   },
+   {
+    "title": "Les images de l’attaque des Etats-Unis et d'Israël en Iran",
+    "url": "https://www.youtube.com/watch?v=O9pM0KQbuo4",
+    "channel": "Le Monde",
+    "published": "2027-01-02T14:10:59+00:00",
     "topic": "fr-national"
    },
    {
@@ -21,48 +77,6 @@
     "url": "https://www.youtube.com/watch?v=fG1MULJw0tk",
     "channel": "Le Monde",
     "published": "2027-01-02T12:59:19+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Mojtaba Khamenei : Des sources israéliennes affirment que le guide suprême iranien est mort",
-    "url": "https://www.youtube.com/watch?v=DQl_q8o3YH0",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:45:18+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Le journal de 13h de France Télévisions - 2 janvier 2027",
-    "url": "https://www.youtube.com/watch?v=TBwUSQOpXj0",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:33:42+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Panettone : La brioche italienne séduit les Français",
-    "url": "https://www.youtube.com/watch?v=TaJ9OQvl5g0",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:29:57+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Tempête de neige : Une voiture emportée par une avalanche, la conductrice grièvement blessée",
-    "url": "https://www.youtube.com/watch?v=6clu4pr5Sbw",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:22:23+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Tempête Éric : Des inondations provoquent des dégâts considérables, un mort en Gironde",
-    "url": "https://www.youtube.com/watch?v=Nlnzzxl2QI4",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:18:02+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Iran : Les États-Unis et Israël lancent une attaque de grande ampleur, le guide suprême visé",
-    "url": "https://www.youtube.com/watch?v=D78fN2Qh3Ik",
-    "channel": "franceinfo",
-    "published": "2027-01-02T12:09:34+00:00",
     "topic": "fr-national"
    },
    {
@@ -129,24 +143,10 @@
     "topic": "fr-national"
    },
    {
-    "title": "En Ukraine, un drone russe tue un adolescent durant la trêve",
-    "url": "https://www.youtube.com/watch?v=0TIfD7dP2Q0",
-    "channel": "Le Monde",
-    "published": "2026-12-31T18:26:42+00:00",
-    "topic": "fr-national"
-   },
-   {
     "title": "La bonne nouvelle que vous n’avez pas vu venir.",
     "url": "https://www.youtube.com/watch?v=aiQagmUB8-U",
     "channel": "HugoDécrypte – Actus du jour",
     "published": "2026-12-31T18:15:22+00:00",
-    "topic": "fr-national"
-   },
-   {
-    "title": "Polémique chez Kering après une vidéo où Luca de Meo traite ses clients de « vaches » à lait",
-    "url": "https://www.youtube.com/watch?v=FbtDLVKP-r4",
-    "channel": "Le Monde",
-    "published": "2026-12-31T16:42:29+00:00",
     "topic": "fr-national"
    },
    {
@@ -173,59 +173,59 @@
   ],
   "fr-international": [
    {
-    "title": "Les frappes israélo-américaines en Iran visent les plus hauts responsables du régime",
-    "url": "https://www.youtube.com/watch?v=wqRaiGovQQs",
+    "title": "Jean-Paul Palomeros, invité de l'édition spéciale consacrée à la 3ème guerre américano-israélienne",
+    "url": "https://www.youtube.com/watch?v=wYSz4pzP2Es",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T13:37:37+00:00",
+    "published": "2027-01-02T18:49:22+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
-    "url": "https://www.youtube.com/watch?v=lb9qQM6XcuA",
+    "title": "Iran : Trump prêt à poursuivre la guerre jusqu'à la \"victoire totale\" • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=6x-0osbaNeg",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T12:49:50+00:00",
+    "published": "2027-01-02T18:13:23+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Face à la riposte iranienne, les Israéliens entre vigilance et sentiment de sécurité",
-    "url": "https://www.youtube.com/watch?v=z2Nfb1PNvZw",
+    "title": "Guerre en Iran : quels dirigeants ont été visés ? • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=hrFBC0yOExY",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T12:43:50+00:00",
+    "published": "2027-01-02T16:47:17+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Iran : au moins 97 morts dans les frappes israélo-américaines, le site nucléaire de Natanz visé",
-    "url": "https://www.youtube.com/watch?v=zxZr7nn8dVU",
+    "title": "Frappes en Iran : le Hezbollah réaffirme son soutien à Téhéran • FRANCE 24",
+    "url": "https://www.youtube.com/watch?v=FoNOu2xOcts",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T12:40:19+00:00",
+    "published": "2027-01-02T16:42:35+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Guerre en Iran : des frappes massives des États-Unis et Israël • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=YU3B0pd1xmA",
+    "title": "Guerre en Iran : Israël en soutien d’une offensive menée à l’initiative des États-Unis",
+    "url": "https://www.youtube.com/watch?v=vqj8NfFlx9s",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T12:29:01+00:00",
+    "published": "2027-01-02T16:40:27+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=tX_L9LDRZ-Q",
+    "title": "Frappes israélo-américaines en Iran : quels objectifs pour cette nouvelle offensive ?",
+    "url": "https://www.youtube.com/watch?v=2PH3U7IKco0",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T11:28:20+00:00",
+    "published": "2027-01-02T16:36:53+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=r1Ncn4j2aQ4",
+    "title": "L’armée américaine affirme avoir frappé plus de 1 000 cibles en Iran, le bilan humain s’alourdit",
+    "url": "https://www.youtube.com/watch?v=-6XvX4NEE6w",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T10:55:29+00:00",
+    "published": "2027-01-02T15:47:18+00:00",
     "topic": "fr-international"
    },
    {
-    "title": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas • FRANCE 24",
-    "url": "https://www.youtube.com/watch?v=Py0RZNrvGKk",
+    "title": "Trump annonce que la guerre se poursuivra jusqu'à la \"destruction de la machine de guerre iranienne\"",
+    "url": "https://www.youtube.com/watch?v=bOziN6cGbYg",
     "channel": "FRANCE 24",
-    "published": "2027-01-02T10:50:54+00:00",
+    "published": "2027-01-02T15:44:50+00:00",
     "topic": "fr-international"
    },
    {
@@ -241,21 +241,413 @@
     "channel": "Le Dessous des Cartes – ARTE",
     "published": "2026-12-28T11:00:01+00:00",
     "topic": "fr-international"
-   },
-   {
-    "title": "Europe : Poutine et la stratégie de la zone grise",
-    "url": "https://www.youtube.com/watch?v=KvkcbLaBgcg",
-    "channel": "Le Dessous des Cartes – ARTE",
-    "published": "2026-12-26T17:00:12+00:00",
-    "topic": "fr-international"
    }
   ],
   "me-region": [
    {
-    "title": "Missiles over the occupied West Bank as Iran retaliates against US-Israeli strikes",
-    "url": "https://www.youtube.com/watch?v=mmf8bqhz24Q",
+    "title": "What is the ‘Mother of All Bombs’?",
+    "url": "https://www.youtube.com/watch?v=yu6M1wUojDY",
+    "channel": "BBC News",
+    "published": "2027-01-02T19:48:35+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US Congressman Brian Mast defends renewed war on Iran, pressed on regime change and Gulf support",
+    "url": "https://www.youtube.com/watch?v=Tfi7kGw2yOs",
     "channel": "Al Jazeera English",
-    "published": "2027-01-02T13:24:20+00:00",
+    "published": "2027-01-02T19:42:06+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why Iran is targeting Gulf economies and civilians | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=7gIuYGhZd5U",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:38:00+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Iranians take to streets after Trump says Mojtaba Khamenei is dead | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=wISOD69I6fY",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:34:33+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Waltz Warns Iran Against Attacking Regional Energy Infrastructure",
+    "url": "https://www.youtube.com/watch?v=9jZRiXcglUs",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T19:32:20+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Qatar condemns Iranian drone attack on Doha school",
+    "url": "https://www.youtube.com/watch?v=hpyf8P6QHVM",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:32:04+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "UK, France, Germany Aligned on Iran De-escalation: Burnham",
+    "url": "https://www.youtube.com/watch?v=CeCGYYylnbw",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T19:30:43+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Eisenkot lays out Israel's achievements and goals in Operation True Alliance against Iran",
+    "url": "https://www.youtube.com/watch?v=q6Z8FJEPPos",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T19:20:24+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "‘I’m Not Sure What the EVIDENCE Is’: Republican Reacts to Trump’s Claim Mojtaba Khamenei Is Dead",
+    "url": "https://www.youtube.com/watch?v=072LB52WBKY",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T19:15:44+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=aNLP439-U5Q",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:15:03+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "بعد الاعتداءات الإيرانية على الخليج.. ما هو الرد الأميركي المتوقع ؟ - أخبار الشرق",
+    "url": "https://www.youtube.com/watch?v=ZuiJ54CHAts",
+    "channel": "Asharq News",
+    "published": "2027-01-02T19:00:18+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=zkZaUufkllo",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T18:58:57+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "‘MULTI-DAY if Not MULTI-WEEK Campaign’: Ex-CENTCOM Advisor on US-Israeli Strikes on Iran",
+    "url": "https://www.youtube.com/watch?v=raEGqgA99DQ",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T18:49:01+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Waltz Accuses Iran of  Developing Chemical, Biological Weapons",
+    "url": "https://www.youtube.com/watch?v=kstdq4abENI",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T18:45:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump: Huge New  Attacks Aim to Destroy  Iran's Military",
+    "url": "https://www.youtube.com/watch?v=rI6CQMDa2Bs",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T18:44:19+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump Claims Iran’s Supreme Leader Has Been Killed",
+    "url": "https://www.youtube.com/watch?v=EouAzIEGe50",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T18:39:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Iran's supreme leader killed in US-Israeli strikes, US and Israel say | BBC News",
+    "url": "https://www.youtube.com/watch?v=fNgeJ34cUH8",
+    "channel": "BBC News",
+    "published": "2027-01-02T18:36:57+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "كيف انقلبت سماء الشرق الأوسط بعد الضربات على إيران؟",
+    "url": "https://www.youtube.com/watch?v=6Eu6_G1gQgs",
+    "channel": "Asharq News",
+    "published": "2027-01-02T18:35:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "FM Lapid warns Iran is racing for chemical weapons: 'This is not only an Israeli problem'",
+    "url": "https://www.youtube.com/watch?v=7HTT4JQlgLA",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T18:28:32+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Iran's Supreme Leader Mojtaba Khamenei killed in US-Israel strike, Trump and Eisenkot announce",
+    "url": "https://www.youtube.com/watch?v=2dsTdK4eZ4o",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T18:27:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "BREAKING: Trump Claims Iran’s Supreme Leader Mojtaba Khamenei Has Been Killed",
+    "url": "https://www.youtube.com/watch?v=vKKEhWokOwU",
+    "channel": "Al Arabiya English",
+    "published": "2027-01-02T18:11:11+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "2/1 6PM GMT - 5 Top Stories",
+    "url": "https://www.youtube.com/watch?v=0lAh5o8-lng",
+    "channel": "Arab News",
+    "published": "2027-01-02T18:03:17+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "سلاح البحر الثقيل.. كيف تستخدم أميركا منصاتها الصاروخية في مواجهة إيران؟ - أخبار الشرق",
+    "url": "https://www.youtube.com/watch?v=psuXIzgO73s",
+    "channel": "Asharq News",
+    "published": "2027-01-02T18:00:38+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Can a diplomatic solution be found to end the Iran war? | Inside Story",
+    "url": "https://www.youtube.com/watch?v=AM0HS0JGbSw",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T18:00:19+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "عاجل| ترمب يعلن مقتل مجتبى خامنئي.. ماذا ينتظر إيران والشرق الأوسط الآن؟",
+    "url": "https://www.youtube.com/watch?v=2ttqYm2yn88",
+    "channel": "Asharq News",
+    "published": "2027-01-02T17:57:24+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "What the new Congress means for Donald Trump | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=orpCOlkGPuA",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T17:48:12+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "عاجل| يائير لابيد: التصدي لـ إيران كان واجباً وأي تصعيد سيعني تدمير البنية التحتية",
+    "url": "https://www.youtube.com/watch?v=Sd7PbEjCPkw",
+    "channel": "Asharq News",
+    "published": "2027-01-02T17:46:49+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "'We don’t see military action as the answer', says UK PM on Iran. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Q4ZKj3nKCCU",
+    "channel": "BBC News",
+    "published": "2027-01-02T17:15:16+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Iranian ballistic missiles reported over Azerbaijan",
+    "url": "https://www.youtube.com/watch?v=naBOEx-OLb4",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T17:11:40+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Operation True Alliance: Why Trump struck Iran now, and can Israel win over US Democrats?",
+    "url": "https://www.youtube.com/watch?v=eK6nVENCOJM",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T17:08:24+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "حرب إيران تضع النفط أمام قفزة سعرية وتضغط على أوروبا.. هل يتجاوز البرميل 100 دولار؟ - أخبار الشرق",
+    "url": "https://www.youtube.com/watch?v=pO43YK8tuBE",
+    "channel": "Asharq News",
+    "published": "2027-01-02T17:00:31+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "The US says it used the massive bomb to strike an Iranian island. #Iran #bbcnews",
+    "url": "https://www.youtube.com/watch?v=3Qe8g-fPezk",
+    "channel": "BBC News",
+    "published": "2027-01-02T17:00:21+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Iran: Trump vows to continue Iran war despite Democrats’ gains • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=J73pYRnDHSs",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T16:35:18+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "\"Now we negotiate with bombs\" says US Defence Secretary Hegseth. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=NouOXxWftUM",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:32:40+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump says war only ends when US has 'destroyed Iran's war machine' • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=rP2UTzlTveo",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T16:31:45+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US gave Iran 'multiple chances to talk' before strikes, Rubio says. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=UWqSZmJY28I",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:15:10+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=ksdR4A9XtxA",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T16:11:15+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump says war ends when US ‘destroys Iran’s war machine’",
+    "url": "https://www.youtube.com/watch?v=4PS3Vh7C8gw",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T16:06:31+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "لماذا يلوّح الكونجرس بمساءلة ترمب وتقييد صلاحياته بعد تصعيد إيران؟ - أخبار الشرق",
+    "url": "https://www.youtube.com/watch?v=gPEj-o3cG14",
+    "channel": "Asharq News",
+    "published": "2027-01-02T16:00:14+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "All Iran wants is 'nuclear weapon', says Donald Trump. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=A_zIEFq8xj4",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:00:00+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Ligue 1: Marseille kick off 2027 in Brest • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=Qj11gwcOIJQ",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:55:23+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Director of US National Intelligence Jay Clayton speaks on Iran • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=LYEMPFfFris",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:53:31+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "هل قتل مجتبى فعلاً؟ كيف رصدته إسرائيل؟",
+    "url": "https://www.youtube.com/watch?v=fFbUo0St014",
+    "channel": "Asharq News",
+    "published": "2027-01-02T15:50:35+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "US military says struck more than 1,000 targets across Iran • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=Volv3VO_K4A",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:50:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump vows 'total victory' in Operation True Alliance, says Iran will never have a nuclear weapon",
+    "url": "https://www.youtube.com/watch?v=jP8zCxOaG4U",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T15:47:20+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "CIA director says Iran leadership authorised use of chemical agents to attack the US",
+    "url": "https://www.youtube.com/watch?v=cryWuoI-bFU",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:34:31+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump tells US Democratic opponents: 'We're not dropping any war'",
+    "url": "https://www.youtube.com/watch?v=B9i1OhjF23Q",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T15:33:44+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+    "url": "https://www.youtube.com/watch?v=6utZRlNf6TI",
+    "channel": "Arab News",
+    "published": "2027-01-02T15:28:19+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=9t2HpxZFbvA",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:26:02+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Why did the US and Israel restart the war on Iran?",
+    "url": "https://www.youtube.com/watch?v=wENcnABgNik",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T15:08:12+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Eisenkot says campaign against Iran could expand",
+    "url": "https://www.youtube.com/watch?v=Lsmi9YYkIeI",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T15:04:10+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Explosions heard in Cyprus amid reports of interceptions over UK base",
+    "url": "https://www.youtube.com/watch?v=gz8S5xdM6sI",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T15:01:12+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Smoke billowing from US embassy in Baghdad",
+    "url": "https://www.youtube.com/watch?v=vhtcclzLx74",
+    "channel": "Arab News",
+    "published": "2027-01-02T14:54:29+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Airstrike in Karbala kills cameraman and wounds journalists",
+    "url": "https://www.youtube.com/watch?v=D_8DxpIA7K4",
+    "channel": "Arab News",
+    "published": "2027-01-02T14:32:26+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "The moment a drone strikes the US embassy building in Baghdad’s Green Zone",
+    "url": "https://www.youtube.com/watch?v=hHCBq13JGEY",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T14:21:33+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "‘There is no replacement for Mojtaba’: Iran expert warns of succession crisis",
+    "url": "https://www.youtube.com/watch?v=QDuxePQjVwA",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T14:04:13+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "'Challenging days before us': Hagari addresses Israelis on Operation True Alliance against Iran",
+    "url": "https://www.youtube.com/watch?v=nvWo9JgwUNM",
+    "channel": "i24NEWS English",
+    "published": "2027-01-02T13:58:36+00:00",
+    "topic": "me-region"
+   },
+   {
+    "title": "Strikes hit headquarters of Al-Muhandis Company in Iraq's Samawah",
+    "url": "https://www.youtube.com/watch?v=gJ15rrT8_hw",
+    "channel": "Middle East Eye",
+    "published": "2027-01-02T13:55:38+00:00",
     "topic": "me-region"
    },
    {
@@ -266,153 +658,6 @@
     "topic": "me-region"
    },
    {
-    "title": "Iran: US and Israel escalate war with major new strikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=MHYZ1sz2fFw",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T13:04:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "CENTCOM Releases Footage of Strikes on IRGC",
-    "url": "https://www.youtube.com/watch?v=CHgYH9PC1R8",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T13:01:14+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "لماذا يلتزم «حزب الله» الغموض وسط التحذيرات الإسرائيلية وتصاعد المواجهة مع طهران؟ - أخبار الشرق",
-    "url": "https://www.youtube.com/watch?v=xBtReP5oppQ",
-    "channel": "Asharq News",
-    "published": "2027-01-02T13:00:38+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Could Gulf states join US and Israeli strikes on Iran?",
-    "url": "https://www.youtube.com/watch?v=kCzZLZ1o1lk",
-    "channel": "i24NEWS English",
-    "published": "2027-01-02T12:56:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US and Israel resume strikes on Iran, Tehran retaliates | i24NEWS Special Broadcast",
-    "url": "https://www.youtube.com/watch?v=u7IhUihScr0",
-    "channel": "i24NEWS English",
-    "published": "2027-01-02T12:45:28+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=xkyx3rY6XxI",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T12:34:55+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=BMgKLKDARRU",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T12:32:20+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Missiles Seen in Sky Over Jordan",
-    "url": "https://www.youtube.com/watch?v=lyWGFAvnhjI",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T12:26:41+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iranian Missile  Debris Falls in  West Bank",
-    "url": "https://www.youtube.com/watch?v=aWwvnVCY57s",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T12:24:58+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Scenes From Second Strike on Iraq’s Holy City of Karbala",
-    "url": "https://www.youtube.com/watch?v=qKelVrGiIWs",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T12:23:08+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Rezaei warns of 'never-before-seen-in-history' blow to enemy",
-    "url": "https://www.youtube.com/watch?v=D0PucUTaYbA",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T11:59:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Debris falls over east Jerusalem as Israeli intercepts Iranian missiles",
-    "url": "https://www.youtube.com/watch?v=Jw2LznFKGT4",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T11:56:21+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel Reassesses Its Role in the Ongoing War on Iran",
-    "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:53:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
-    "url": "https://www.youtube.com/watch?v=lVIGCaEAB1Y",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:51:06+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iraqi journalist films himself from site of US-Israeli strike on Karbala",
-    "url": "https://www.youtube.com/watch?v=oPePCwKxV1Y",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T11:44:58+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US military releases footage of ‘Mother of All Bombs’ strike on Iran",
-    "url": "https://www.youtube.com/watch?v=JK5qTc31pj4",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T11:43:37+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "‘We will strike them so hard’, Iran’s top security official vows retaliation",
-    "url": "https://www.youtube.com/watch?v=f1eyMh2IAHc",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:35:33+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ما هي آخر التطورات الميدانية في اليمن بين الحوثيين والجيش؟ - ألوان الشرق",
-    "url": "https://www.youtube.com/watch?v=iiUGn_2G5pA",
-    "channel": "Asharq News",
-    "published": "2027-01-02T11:30:19+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel Says 500 Targets Hit in Opening Strikes",
-    "url": "https://www.youtube.com/watch?v=YqWxL3196Q8",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T11:13:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=BLu2tGyI44Q",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T11:03:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel and the United States launched joint strikes against Iran • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=43EVgGEimtM",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:59:18+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "What we know so far about new US-Israel strikes on Iran #BBCNews",
     "url": "https://www.youtube.com/watch?v=YSe2SkKLxrA",
     "channel": "BBC News",
@@ -420,178 +665,10 @@
     "topic": "me-region"
    },
    {
-    "title": "Damaged Cars After Explosions Near  Erbil Airport",
-    "url": "https://www.youtube.com/watch?v=tGKTQIBwc9g",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T10:53:15+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Escalating Iran Conflict Raises Fears of a Wider Regional War",
-    "url": "https://www.youtube.com/watch?v=CeB_x4mqklE",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T10:48:22+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News",
-    "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
-    "channel": "BBC News",
-    "published": "2027-01-02T10:45:26+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=UXJjRY2dKVM",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:42:24+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=DTbo0KHHQ2A",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:36:44+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel Says Iran's Supreme Leader Was Targeted",
-    "url": "https://www.youtube.com/watch?v=YMUAlxR0j-k",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T10:36:27+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Middle East: US and Israel target Iran's leadership in overnight strikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=3_N44JSDnyw",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:32:57+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Kashmir: Development for whom?",
-    "url": "https://www.youtube.com/watch?v=2S4mK-7ZQHI",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T10:31:43+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iranian Missile Hits Jerusalem",
-    "url": "https://www.youtube.com/watch?v=xbrcAIur3mc",
-    "channel": "Al Arabiya English",
-    "published": "2027-01-02T10:26:45+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Bridge linking Urmia and Tabriz destroyed in US-Israeli strikes",
-    "url": "https://www.youtube.com/watch?v=DyELJZfLZbk",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T10:25:31+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iraqi reporter injured in strike during live broadcast",
-    "url": "https://www.youtube.com/watch?v=kk6dIyaGm9U",
-    "channel": "Middle East Eye",
-    "published": "2027-01-02T10:14:31+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ما وراء تصريحات وزير الخارجية الإيراني بشأن استعدادات إيران؟..  على الحدود مع سحر الميزاري 1-1-2027",
-    "url": "https://www.youtube.com/watch?v=wCPau_e3GTc",
-    "channel": "Asharq News",
-    "published": "2027-01-02T10:00:14+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "🔴 i24NEWS live: Israel and US strike Iran",
-    "url": "https://www.youtube.com/watch?v=so2SEC1e7tQ",
-    "channel": "i24NEWS English",
-    "published": "2027-01-02T09:10:07+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-    "url": "https://www.youtube.com/watch?v=BGEMAhST2qs",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:46:56+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iran Expands Missile Attacks Across the Gulf and the Wider Region",
-    "url": "https://www.youtube.com/watch?v=6GHRfL46Mz4",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:42:47+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Iranians take to streets in show of defiance following US-Israel strikes",
-    "url": "https://www.youtube.com/watch?v=J-Oim2mvnwQ",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:35:08+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "هل استمرار تصعيد حزب الله في لبنان هو إنذار متكرر للحكومة نحو حصر السلاح؟ - على الحدود",
-    "url": "https://www.youtube.com/watch?v=2O9zawUjf7w",
-    "channel": "Asharq News",
-    "published": "2027-01-02T08:30:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US Central Command releases video of aircraft taking off as US and Israel strike Iran. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=mAZl30cl2ZA",
-    "channel": "BBC News",
-    "published": "2027-01-02T08:25:48+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "هل نحن أمام بداية عد عكسي لضربة أميركية إسرائيلية على إيران؟ - على الحدود",
-    "url": "https://www.youtube.com/watch?v=7lzJ6LFjY-A",
-    "channel": "Asharq News",
-    "published": "2027-01-02T07:00:24+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "02/01 6AM GMT - 5 Top stories",
     "url": "https://www.youtube.com/watch?v=Mp8QixX2bn8",
     "channel": "Arab News",
     "published": "2027-01-02T06:17:01+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel | BBC News",
-    "url": "https://www.youtube.com/watch?v=Sh9dYahU2Oo",
-    "channel": "BBC News",
-    "published": "2027-01-02T05:22:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Smoke seen across Iran's capital Tehran after US-Israel strikes. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=HAMDQplcRiI",
-    "channel": "BBC News",
-    "published": "2027-01-02T04:30:34+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Loud bangs and sirens heard in Israel as Iranian missiles are intercepted. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=6eKes7Qps0M",
-    "channel": "BBC News",
-    "published": "2027-01-02T03:49:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Eisenkot announces joint US-Israeli strikes on Iran, calls for ‘new reality in the Mideast’",
-    "url": "https://www.youtube.com/watch?v=owp2wldBpNs",
-    "channel": "i24NEWS English",
-    "published": "2027-01-02T02:09:31+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ما هي أسباب استمرار قدرة الحوثيين في التصعيد حتى الأن؟..  الارتداد شرقًا مع هاني الحجازي 1-1-2027",
-    "url": "https://www.youtube.com/watch?v=PvQfa1FGND4",
-    "channel": "Asharq News",
-    "published": "2027-01-02T02:00:26+00:00",
     "topic": "me-region"
    },
    {
@@ -609,98 +686,28 @@
     "topic": "me-region"
    },
    {
-    "title": "US and Israel launch strikes on Iran | BBC News",
-    "url": "https://www.youtube.com/watch?v=udgug5qRCf0",
-    "channel": "BBC News",
-    "published": "2027-01-02T01:41:08+00:00",
-    "topic": "me-region"
-   },
-   {
     "title": "Israel PM says US concluded Iran diplomacy had 'run its course'",
     "url": "https://www.youtube.com/watch?v=iWqDpQshdHI",
     "channel": "Arab News",
     "published": "2027-01-02T01:38:26+00:00",
     "topic": "me-region"
-   },
-   {
-    "title": "Smoke rises, explosions heard in Baghdad's Green Zone",
-    "url": "https://www.youtube.com/watch?v=M3VEREwsf00",
-    "channel": "Arab News",
-    "published": "2027-01-02T01:37:32+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israeli anti-aircraft defenses intercept Iranian missiles",
-    "url": "https://www.youtube.com/watch?v=wvPGfrF4FtQ",
-    "channel": "Arab News",
-    "published": "2027-01-02T01:36:48+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US and Israel launch strikes on Iran | BBC News",
-    "url": "https://www.youtube.com/watch?v=YVREj2pcZnk",
-    "channel": "BBC News",
-    "published": "2027-01-02T01:32:39+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US and Israel launch major operation againt Iranian regime",
-    "url": "https://www.youtube.com/watch?v=w7r-Nlemzjc",
-    "channel": "i24NEWS English",
-    "published": "2027-01-02T01:31:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Israel PM says US concluded Iran diplomacy had 'run its course'",
-    "url": "https://www.youtube.com/watch?v=lyHm070TDgE",
-    "channel": "Arab News",
-    "published": "2027-01-02T01:28:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "US launches major combat operations against Iran's IRGC",
-    "url": "https://www.youtube.com/watch?v=nEkm-KPVTYg",
-    "channel": "Arab News",
-    "published": "2027-01-02T01:16:51+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "ماذا حدث في تعز اليوم بين الجيش والحوثيين؟.. ألوان الشرق مع ميراشا غازي 1-1-2027",
-    "url": "https://www.youtube.com/watch?v=a1CYFYOpH4k",
-    "channel": "Asharq News",
-    "published": "2027-01-02T01:00:07+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "عاجل | بيان الجيش الإسرائيلي بشأن الضربة الأميركية الإسرائيلية لـ إيران",
-    "url": "https://www.youtube.com/watch?v=z6xSShn85UY",
-    "channel": "Asharq News",
-    "published": "2027-01-02T00:15:02+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "IDF announces launch of US-Israeli Operation True Alliance against Iran regime targets",
-    "url": "https://www.youtube.com/watch?v=THtPLhrXSG4",
-    "channel": "i24NEWS English",
-    "published": "2027-01-01T23:53:03+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "Kushner expected in Israel for Gaza talks as Liberman threatens April offensive | The Rundown",
-    "url": "https://www.youtube.com/watch?v=q6HYRK5Eto4",
-    "channel": "i24NEWS English",
-    "published": "2027-01-01T13:10:00+00:00",
-    "topic": "me-region"
-   },
-   {
-    "title": "NBA urged to act after Al Horford's sister accuses Israeli star Deni Avdija of killing children",
-    "url": "https://www.youtube.com/watch?v=dND3ClcZTOA",
-    "channel": "i24NEWS English",
-    "published": "2027-01-01T06:41:00+00:00",
-    "topic": "me-region"
    }
   ],
   "golf": [
+   {
+    "title": "How does he do THAT?! 😮",
+    "url": "https://www.youtube.com/watch?v=CC6WTKUK0bU",
+    "channel": "DP World Tour",
+    "published": "2027-01-02T19:00:32+00:00",
+    "topic": "golf"
+   },
+   {
+    "title": "Every Shot Of Tommy Fleetwood vs Scottie Scheffler | 2026 Genesis Scottish Open",
+    "url": "https://www.youtube.com/watch?v=ytJAplzFxVU",
+    "channel": "DP World Tour",
+    "published": "2027-01-02T16:00:36+00:00",
+    "topic": "golf"
+   },
    {
     "title": "Tommy Fleetwood’s drive with 40-YEAR-OLD club 🤩",
     "url": "https://www.youtube.com/watch?v=QBs89CxA6As",
@@ -807,20 +814,6 @@
     "topic": "golf"
    },
    {
-    "title": "INCHES from going in! 😳",
-    "url": "https://www.youtube.com/watch?v=apWZi382cVY",
-    "channel": "DP World Tour",
-    "published": "2026-12-29T13:00:19+00:00",
-    "topic": "golf"
-   },
-   {
-    "title": "60 Minutes Of Crazy Golf Moments | 2026 Edition",
-    "url": "https://www.youtube.com/watch?v=IiPgMtLpYr8",
-    "channel": "DP World Tour",
-    "published": "2026-12-29T09:00:35+00:00",
-    "topic": "golf"
-   },
-   {
     "title": "No time to waste ⛳️😂 (via oshai_golfs/TT)",
     "url": "https://www.youtube.com/watch?v=_1CNtQGT1eo",
     "channel": "Golf Channel",
@@ -847,16 +840,16 @@
     "channel": "PGA TOUR",
     "published": "2026-12-27T17:00:21+00:00",
     "topic": "golf"
-   },
-   {
-    "title": "The Top-15 Best Golf Moments of 2026 | Golf Channel",
-    "url": "https://www.youtube.com/watch?v=WfF878IP-yc",
-    "channel": "Golf Channel",
-    "published": "2026-12-26T16:09:11+00:00",
-    "topic": "golf"
    }
   ],
   "rugby": [
+   {
+    "title": "Louis Bielle-Biarrey gets INTERCEPTED 👀",
+    "url": "https://www.youtube.com/watch?v=-W6CNoSakKI",
+    "channel": "RugbyPass",
+    "published": "2027-01-02T18:14:37+00:00",
+    "topic": "rugby"
+   },
    {
     "title": "Henry Tuilagi, enough said 😤",
     "url": "https://www.youtube.com/watch?v=fHggxrpvLMk",
@@ -919,16 +912,65 @@
     "channel": "World Rugby",
     "published": "2026-12-28T12:00:24+00:00",
     "topic": "rugby"
-   },
-   {
-    "title": "Can These Rugby Players Play On Mount Everest?! 🏔️🤯 | RugbyPass",
-    "url": "https://www.youtube.com/watch?v=2QI35sF6Sb8",
-    "channel": "RugbyPass",
-    "published": "2026-12-26T17:00:12+00:00",
-    "topic": "rugby"
    }
   ],
   "football": [
+   {
+    "title": "Managerless Plymouth stun Wilshere’s Luton! 👏 | Plymouth 3-1 Luton | EFL Highlights",
+    "url": "https://www.youtube.com/watch?v=rhNdrNK68uc",
+    "channel": "Sky Sports Football",
+    "published": "2027-01-02T18:55:37+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Biathlon 2026-2027 : Une DÉMONSTRATION ! Les Bleues DOMINENT le relais féminin devant la Suède",
+    "url": "https://www.youtube.com/watch?v=41p2QDt7szg",
+    "channel": "L'Équipe",
+    "published": "2027-01-02T18:31:12+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "RELEGATION BATTLE ⚔️ Levante vs. Valencia | LALIGA Highlights | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=zJQVBEBrf2o",
+    "channel": "ESPN FC",
+    "published": "2027-01-02T17:31:19+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Pellegrino hat-trick hands Lazio first loss! | Fiorentina 5-2 Lazio | Serie A Highlights",
+    "url": "https://www.youtube.com/watch?v=P4kfUTbAIcs",
+    "channel": "Sky Sports Football",
+    "published": "2027-01-02T17:08:37+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Giuliano Simeone grabs winner for Atleti! | Rayo 1-2 Atlético Madrid | LA Liga Highlights",
+    "url": "https://www.youtube.com/watch?v=1vSHBwlwPzc",
+    "channel": "Sky Sports Football",
+    "published": "2027-01-02T16:59:18+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "He’s going from singing to scoring goals again with Barcelona 😂 (via taia_belloli/IG)",
+    "url": "https://www.youtube.com/watch?v=T_jA5gKjCbA",
+    "channel": "ESPN FC",
+    "published": "2027-01-02T16:29:43+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Rayo Vallecano vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+    "url": "https://www.youtube.com/watch?v=yepEgthoRTk",
+    "channel": "ESPN FC",
+    "published": "2027-01-02T15:17:00+00:00",
+    "topic": "football"
+   },
+   {
+    "title": "Fell to his knees 😂 (via @alexjpowers/IG)",
+    "url": "https://www.youtube.com/watch?v=35BySaibNFU",
+    "channel": "ESPN FC",
+    "published": "2027-01-02T15:00:36+00:00",
+    "topic": "football"
+   },
    {
     "title": "Biathlon 2026-2027 : La Tchéquie crée la SURPRISE, Éric Perrot HÉROÏQUE dans le dernier relais",
     "url": "https://www.youtube.com/watch?v=FUygSDLcwoY",
@@ -986,13 +1028,6 @@
     "topic": "football"
    },
    {
-    "title": "'This is the test' - Don Hutchison believes Man United has a BIG OPPORTUNITY vs. Brighton | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=f-L-nV3cpaA",
-    "channel": "ESPN FC",
-    "published": "2027-01-01T22:27:13+00:00",
-    "topic": "football"
-   },
-   {
     "title": "Fléchettes : Smith va-t-il sortir la légende Anderson ? Le replay des 1/4 des Championnats du monde",
     "url": "https://www.youtube.com/watch?v=srCY9ubIST0",
     "channel": "L'Équipe",
@@ -1035,48 +1070,6 @@
     "topic": "football"
    },
    {
-    "title": "COMICAL own goal as Canaries go 14 unbeaten! | Norwich 3-0 Lincoln | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=PQ2lb5aGi48",
-    "channel": "Sky Sports Football",
-    "published": "2027-01-01T17:54:30+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Rams earn draw as Turki Alalshikh watches on! | Derby 1-1 Blackburn | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=ccaA0zqA3qs",
-    "channel": "Sky Sports Football",
-    "published": "2027-01-01T17:35:09+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Baggies bounce back & climb table to second! 🙌 | West Brom 1-0 Stoke | EFL Highlights",
-    "url": "https://www.youtube.com/watch?v=_tqarAav-04",
-    "channel": "Sky Sports Football",
-    "published": "2027-01-01T17:29:49+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "How many goals are you scoring with this setup? 😂 (via @shammi_itd/IG)",
-    "url": "https://www.youtube.com/watch?v=zAeJO9uSqOA",
-    "channel": "ESPN FC",
-    "published": "2027-01-01T15:00:39+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "Man United’s recent form, Premier League best & worst XI + Endrick out for the season? | ESPN FC",
-    "url": "https://www.youtube.com/watch?v=EoAhWYqpQDw",
-    "channel": "ESPN FC",
-    "published": "2026-12-31T23:18:56+00:00",
-    "topic": "football"
-   },
-   {
-    "title": "What are your favorite football moments from 2026? | ESPN FC Extra Time",
-    "url": "https://www.youtube.com/watch?v=ktBAVwwVEuo",
-    "channel": "ESPN FC",
-    "published": "2026-12-31T23:11:22+00:00",
-    "topic": "football"
-   },
-   {
     "title": "Golf : Tiger Woods, Rory McIlroy, Nastasia Nadaud… Les grands moments de l'année 2026",
     "url": "https://www.youtube.com/watch?v=gF1PNEyPHOw",
     "channel": "L'Équipe",
@@ -1098,13 +1091,6 @@
     "topic": "football"
    },
    {
-    "title": "🇫🇷🔥 Nadir Hifi : \"Je suis meilleur que beaucoup de joueur en NBA\" #nadirhifi #nba #euroleague",
-    "url": "https://www.youtube.com/watch?v=QKI3ORx-mCA",
-    "channel": "L'Équipe",
-    "published": "2026-12-31T12:00:15+00:00",
-    "topic": "football"
-   },
-   {
     "title": "Why is it called an \"oche\" in darts?",
     "url": "https://www.youtube.com/watch?v=iMtIwzPJfbc",
     "channel": "Tifo Sports (The Athletic)",
@@ -1113,6 +1099,13 @@
    }
   ],
   "f1": [
+   {
+    "title": "F1 Moments That Made Us Laugh And Cry In 2026",
+    "url": "https://www.youtube.com/watch?v=68GwJhzloTY",
+    "channel": "FORMULA 1",
+    "published": "2027-01-02T16:00:03+00:00",
+    "topic": "f1"
+   },
    {
     "title": "These Max vs Lewis Moments In 2026! 🤯",
     "url": "https://www.youtube.com/watch?v=dpsZoOCeG68",
@@ -1191,13 +1184,6 @@
     "topic": "f1"
    },
    {
-    "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-    "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-    "channel": "FORMULA 1",
-    "published": "2026-12-28T16:00:16+00:00",
-    "topic": "f1"
-   },
-   {
     "title": "Hamilton and Leclerc’s team-mate battle ⚔️",
     "url": "https://www.youtube.com/watch?v=v7cpnVy5AGU",
     "channel": "The Race",
@@ -1214,94 +1200,136 @@
   ],
   "markets": [
    {
-    "title": "LIVE: Vessel traffic in Strait of Hormuz after US, Israel attack Iran",
-    "url": "https://www.youtube.com/watch?v=bxrk9khPetY",
-    "channel": "Reuters",
-    "published": "2027-01-02T13:38:49+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Israel and US Face Questions Over Iran War Objectives",
-    "url": "https://www.youtube.com/watch?v=pHeCWctkXDU",
-    "channel": "Bloomberg Television",
-    "published": "2027-01-02T13:27:37+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
-    "url": "https://www.youtube.com/watch?v=Ul5475C3bVk",
-    "channel": "Bloomberg Television",
-    "published": "2027-01-02T13:13:22+00:00",
+    "title": "Donald Trump reignites the war that cost him Congress | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=ap_aqnbdbdI",
+    "channel": "Financial Times",
+    "published": "2027-01-02T18:52:27+00:00",
     "topic": "markets"
    },
    {
     "title": "LIVE: View of Tehran after US, Israel resume attacks on Iran",
     "url": "https://www.youtube.com/watch?v=TQkHn8krWjM",
     "channel": "Reuters",
-    "published": "2027-01-02T13:08:46+00:00",
+    "published": "2027-01-02T17:58:50+00:00",
     "topic": "markets"
    },
    {
-    "title": "Iran’s Leadership Proves Resilient Amid US Strikes",
-    "url": "https://www.youtube.com/watch?v=ppSqdG9f6Zg",
+    "title": "US and Israel Launch New Wave of Attacks on Iran",
+    "url": "https://www.youtube.com/watch?v=1TZZTwQ2NsQ",
     "channel": "Bloomberg Television",
-    "published": "2027-01-02T13:06:49+00:00",
+    "published": "2027-01-02T17:54:37+00:00",
     "topic": "markets"
    },
    {
-    "title": "Smoke rises from US embassy compound in Iraq",
-    "url": "https://www.youtube.com/watch?v=vuLHM2zwYAA",
+    "title": "LIVE: Airspace over Iran after US, Israel airstrikes",
+    "url": "https://www.youtube.com/watch?v=otAPDJ92PIU",
     "channel": "Reuters",
-    "published": "2027-01-02T13:06:17+00:00",
+    "published": "2027-01-02T17:43:02+00:00",
     "topic": "markets"
    },
    {
-    "title": "US military drops 'mother of all bombs' on an Iranian island",
-    "url": "https://www.youtube.com/watch?v=LQdwuMHkqR8",
+    "title": "Video shows moment drone strikes US embassy building in Baghdad",
+    "url": "https://www.youtube.com/watch?v=KcAZsnKlqrQ",
     "channel": "Reuters",
-    "published": "2027-01-02T12:53:11+00:00",
+    "published": "2027-01-02T17:22:52+00:00",
     "topic": "markets"
    },
    {
-    "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
-    "url": "https://www.youtube.com/watch?v=Ke2ud7rVj-w",
+    "title": "Cuba Condemns US Airstrikes, Announces Diplomatic Break",
+    "url": "https://www.youtube.com/watch?v=aeZrifF9rQY",
     "channel": "Bloomberg Television",
-    "published": "2027-01-02T12:52:45+00:00",
+    "published": "2027-01-02T16:52:35+00:00",
     "topic": "markets"
    },
    {
-    "title": "Iran War Escalation Clouds Prospects for Diplomacy",
-    "url": "https://www.youtube.com/watch?v=J9VFZpVHrck",
+    "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war | FT #shorts",
+    "url": "https://www.youtube.com/watch?v=JCBO_nJX0Lg",
+    "channel": "Financial Times",
+    "published": "2027-01-02T16:38:46+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Iran Is Obsessed With Getting Nuclear Weapon, Waltz Says",
+    "url": "https://www.youtube.com/watch?v=OmEsY32MIcU",
     "channel": "Bloomberg Television",
-    "published": "2027-01-02T12:47:12+00:00",
+    "published": "2027-01-02T16:26:48+00:00",
     "topic": "markets"
    },
    {
-    "title": "After new US strikes on Iran, analysts ask why now?",
-    "url": "https://www.youtube.com/watch?v=DOEVJ9Z0LCQ",
+    "title": "No US casualties since restarting Iran strikes, Press Secretary Waltz says",
+    "url": "https://www.youtube.com/watch?v=ChPL7SeqpOM",
     "channel": "Reuters",
-    "published": "2027-01-02T12:38:36+00:00",
+    "published": "2027-01-02T16:18:10+00:00",
     "topic": "markets"
    },
    {
-    "title": "Smoke rises from US embassy in Iraq after reported strikes",
-    "url": "https://www.youtube.com/watch?v=xYNLKtsxBfo",
-    "channel": "Reuters",
-    "published": "2027-01-02T12:34:09+00:00",
+    "title": "US Targets Iranian Defense Systems, Infrastructure In New Attacks",
+    "url": "https://www.youtube.com/watch?v=bPzIxwWB_go",
+    "channel": "Bloomberg Television",
+    "published": "2027-01-02T16:12:14+00:00",
     "topic": "markets"
    },
    {
-    "title": "After new US strikes on Iran, what happens next?",
-    "url": "https://www.youtube.com/watch?v=4KepZuiwcXk",
+    "title": "LIVE: President Trump speaks after US, Israel reignite Iran war",
+    "url": "https://www.youtube.com/watch?v=agJehJQA00Q",
     "channel": "Reuters",
-    "published": "2027-01-02T12:24:39+00:00",
+    "published": "2027-01-02T16:02:16+00:00",
     "topic": "markets"
    },
    {
-    "title": "Israeli PM Eisenkot announces joint US-Israel attack on Iran",
-    "url": "https://www.youtube.com/watch?v=yOfUGM1PM0k",
+    "title": "President Trump and top defense officials speak on U.S. airstrikes against Iran — 1/2/2027",
+    "url": "https://www.youtube.com/watch?v=P-xpW-Q-TBQ",
+    "channel": "CNBC Television",
+    "published": "2027-01-02T15:57:36+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Rubio Says Now Is the Time for US to ‘Finish the Job’ in Iran",
+    "url": "https://www.youtube.com/watch?v=1XkpYvBbvI8",
+    "channel": "Bloomberg Television",
+    "published": "2027-01-02T15:40:41+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Hegseth Says This Is Not an Endless War With Iran",
+    "url": "https://www.youtube.com/watch?v=0JDtemi6HOY",
+    "channel": "Bloomberg Television",
+    "published": "2027-01-02T15:39:42+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Iran War Update: Trump Vows to Continue Iran War Until Goals Are Met",
+    "url": "https://www.youtube.com/watch?v=vrObZtW2Kz8",
+    "channel": "Bloomberg Television",
+    "published": "2027-01-02T15:36:38+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Trump Says His Patience With Iran Is Running Out",
+    "url": "https://www.youtube.com/watch?v=IVwFGVge2Dc",
+    "channel": "Bloomberg Television",
+    "published": "2027-01-02T15:33:55+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "Trump says strikes will continue until Iran's 'war machine' is destroyed",
+    "url": "https://www.youtube.com/watch?v=4NaB1ui1AAA",
     "channel": "Reuters",
-    "published": "2027-01-02T11:54:55+00:00",
+    "published": "2027-01-02T15:29:43+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "LIVE: President Trump speaks after US, Israel reignite Iran war",
+    "url": "https://www.youtube.com/watch?v=WSaZ-NBvSOE",
+    "channel": "Reuters",
+    "published": "2027-01-02T14:18:36+00:00",
+    "topic": "markets"
+   },
+   {
+    "title": "LIVE: Vessel traffic in Strait of Hormuz after US, Israel attack Iran",
+    "url": "https://www.youtube.com/watch?v=bxrk9khPetY",
+    "channel": "Reuters",
+    "published": "2027-01-02T13:38:49+00:00",
     "topic": "markets"
    },
    {
@@ -1323,34 +1351,6 @@
     "url": "https://www.youtube.com/watch?v=306Yi_-uF2o",
     "channel": "BFM Business",
     "published": "2027-01-02T08:01:16+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "US and Israel Reignite Iran Conflict",
-    "url": "https://www.youtube.com/watch?v=k3JyZ2P4KM0",
-    "channel": "Bloomberg Television",
-    "published": "2027-01-02T03:43:50+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "LIVE: Top U.S. defense and intelligence officials speak on U.S. airstrikes against Iran — 1/2/2027",
-    "url": "https://www.youtube.com/watch?v=P-xpW-Q-TBQ",
-    "channel": "CNBC Television",
-    "published": "2027-01-02T02:08:46+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "US Reignites War with Iran, First Day of 120th Congress |  Bloomberg This Weekend: Jan 3,2026",
-    "url": "https://www.youtube.com/watch?v=zlebNXQXXyk",
-    "channel": "Bloomberg Television",
-    "published": "2027-01-02T02:04:32+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "New Attacks in Iran Reignite Conflict | Live Coverage from Bloomberg This Weekend: Jan 2, 2027",
-    "url": "https://www.youtube.com/watch?v=PoJqCjDVz9s",
-    "channel": "Bloomberg Television",
-    "published": "2027-01-02T01:59:27+00:00",
     "topic": "markets"
    },
    {
@@ -1501,20 +1501,6 @@
     "topic": "markets"
    },
    {
-    "title": "Is 2027 the year of data centres in space? | FT #shorts",
-    "url": "https://www.youtube.com/watch?v=ZgipvvgQn8A",
-    "channel": "Financial Times",
-    "published": "2026-12-30T16:30:33+00:00",
-    "topic": "markets"
-   },
-   {
-    "title": "The monopoly behind Monopoly | FT #shorts",
-    "url": "https://www.youtube.com/watch?v=-3-NAwgCqnI",
-    "channel": "Financial Times",
-    "published": "2026-12-30T13:26:56+00:00",
-    "topic": "markets"
-   },
-   {
     "title": "Leboncoin, Vinted : pourquoi l’Urssaf renforce ses contrôles ? Clarisse t'explique",
     "url": "https://www.youtube.com/watch?v=tIzkRSuIdEk",
     "channel": "Les Echos",
@@ -1551,6 +1537,13 @@
    }
   ],
   "ai-semis": [
+   {
+    "title": "The Rise of Silicon Carbide",
+    "url": "https://www.youtube.com/watch?v=pXlKu-AX304",
+    "channel": "Asianometry",
+    "published": "2027-01-02T16:00:16+00:00",
+    "topic": "ai-semis"
+   },
    {
     "title": "Looking Back at 2026",
     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
@@ -1666,13 +1659,6 @@
     "channel": "Scott Manley",
     "published": "2026-12-27T21:54:10+00:00",
     "topic": "aerospace"
-   },
-   {
-    "title": "U.S. Air Force Generates Combat Airpower and Responds to Short-Notice Missions",
-    "url": "https://www.youtube.com/watch?v=bO-jNoIsPVE",
-    "channel": "Defense News",
-    "published": "2026-12-26T15:19:03+00:00",
-    "topic": "aerospace"
    }
   ],
   "minerals": [],
@@ -1765,7 +1751,28 @@
   ],
   "tennis": [
    {
-    "title": "The ONLY Jannik Sinner vs Carlos Alcaraz Match In 2026! 🤩 | Monte-Carlo 2026 Extended Highlights",
+    "title": "What It's All About 🥹",
+    "url": "https://www.youtube.com/watch?v=bll7A_7gCEM",
+    "channel": "Tennis TV",
+    "published": "2027-01-02T15:14:27+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Shelton, Gauff, Raducanu, Tsitsipas & More Begin 2027 Season! | United Cup Day 2 Highlights",
+    "url": "https://www.youtube.com/watch?v=ajk6vCV1TFY",
+    "channel": "Tennis TV",
+    "published": "2027-01-02T14:20:18+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Ben Shelton vs Alexander Shevchenko Three-Set Thriller 🍿  | United Cup 2027 Match Highlights",
+    "url": "https://www.youtube.com/watch?v=9LUDQ48aaSY",
+    "channel": "Tennis TV",
+    "published": "2027-01-02T13:55:55+00:00",
+    "topic": "tennis"
+   },
+   {
+    "title": "Jannik Sinner vs Carlos Alcaraz For The Monte-Carlo Title! 🏆 | Monte-Carlo 2026 Extended Highlights",
     "url": "https://www.youtube.com/watch?v=FEMBtmtcEm8",
     "channel": "Tennis TV",
     "published": "2027-01-02T13:00:29+00:00",
@@ -1798,27 +1805,6 @@
     "channel": "Tennis TV",
     "published": "2027-01-02T09:48:39+00:00",
     "topic": "tennis"
-   },
-   {
-    "title": "The First DOUBLE BAGEL Of The Year! 😳",
-    "url": "https://www.youtube.com/watch?v=XDAOElS1ht0",
-    "channel": "Tennis TV",
-    "published": "2027-01-02T07:58:23+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Holger Means Business 😤",
-    "url": "https://www.youtube.com/watch?v=Xd7DE-8pp-w",
-    "channel": "Tennis TV",
-    "published": "2027-01-02T07:05:29+00:00",
-    "topic": "tennis"
-   },
-   {
-    "title": "Holger Rune vs Flavio Cobolli Shotmaking Clinic | United Cup 2027 Highlights",
-    "url": "https://www.youtube.com/watch?v=4PYzjCZaP_k",
-    "channel": "Tennis TV",
-    "published": "2027-01-02T07:02:19+00:00",
-    "topic": "tennis"
    }
   ],
   "luxury": [],
@@ -1840,187 +1826,355 @@
   ],
   "us": [
    {
-    "title": "1 days until a new Congress, fun facts #shorts",
-    "url": "https://www.youtube.com/watch?v=ld_ZgiblM6U",
+    "title": "Trump on ‘new threat’ of Iranian chemical weapons",
+    "url": "https://www.youtube.com/watch?v=78xiWZFd6Ds",
     "channel": "PBS NewsHour",
-    "published": "2027-01-02T13:00:28+00:00",
+    "published": "2027-01-02T19:30:02+00:00",
     "topic": "us"
    },
    {
-    "title": "LIVE: President Trump holds press conference following U.S. and Israeli strikes on Iran | NBC News",
-    "url": "https://www.youtube.com/watch?v=e3rqkMDI0NY",
-    "channel": "NBC News",
-    "published": "2027-01-02T12:57:25+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Crowd reacts to explosions and smoke in Iran",
-    "url": "https://www.youtube.com/watch?v=u9oMFb8IziU",
-    "channel": "NBC News",
-    "published": "2027-01-02T03:49:49+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "JetBlue plane crash-lands with nose gear up",
-    "url": "https://www.youtube.com/watch?v=Z_YSAITVPWQ",
-    "channel": "NBC News",
-    "published": "2027-01-02T03:39:51+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "NBC Nightly News with Tom Llamas Full Episode - Jan. 1",
-    "url": "https://www.youtube.com/watch?v=d6AD1zsmc94",
-    "channel": "NBC News",
-    "published": "2027-01-02T03:00:23+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
-    "url": "https://www.youtube.com/watch?v=8_rUCpe67PE",
+    "title": "Trump says Iran's \"Ayatollah, Mojtaba Khamenei, is dead\" after U.S.-Israeli bombing barrage",
+    "url": "https://www.youtube.com/watch?v=cpyknnQ8LaE",
     "channel": "CBS News",
-    "published": "2027-01-02T02:56:20+00:00",
+    "published": "2027-01-02T19:22:49+00:00",
     "topic": "us"
    },
    {
-    "title": "JetBlue plane crash lands at Florida airport",
-    "url": "https://www.youtube.com/watch?v=nOnlomtaQYI",
+    "title": "Man vandalizes Van Gogh's 'Starry Night' with red paint",
+    "url": "https://www.youtube.com/watch?v=ubhzeOb3rNM",
     "channel": "NBC News",
-    "published": "2027-01-02T02:49:46+00:00",
+    "published": "2027-01-02T19:16:32+00:00",
     "topic": "us"
    },
    {
-    "title": "Video shows apparent missiles flying in direction of Iran",
-    "url": "https://www.youtube.com/watch?v=nKfMe8ofX8c",
+    "title": "What the death of Iran’s supreme leader could mean going forward",
+    "url": "https://www.youtube.com/watch?v=vHUiyhJPjfg",
     "channel": "NBC News",
-    "published": "2027-01-02T02:29:29+00:00",
+    "published": "2027-01-02T19:14:35+00:00",
     "topic": "us"
    },
    {
-    "title": "Top Story with Tom Llamas - Jan. 1 | NBC News NOW",
-    "url": "https://www.youtube.com/watch?v=HYOQcbRk7Hc",
+    "title": "LIVE: Iran war coverage as Trump says supreme leader killed in latest attack | NBC News",
+    "url": "https://www.youtube.com/watch?v=TzixN2kHdT8",
     "channel": "NBC News",
-    "published": "2027-01-02T02:17:02+00:00",
+    "published": "2027-01-02T19:14:30+00:00",
     "topic": "us"
    },
    {
-    "title": "U.S. launches new strikes on Iran",
-    "url": "https://www.youtube.com/watch?v=NYK_o06PLIg",
+    "title": "What the death of Iran's supreme leader could mean going forward",
+    "url": "https://www.youtube.com/watch?v=yTtqEeCEeVs",
     "channel": "NBC News",
-    "published": "2027-01-02T02:16:10+00:00",
+    "published": "2027-01-02T19:13:51+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Iranian leader killed in strikes, says President Trump",
+    "url": "https://www.youtube.com/watch?v=jQi9xOkkFec",
+    "channel": "NBC News",
+    "published": "2027-01-02T19:13:47+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump says supreme leader of Iran killed",
+    "url": "https://www.youtube.com/watch?v=B4Xkcj0ThCA",
+    "channel": "NBC News",
+    "published": "2027-01-02T19:03:39+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump says U.S. forces carried out “massive and devastating strikes” on Iran #shorts",
+    "url": "https://www.youtube.com/watch?v=ZHwAKyujFTw",
+    "channel": "CBS News",
+    "published": "2027-01-02T18:56:13+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump accuses Iran of repeatedly lying about its nuclear program #shorts",
+    "url": "https://www.youtube.com/watch?v=TS90vWtYuAM",
+    "channel": "CBS News",
+    "published": "2027-01-02T18:54:33+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Hegseth says \"we negotiate with bombs\" after U.S.-Israel strikes on Iran",
+    "url": "https://www.youtube.com/watch?v=gmY03xaHTyI",
+    "channel": "CBS News",
+    "published": "2027-01-02T18:53:58+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Next steps after Trump says Iran's supreme leader killed in U.S.-Israeli strikes",
+    "url": "https://www.youtube.com/watch?v=fGShSMcEiwA",
+    "channel": "CBS News",
+    "published": "2027-01-02T18:41:46+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Special Report: Trump holds news conference after U.S. and Israel launch strikes on Iran",
+    "url": "https://www.youtube.com/watch?v=sIt_zG6bVkg",
+    "channel": "NBC News",
+    "published": "2027-01-02T18:27:10+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Why ultimatums failed with Saddam Hussein",
+    "url": "https://www.youtube.com/watch?v=obG_l9qicYI",
+    "channel": "PBS NewsHour",
+    "published": "2027-01-02T18:00:15+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump admin comments on the threat of airborne fentanyl from Iran",
+    "url": "https://www.youtube.com/watch?v=WMwJh_osn-Q",
+    "channel": "NBC News",
+    "published": "2027-01-02T17:42:22+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "Trump, top officials speak after U.S. and Israel resume heavy strikes on Iran",
+    "url": "https://www.youtube.com/watch?v=0YUg2hZe4yE",
+    "channel": "CBS News",
+    "published": "2027-01-02T17:40:35+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "WATCH: Rubio on why the U.S. and Israel attacked Iran now",
+    "url": "https://www.youtube.com/watch?v=TRmC8J83Tjc",
+    "channel": "PBS NewsHour",
+    "published": "2027-01-02T17:20:55+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "WATCH: Trump details Iranian plots against him and other U.S. officials",
+    "url": "https://www.youtube.com/watch?v=szA02A6u4Yg",
+    "channel": "PBS NewsHour",
+    "published": "2027-01-02T17:08:02+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "How the 'free birthing' movement took off",
+    "url": "https://www.youtube.com/watch?v=LXQxu4DE6ec",
+    "channel": "PBS NewsHour",
+    "published": "2027-01-02T17:00:08+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "CIA, intel chiefs say Iran is speeding up efforts to develop chemical weapons",
+    "url": "https://www.youtube.com/watch?v=T8U-4nIBnOA",
+    "channel": "CBS News",
+    "published": "2027-01-02T16:55:52+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "1,500 state laws take effect as the new year begins",
+    "url": "https://www.youtube.com/watch?v=rzI8zfvakrE",
+    "channel": "PBS NewsHour",
+    "published": "2027-01-02T16:45:07+00:00",
     "topic": "us"
    },
    {
     "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
     "url": "https://www.youtube.com/watch?v=IoTF7X_VI_Y",
     "channel": "PBS NewsHour",
-    "published": "2027-01-02T02:16:09+00:00",
+    "published": "2027-01-02T15:57:07+00:00",
     "topic": "us"
    },
    {
-    "title": "What the U.S. got wrong about Saddam Hussein",
-    "url": "https://www.youtube.com/watch?v=ZdMduSAjXsk",
+    "title": "Breaking News: Iran’s supreme leader killed in U.S.-Israeli strikes, Trump says | CBS News",
+    "url": "https://www.youtube.com/watch?v=uoOERTCasAY",
+    "channel": "CBS News",
+    "published": "2027-01-02T14:32:33+00:00",
+    "topic": "us"
+   },
+   {
+    "title": "1 days until a new Congress, fun facts #shorts",
+    "url": "https://www.youtube.com/watch?v=ld_ZgiblM6U",
     "channel": "PBS NewsHour",
-    "published": "2027-01-02T02:00:10+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "What we know as the U.S. and Israel conduct new joint strikes on Iran",
-    "url": "https://www.youtube.com/watch?v=lb0Q8FwB1BQ",
-    "channel": "CBS News",
-    "published": "2027-01-02T01:41:03+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Why 'new frontier' of AI baby products appeal to parents",
-    "url": "https://www.youtube.com/watch?v=6HRyXXY6IlM",
-    "channel": "PBS NewsHour",
-    "published": "2027-01-02T01:00:16+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Inside the mind of Saddam Hussein: An FBI interrogator’s account",
-    "url": "https://www.youtube.com/watch?v=ZY1dq5iIj8g",
-    "channel": "PBS NewsHour",
-    "published": "2027-01-02T00:28:10+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "U.S. conducting new strikes on Iran, President Trump confirms",
-    "url": "https://www.youtube.com/watch?v=BcUnwSk08PI",
-    "channel": "CBS News",
-    "published": "2027-01-02T00:22:44+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "PBS News Hour full episode, Jan. 1, 2027",
-    "url": "https://www.youtube.com/watch?v=bhOXpjzb2mg",
-    "channel": "PBS NewsHour",
-    "published": "2027-01-02T00:12:55+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
-    "url": "https://www.youtube.com/watch?v=TSHuC4zbE5U",
-    "channel": "PBS NewsHour",
-    "published": "2027-01-02T00:02:30+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "\"48 Hours\" Full Episodes Marathon: Cracking A Murder Case",
-    "url": "https://www.youtube.com/watch?v=SDm6T9x585k",
-    "channel": "CBS News",
-    "published": "2027-01-02T00:00:19+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "PBS News Hour live episode, Jan. 1, 2027",
-    "url": "https://www.youtube.com/watch?v=CYwfQQx4ewE",
-    "channel": "PBS NewsHour",
-    "published": "2027-01-02T00:00:00+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "From Fiona the hippo to Punch the monkey: Remembering the animals of 2026",
-    "url": "https://www.youtube.com/watch?v=edBchX1wKlM",
-    "channel": "CBS News",
-    "published": "2027-01-01T23:21:49+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "These new laws took effect on January 1. Here's what they do.",
-    "url": "https://www.youtube.com/watch?v=fHVdxTLzS_U",
-    "channel": "CBS News",
-    "published": "2027-01-01T22:48:26+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Watch: Extreme weather events of 2026",
-    "url": "https://www.youtube.com/watch?v=SuGtQTW-vus",
-    "channel": "CBS News",
-    "published": "2027-01-01T22:37:17+00:00",
-    "topic": "us"
-   },
-   {
-    "title": "Relive the most intense crime stories of 2026 from Lindsay Clancy to Nancy Guthrie",
-    "url": "https://www.youtube.com/watch?v=Jv_IXWvpnFE",
-    "channel": "CBS News",
-    "published": "2027-01-01T22:23:53+00:00",
+    "published": "2027-01-02T13:00:28+00:00",
     "topic": "us"
    }
   ],
   "europe": [
    {
-    "title": "LIVE: Trump addresses press after latest excalation in Iran war | DW News",
-    "url": "https://www.youtube.com/watch?v=xerESP7EOq8",
-    "channel": "DW News",
-    "published": "2027-01-02T13:21:59+00:00",
+    "title": "US, Israel claim Iran's Supreme Leader Khamenei was killed in airstrike",
+    "url": "https://www.youtube.com/watch?v=eqwJbU8TgSM",
+    "channel": "euronews",
+    "published": "2027-01-02T19:08:39+00:00",
     "topic": "europe"
    },
    {
-    "title": "Iran: US and Israel escalate war with major new strikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=MHYZ1sz2fFw",
+    "title": "US, Israel claim Iran's Supreme Leader Khamenei was killed in airstrike",
+    "url": "https://www.youtube.com/watch?v=jDfeag3VUlA",
+    "channel": "euronews",
+    "published": "2027-01-02T18:52:05+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Iran war resumes: Do Trump's arguments for new strikes add up? | DW News",
+    "url": "https://www.youtube.com/watch?v=ftUjVMBDCQA",
+    "channel": "DW News",
+    "published": "2027-01-02T18:41:39+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Iran's supreme leader killed in US-Israeli strikes, US and Israel say | BBC News",
+    "url": "https://www.youtube.com/watch?v=fNgeJ34cUH8",
+    "channel": "BBC News",
+    "published": "2027-01-02T18:36:57+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "'We don’t see military action as the answer', says UK PM on Iran. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=Q4ZKj3nKCCU",
+    "channel": "BBC News",
+    "published": "2027-01-02T17:15:16+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Latest news bulletin | January 2nd, 2027 – Evening",
+    "url": "https://www.youtube.com/watch?v=k2b9D0pttCI",
+    "channel": "euronews",
+    "published": "2027-01-02T17:05:47+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "The US says it used the massive bomb to strike an Iranian island. #Iran #bbcnews",
+    "url": "https://www.youtube.com/watch?v=3Qe8g-fPezk",
+    "channel": "BBC News",
+    "published": "2027-01-02T17:00:21+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Trump vows 'total victory' against Iran | DW News",
+    "url": "https://www.youtube.com/watch?v=i-jxXcapkWU",
+    "channel": "DW News",
+    "published": "2027-01-02T17:00:05+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Footage appears to show moment drone hits US embassy in Baghdad",
+    "url": "https://www.youtube.com/watch?v=oO3j964W8og",
+    "channel": "euronews",
+    "published": "2027-01-02T16:43:55+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Iran: Trump vows to continue Iran war despite Democrats’ gains • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=J73pYRnDHSs",
     "channel": "FRANCE 24 English",
-    "published": "2027-01-02T13:04:00+00:00",
+    "published": "2027-01-02T16:35:18+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "\"Now we negotiate with bombs\" says US Defence Secretary Hegseth. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=NouOXxWftUM",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:32:40+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Trump says war only ends when US has 'destroyed Iran's war machine' • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=rP2UTzlTveo",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T16:31:45+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "US gave Iran 'multiple chances to talk' before strikes, Rubio says. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=UWqSZmJY28I",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:15:10+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=ksdR4A9XtxA",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T16:11:15+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "All Iran wants is 'nuclear weapon', says Donald Trump. #BBCNews",
+    "url": "https://www.youtube.com/watch?v=A_zIEFq8xj4",
+    "channel": "BBC News",
+    "published": "2027-01-02T16:00:00+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Watch Live: US President Donald Trump holds a briefing",
+    "url": "https://www.youtube.com/watch?v=k5xSK6-9Ucw",
+    "channel": "euronews",
+    "published": "2027-01-02T15:57:37+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Ligue 1: Marseille kick off 2027 in Brest • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=Qj11gwcOIJQ",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:55:23+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Director of US National Intelligence Jay Clayton speaks on Iran • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=LYEMPFfFris",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:53:31+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "LIVE: Trump, other US officials discuss latest military action against Iran | DW News",
+    "url": "https://www.youtube.com/watch?v=xerESP7EOq8",
+    "channel": "DW News",
+    "published": "2027-01-02T15:51:33+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "US military says struck more than 1,000 targets across Iran • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=Volv3VO_K4A",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:50:13+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Israeli spokesperson says Eisenkot and Trump decided to attack Iran during Mar-a-Lago meeting",
+    "url": "https://www.youtube.com/watch?v=2raadXWsvE8",
+    "channel": "euronews",
+    "published": "2027-01-02T15:40:39+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "CIA director says Iran leadership authorised use of chemical agents to attack the US",
+    "url": "https://www.youtube.com/watch?v=cryWuoI-bFU",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:34:31+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war • FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=9t2HpxZFbvA",
+    "channel": "FRANCE 24 English",
+    "published": "2027-01-02T15:26:02+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Air alert sirens continued to go off in Tel Aviv",
+    "url": "https://www.youtube.com/watch?v=3BoId24CBYM",
+    "channel": "euronews",
+    "published": "2027-01-02T15:23:21+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Trump addresses media on Iran strikes and ongoing action",
+    "url": "https://www.youtube.com/watch?v=X65hyLC8QZs",
+    "channel": "euronews",
+    "published": "2027-01-02T15:08:43+00:00",
+    "topic": "europe"
+   },
+   {
+    "title": "Iran retaliates with strikes on Israel",
+    "url": "https://www.youtube.com/watch?v=Zyei5VMjwr8",
+    "channel": "DW News",
+    "published": "2027-01-02T13:44:06+00:00",
     "topic": "europe"
    },
    {
@@ -2031,52 +2185,10 @@
     "topic": "europe"
    },
    {
-    "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=xkyx3rY6XxI",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T12:34:55+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=BMgKLKDARRU",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T12:32:20+00:00",
-    "topic": "europe"
-   },
-   {
     "title": "Iran: Red Crescent releases rescue footage after US-Israeli strikes | DW News",
     "url": "https://www.youtube.com/watch?v=giIIUXiun38",
     "channel": "DW News",
     "published": "2027-01-02T12:26:47+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
-    "url": "https://www.youtube.com/watch?v=SLVxA759FBs",
-    "channel": "euronews",
-    "published": "2027-01-02T11:58:44+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Israel \"targeted the Iranian Supreme Leader Mojtaba Khamenei\" during strikes",
-    "url": "https://www.youtube.com/watch?v=6hYmnZBRSuc",
-    "channel": "euronews",
-    "published": "2027-01-02T11:55:28+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
-    "url": "https://www.youtube.com/watch?v=TdBBuowMGaQ",
-    "channel": "euronews",
-    "published": "2027-01-02T11:55:07+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "CENTCOM releases video of what it says is an Iranian island being bombed",
-    "url": "https://www.youtube.com/watch?v=m3qtsVzwtd0",
-    "channel": "euronews",
-    "published": "2027-01-02T11:31:05+00:00",
     "topic": "europe"
    },
    {
@@ -2091,27 +2203,6 @@
     "url": "https://www.youtube.com/watch?v=ncXRNxT6u7E",
     "channel": "DW News",
     "published": "2027-01-02T11:10:57+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Latest news bulletin | January 2nd, 2027 – Midday",
-    "url": "https://www.youtube.com/watch?v=thAkfaYmGdI",
-    "channel": "euronews",
-    "published": "2027-01-02T11:05:25+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=BLu2tGyI44Q",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T11:03:27+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Israel and the United States launched joint strikes against Iran • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=43EVgGEimtM",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:59:18+00:00",
     "topic": "europe"
    },
    {
@@ -2127,168 +2218,231 @@
     "channel": "BBC News",
     "published": "2027-01-02T10:45:26+00:00",
     "topic": "europe"
-   },
-   {
-    "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=UXJjRY2dKVM",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:42:24+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=DTbo0KHHQ2A",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:36:44+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Middle East: US and Israel target Iran's leadership in overnight strikes • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=3_N44JSDnyw",
-    "channel": "FRANCE 24 English",
-    "published": "2027-01-02T10:32:57+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "LIVE: Iran retaliates as US-Israeli strikes target senior leaders | DW News",
-    "url": "https://www.youtube.com/watch?v=WmU72dTUnTA",
-    "channel": "DW News",
-    "published": "2027-01-02T09:29:39+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Better grades, no university place? How gender quotas could change admissions | DW News",
-    "url": "https://www.youtube.com/watch?v=_yPlDfTOISQ",
-    "channel": "DW News",
-    "published": "2027-01-02T08:30:05+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US and Israel launch strikes against Iran as war resumes across region",
-    "url": "https://www.youtube.com/watch?v=TIc8SY1ty2M",
-    "channel": "euronews",
-    "published": "2027-01-02T08:27:07+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US Central Command releases video of aircraft taking off as US and Israel strike Iran. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=mAZl30cl2ZA",
-    "channel": "BBC News",
-    "published": "2027-01-02T08:25:48+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US and Israel launch strikes against Iran as war resumes across region",
-    "url": "https://www.youtube.com/watch?v=Rt3hEoCHuZ4",
-    "channel": "euronews",
-    "published": "2027-01-02T08:22:22+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Iran retaliates as US-Israeli strikes target senior leaders | DW News",
-    "url": "https://www.youtube.com/watch?v=YeND-njUJpU",
-    "channel": "DW News",
-    "published": "2027-01-02T07:43:35+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Latest news bulletin | January 2nd, 2027 – Morning",
-    "url": "https://www.youtube.com/watch?v=2j99DY5nnGo",
-    "channel": "euronews",
-    "published": "2027-01-02T06:05:24+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel | BBC News",
-    "url": "https://www.youtube.com/watch?v=Sh9dYahU2Oo",
-    "channel": "BBC News",
-    "published": "2027-01-02T05:22:34+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Smoke seen across Iran's capital Tehran after US-Israel strikes. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=HAMDQplcRiI",
-    "channel": "BBC News",
-    "published": "2027-01-02T04:30:34+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "Loud bangs and sirens heard in Israel as Iranian missiles are intercepted. #BBCNews",
-    "url": "https://www.youtube.com/watch?v=6eKes7Qps0M",
-    "channel": "BBC News",
-    "published": "2027-01-02T03:49:32+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US and Israel launch strikes on Iran | BBC News",
-    "url": "https://www.youtube.com/watch?v=udgug5qRCf0",
-    "channel": "BBC News",
-    "published": "2027-01-02T01:41:08+00:00",
-    "topic": "europe"
-   },
-   {
-    "title": "US and Israel launch strikes on Iran | BBC News",
-    "url": "https://www.youtube.com/watch?v=YVREj2pcZnk",
-    "channel": "BBC News",
-    "published": "2027-01-02T01:32:39+00:00",
-    "topic": "europe"
    }
   ],
   "brics": [
    {
-    "title": "World Reacts to US-Israeli Strikes on Iran And Its Retaliatory Attacks",
-    "url": "https://www.youtube.com/watch?v=sM6VXedNGyA",
-    "channel": "Firstpost",
-    "published": "2027-01-02T13:38:12+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iran: Death Toll Rises to 97 | Iraq: 42 Dead, 165 Wounded in Strikes | WION Headlines",
-    "url": "https://www.youtube.com/watch?v=wn5GNVePsTY",
+    "title": "US-Iran War: Tehran Explosion: Reports of a Powerful Blast in Iran's Capital | WION Breaking",
+    "url": "https://www.youtube.com/watch?v=Gj3mu0iruU8",
     "channel": "WION",
-    "published": "2027-01-02T13:34:52+00:00",
+    "published": "2027-01-02T19:52:55+00:00",
     "topic": "brics"
    },
    {
-    "title": "US, Israel And Iran Trade Strikes: India Calls For Peace",
-    "url": "https://www.youtube.com/watch?v=CjsEIf66zrE",
+    "title": "US-Iran War: Trump Claims Democrats Are Iran's Only Remaining Support | WION Originals",
+    "url": "https://www.youtube.com/watch?v=SsFeTSVMaqE",
+    "channel": "WION",
+    "published": "2027-01-02T19:47:18+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "IRAN WAR LIVE: Tehran Rains Rockets On Israel, UAE, Jordan In Revenge; 'US Minions...'; Dubai Quakes",
+    "url": "https://www.youtube.com/watch?v=EaqucCSyzEQ",
     "channel": "Firstpost",
-    "published": "2027-01-02T13:34:18+00:00",
+    "published": "2027-01-02T19:45:40+00:00",
     "topic": "brics"
    },
    {
-    "title": "Is This The End Of Sheikh Hasina | Bangladesh Political Situation Explained | The Blueprint",
-    "url": "https://www.youtube.com/watch?v=idRvUJB4wuo",
+    "title": "Hegseth Rejects War, Then Goes on To Say This to Defend Military Assault on Iran",
+    "url": "https://www.youtube.com/watch?v=8ZaFtj-Z9oM",
     "channel": "Firstpost",
-    "published": "2027-01-02T13:30:10+00:00",
+    "published": "2027-01-02T19:44:15+00:00",
     "topic": "brics"
    },
    {
-    "title": "West Asia Reacts After US-Israeli Strikes on Iran Trigger Retaliatory Attacks",
-    "url": "https://www.youtube.com/watch?v=kOE3MnCibC4",
-    "channel": "Firstpost",
-    "published": "2027-01-02T13:29:28+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Missiles over the occupied West Bank as Iran retaliates against US-Israeli strikes",
-    "url": "https://www.youtube.com/watch?v=mmf8bqhz24Q",
+    "title": "US Congressman Brian Mast defends renewed war on Iran, pressed on regime change and Gulf support",
+    "url": "https://www.youtube.com/watch?v=Tfi7kGw2yOs",
     "channel": "Al Jazeera English",
-    "published": "2027-01-02T13:24:20+00:00",
+    "published": "2027-01-02T19:42:06+00:00",
     "topic": "brics"
    },
    {
-    "title": "LIVE: Trump addresses press over latest excalation in Iran war | DW News",
+    "title": "Why Iran is targeting Gulf economies and civilians | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=7gIuYGhZd5U",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:38:00+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US-Iran War | Iran's Health Ministry: Death Toll Reaches 216, Over 1000 Injured | WION BREAKING",
+    "url": "https://www.youtube.com/watch?v=SnOaJwLqkJo",
+    "channel": "WION",
+    "published": "2027-01-02T19:37:57+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Iranians take to streets after Trump says Mojtaba Khamenei is dead | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=wISOD69I6fY",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:34:33+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Qatar condemns Iranian drone attack on Doha school",
+    "url": "https://www.youtube.com/watch?v=hpyf8P6QHVM",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:32:04+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US-Israel Strikes on Iran LIVE: Sirens Wail Across Tel Aviv Over Missile Threat | BREAKING",
+    "url": "https://www.youtube.com/watch?v=vAl3lRPBHdg",
+    "channel": "Firstpost",
+    "published": "2027-01-02T19:20:32+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=aNLP439-U5Q",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T19:15:03+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Lapid Discloses Iran's 'Assassination Plot', Claims Tehran Was Racing to Build WMDs",
+    "url": "https://www.youtube.com/watch?v=R9nkLPUodpU",
+    "channel": "Firstpost",
+    "published": "2027-01-02T19:14:16+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Rich Europe In Crisis: Why The World's Wealthiest Continent Is Losing Its Edge | The 2027 Playbook",
+    "url": "https://www.youtube.com/watch?v=bD-1LKvq7_w",
+    "channel": "Firstpost",
+    "published": "2027-01-02T19:00:30+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops | AJ #shorts",
+    "url": "https://www.youtube.com/watch?v=zkZaUufkllo",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T18:58:57+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US-Israeli Strikes Destroy Vital Bridge In Northwestern Iran | WION SHORTS",
+    "url": "https://www.youtube.com/watch?v=M07KfbIDRtY",
+    "channel": "WION",
+    "published": "2027-01-02T18:56:35+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "J&K Avalanche: Gurez Rescue Mission Faces New Weather Challenges | WION SHORTS",
+    "url": "https://www.youtube.com/watch?v=6zMeRRjCKO0",
+    "channel": "WION",
+    "published": "2027-01-02T18:54:51+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Israel Missile Alert Interrupts Live Interview With Former Deputy NSA | WION SHORTS",
+    "url": "https://www.youtube.com/watch?v=Qfaf9jMBVuU",
+    "channel": "WION",
+    "published": "2027-01-02T18:52:26+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "West Asia Crisis: Ex-Envoy Says India Left Diplomatic Vacuum, Urges Action | WION SHORTS",
+    "url": "https://www.youtube.com/watch?v=9ZaumjxesBk",
+    "channel": "WION",
+    "published": "2027-01-02T18:50:56+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Thousands protest US–Israeli war on Iran in London",
+    "url": "https://www.youtube.com/watch?v=1h_0nHlwVPg",
+    "channel": "TRT World",
+    "published": "2027-01-02T18:48:47+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "‘350 MISSIONS, 1,000 TARGETS’: US General Details Iran War Operations | US Iran War News",
+    "url": "https://www.youtube.com/watch?v=vC7lkjESH60",
+    "channel": "Firstpost",
+    "published": "2027-01-02T18:45:38+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Iran war resumes: Do Trump's arguments for new strikes add up? | DW News",
+    "url": "https://www.youtube.com/watch?v=ftUjVMBDCQA",
+    "channel": "DW News",
+    "published": "2027-01-02T18:41:39+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Dubai on Alert as Iran Responds With Missile Fury Across UAE, Saudi After Trump's Attacks | Vantage",
+    "url": "https://www.youtube.com/watch?v=uBwA0nh2NWY",
+    "channel": "Firstpost",
+    "published": "2027-01-02T18:27:14+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Iran says forces 'more prepared than ever' for war",
+    "url": "https://www.youtube.com/watch?v=01rV3P_HHgI",
+    "channel": "TRT World",
+    "published": "2027-01-02T18:26:59+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Trump announces Mojtaba Khamenei’s death",
+    "url": "https://www.youtube.com/watch?v=Gw1mrEc9ckQ",
+    "channel": "TRT World",
+    "published": "2027-01-02T18:08:55+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Can a diplomatic solution be found to end the Iran war? | Inside Story",
+    "url": "https://www.youtube.com/watch?v=AM0HS0JGbSw",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T18:00:19+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US-Iran War LIVE: Trump Claims Iran Supreme Leader Mojtaba Khamenei Is Dead | WION",
+    "url": "https://www.youtube.com/watch?v=dDXum49iaLM",
+    "channel": "WION",
+    "published": "2027-01-02T17:48:24+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "What the new Congress means for Donald Trump | #AJ shorts",
+    "url": "https://www.youtube.com/watch?v=orpCOlkGPuA",
+    "channel": "Al Jazeera English",
+    "published": "2027-01-02T17:48:12+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "US Iran War LIVE: Sea Of Angry Iranians On Tehran's Streets As Trump Boasts US Assassinated Mojtaba",
+    "url": "https://www.youtube.com/watch?v=C0NfTbrx_-g",
+    "channel": "Firstpost",
+    "published": "2027-01-02T17:43:25+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Trump vows 'total victory' against Iran | DW News",
+    "url": "https://www.youtube.com/watch?v=i-jxXcapkWU",
+    "channel": "DW News",
+    "published": "2027-01-02T17:00:05+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "LIVE: Trump, other US officials discuss latest military action against Iran | DW News",
     "url": "https://www.youtube.com/watch?v=xerESP7EOq8",
     "channel": "DW News",
-    "published": "2027-01-02T13:21:59+00:00",
+    "published": "2027-01-02T15:51:33+00:00",
     "topic": "brics"
    },
    {
-    "title": "Cuba Today, Who Tomorrow? Iran Irons Out Trump's War Moves | Firstpost America",
-    "url": "https://www.youtube.com/watch?v=z7tk8_iUMGM",
-    "channel": "Firstpost",
-    "published": "2027-01-02T13:12:21+00:00",
+    "title": "Trump says US will destroy Iran’s ‘war machine’, achieve ‘total victory’",
+    "url": "https://www.youtube.com/watch?v=LPlfAxNmUSE",
+    "channel": "TRT World",
+    "published": "2027-01-02T15:28:38+00:00",
+    "topic": "brics"
+   },
+   {
+    "title": "Iran retaliates with strikes on Israel",
+    "url": "https://www.youtube.com/watch?v=Zyei5VMjwr8",
+    "channel": "DW News",
+    "published": "2027-01-02T13:44:06+00:00",
     "topic": "brics"
    },
    {
@@ -2299,45 +2453,10 @@
     "topic": "brics"
    },
    {
-    "title": "US, Israel And Iran Trade Strikes: PM Modi & World Leaders React | FP Video",
-    "url": "https://www.youtube.com/watch?v=-x9ek7XUbL0",
-    "channel": "Firstpost",
-    "published": "2027-01-02T13:05:09+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Iran War: PM Modi Flags Need To Protect Civilians, Restore Peace | WION BREAKING",
-    "url": "https://www.youtube.com/watch?v=Lac-0w3hD90",
-    "channel": "WION",
-    "published": "2027-01-02T13:04:42+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "“We’ve Seen This Movie Already”: West Asia Expert on Us-Israel Strikes & Gulf Fallout",
-    "url": "https://www.youtube.com/watch?v=R9p0TIfDNlY",
-    "channel": "Firstpost",
-    "published": "2027-01-02T12:59:25+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "PM Modi Chairs Crucial Security Committee Meet | Israeli Military: Mojtaba Khamenei Targeted | WION",
-    "url": "https://www.youtube.com/watch?v=feuGaT_ZhYs",
-    "channel": "WION",
-    "published": "2027-01-02T12:48:24+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "CENTCOM releases footage as US resumes ‘Operation Epic Fury’ against Iran",
     "url": "https://www.youtube.com/watch?v=1vIM5rlI-cs",
     "channel": "TRT World",
     "published": "2027-01-02T12:48:19+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Iran War: Airstrikes Leave 97 Dead, 389 Injured Across Iran | WION Breaking",
-    "url": "https://www.youtube.com/watch?v=eIGH3EhykX0",
-    "channel": "WION",
-    "published": "2027-01-02T12:48:03+00:00",
     "topic": "brics"
    },
    {
@@ -2348,66 +2467,10 @@
     "topic": "brics"
    },
    {
-    "title": "US-Iran War: Iran Vows to Teach 'Unforgettable Lesson' to Israel, US | WION Breaking",
-    "url": "https://www.youtube.com/watch?v=0wDfkIyYexM",
-    "channel": "WION",
-    "published": "2027-01-02T12:39:35+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Israel Strikes Iran: Gulf Nations Face Iranian Missile & Drone Threats | WION Breaking",
-    "url": "https://www.youtube.com/watch?v=05OhGgFn-es",
-    "channel": "WION",
-    "published": "2027-01-02T12:35:19+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Iran War: Is Mojtaba Khamenei Alive? | Mohammed Najib | WION",
-    "url": "https://www.youtube.com/watch?v=sOBKgpDRvdQ",
-    "channel": "WION",
-    "published": "2027-01-02T12:35:00+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "Iran: Red Crescent releases rescue footage after US-Israeli strikes | DW News",
     "url": "https://www.youtube.com/watch?v=giIIUXiun38",
     "channel": "DW News",
     "published": "2027-01-02T12:26:47+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US-Iran War: Speculation Mounts Over Attack On Iran's Pickaxe Mountain | WION Breaking",
-    "url": "https://www.youtube.com/watch?v=y3TlqbGts7o",
-    "channel": "WION",
-    "published": "2027-01-02T12:24:10+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Israel Reassesses Its Role in the Ongoing War on Iran",
-    "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:53:00+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
-    "url": "https://www.youtube.com/watch?v=lVIGCaEAB1Y",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:51:06+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "‘We will strike them so hard’, Iran’s top security official vows retaliation",
-    "url": "https://www.youtube.com/watch?v=f1eyMh2IAHc",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T11:35:33+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "CONGRESS LIVE: 'Trump Will Be Impeached...' US Rep. Ro Khanna's Final Warning to Trump | US NEWS",
-    "url": "https://www.youtube.com/watch?v=Ci-buoQExYg",
-    "channel": "Firstpost",
-    "published": "2027-01-02T11:35:22+00:00",
     "topic": "brics"
    },
    {
@@ -2425,13 +2488,6 @@
     "topic": "brics"
    },
    {
-    "title": "Escalating Iran Conflict Raises Fears of a Wider Regional War",
-    "url": "https://www.youtube.com/watch?v=CeB_x4mqklE",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T10:48:22+00:00",
-    "topic": "brics"
-   },
-   {
     "title": "Air strike hits Iraq’s Karbala province during reporter’s piece to camera",
     "url": "https://www.youtube.com/watch?v=zXGD7JZtk6I",
     "channel": "TRT World",
@@ -2444,79 +2500,16 @@
     "channel": "TRT World",
     "published": "2027-01-02T10:10:40+00:00",
     "topic": "brics"
-   },
-   {
-    "title": "Bridge in West Azerbaijan province collapses amid US-Israeli air strikes",
-    "url": "https://www.youtube.com/watch?v=8VmkxtIwwnU",
-    "channel": "TRT World",
-    "published": "2027-01-02T09:46:02+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Child’s body recovered from rubble after US-Israeli strikes in southern Iran",
-    "url": "https://www.youtube.com/watch?v=duBASWToYbw",
-    "channel": "TRT World",
-    "published": "2027-01-02T09:45:17+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "LIVE: Iran retaliates as US-Israeli strikes target senior leaders | DW News",
-    "url": "https://www.youtube.com/watch?v=WmU72dTUnTA",
-    "channel": "DW News",
-    "published": "2027-01-02T09:29:39+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-    "url": "https://www.youtube.com/watch?v=BGEMAhST2qs",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:46:56+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iran Expands Missile Attacks Across the Gulf and the Wider Region",
-    "url": "https://www.youtube.com/watch?v=6GHRfL46Mz4",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:42:47+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "US, Israel launch new round of strikes against Iran",
-    "url": "https://www.youtube.com/watch?v=_hJSi3u-DVQ",
-    "channel": "TRT World",
-    "published": "2027-01-02T08:36:42+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iranians take to streets in show of defiance following US-Israel strikes",
-    "url": "https://www.youtube.com/watch?v=J-Oim2mvnwQ",
-    "channel": "Al Jazeera English",
-    "published": "2027-01-02T08:35:08+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Better grades, no university place? How gender quotas could change admissions | DW News",
-    "url": "https://www.youtube.com/watch?v=_yPlDfTOISQ",
-    "channel": "DW News",
-    "published": "2027-01-02T08:30:05+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Footage filmed in Tehran and Mashhad shows devastating impact of US-Israeli strikes",
-    "url": "https://www.youtube.com/watch?v=_HqCd2kQxvc",
-    "channel": "TRT World",
-    "published": "2027-01-02T08:12:39+00:00",
-    "topic": "brics"
-   },
-   {
-    "title": "Iran retaliates as US-Israeli strikes target senior leaders | DW News",
-    "url": "https://www.youtube.com/watch?v=YeND-njUJpU",
-    "channel": "DW News",
-    "published": "2027-01-02T07:43:35+00:00",
-    "topic": "brics"
    }
   ],
   "qwatch": [
+   {
+    "title": "Coming soon: Payload library",
+    "url": "https://www.youtube.com/watch?v=Klx4iG75IFs",
+    "channel": "PortSwigger",
+    "published": "2027-01-02T14:00:49+00:00",
+    "topic": "qwatch"
+   },
    {
     "title": "Coming soon: JavaScript in Burp",
     "url": "https://www.youtube.com/watch?v=Obfomk3OLG8",
@@ -2575,6 +2568,13 @@
    }
   ],
   "rwatch": [
+   {
+    "title": "Trump DOUBLES DOWN on Epic Fury with Massive Strikes on Iran",
+    "url": "https://www.youtube.com/watch?v=Tpnv8YmsiYU",
+    "channel": "Ward Carroll",
+    "published": "2027-01-02T19:12:58+00:00",
+    "topic": "rwatch"
+   },
    {
     "title": "THE MOOCHIES: 2026 Year in Review",
     "url": "https://www.youtube.com/watch?v=Qa0V4NFrmdo",
